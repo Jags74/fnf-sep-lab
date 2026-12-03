@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNF-SEP · Vídeo del entreno</title>
+<style>
+/* VOICE: herramienta de trabajo del coach, seca y técnica, sin adornos.
+   IDEA: una sala de montaje de bolsillo: el guion del entreno a un lado, el monitor vertical al otro.
+   PICTURE: el propio vídeo 9:16 en vivo, arriba en el móvil y fijo a la izquierda en el ordenador.
+   COLOUR and TYPE: marca FNF-SEP: casi negro, ámbar y burdeos; Oswald para titular, JetBrains Mono para datos.
+   LAYOUT: monitor + panel con tres pasos (Entreno, Guion, Exportar); en menos de 860px todo apilado. */
+/*FONTS*/
+:root{color-scheme:dark;--bg:#08090b;--bg2:#111216;--ink:#f3ede2;--dim:#9a9488;--amb:#f0a23b;--bur:#7d1d2c;--line:rgba(243,237,226,.12);--card:rgba(243,237,226,.04)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,.disp{font-family:Oswald,Impact,"Arial Narrow",sans-serif;font-weight:700;letter-spacing:.01em}
+header{display:flex;align-items:center;gap:14px;padding:16px max(4vw,16px);border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(125,29,44,.35),transparent 60%)}
+header .mark{width:16px;height:16px;background:var(--amb);flex:none}
+header h1{margin:0;font-size:22px;line-height:1.1}
+header p{margin:0;color:var(--dim);font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:18px max(4vw,16px) 60px;max-width:1240px;margin:0 auto}
+@media(min-width:860px){main{grid-template-columns:400px minmax(0,1fr);align-items:start}.stage{position:sticky;top:16px}}
+.stage{display:flex;flex-direction:column;gap:12px}
+.screen{position:relative;width:100%;max-width:400px;margin:0 auto;aspect-ratio:9/16;max-height:72vh;border-radius:22px;overflow:hidden;border:1px solid rgba(240,162,59,.35);box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 6px #15161a}
+@media(max-width:859px){.screen{width:auto;height:min(64vh,calc((100vw - 32px)*16/9))}}
+#cv{display:block;width:100%;height:100%}
+.ctrls{display:flex;align-items:center;gap:10px;max-width:400px;width:100%;margin:0 auto}
+.ctrls input[type=range]{flex:1;accent-color:var(--amb);height:44px}
+.time{font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--dim);white-space:nowrap}
+#summary{font:500 13px/1.4 "JetBrains Mono",ui-monospace,monospace;color:var(--dim);text-align:center}
+button{font:600 15px/1 system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--amb);background:var(--amb);color:#140c02;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button.ghost:hover{border-color:var(--amb)}
+button.sm{min-height:40px;padding:0 12px;font-size:14px}
+button.danger{color:#e48a8a}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--bg2);padding:6px;border-radius:14px;border:1px solid var(--line);position:sticky;top:0;z-index:2}
+.tabs button{background:transparent;border:0;color:var(--dim);padding:0 6px;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--amb);color:#140c02}
+.pane{padding-top:18px;display:flex;flex-direction:column;gap:14px}
+.pane h2{margin:0;font-size:30px;line-height:1.05}
+.lead{margin:0;color:var(--dim);max-width:62ch}
+textarea,input[type=text],select{width:100%;font:16px/1.4 system-ui,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{resize:vertical}
+#src{min-height:300px;font:14px/1.5 "JetBrains Mono",ui-monospace,monospace}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.msg{color:#f2c27a;margin:0}
+.fld{display:flex;flex-direction:column;gap:5px}
+.fld>span{font-size:13px;color:var(--dim)}
+.grow{flex:1}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:600px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.block{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card);display:flex;flex-direction:column;gap:12px}
+.block.off,.item.off{opacity:.45}
+.bhead,.irow{display:flex;gap:10px;align-items:flex-end}
+.irow.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.irow.three{display:grid;grid-template-columns:1fr 1fr 1.2fr}
+@media(max-width:600px){.irow.two{grid-template-columns:1fr}.irow.three{grid-template-columns:1fr 1fr}.irow.three>.fld:last-child{grid-column:1/-1}}
+.irow.foot{justify-content:space-between;align-items:center;flex-wrap:wrap}
+.items{display:flex;flex-direction:column;gap:10px}
+.item{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;flex:none}
+.chk input{width:22px;height:22px;accent-color:var(--amb)}
+.num{font:700 20px/1 Oswald,Impact,sans-serif;color:var(--amb);min-width:1.2em}
+.hint{font-size:13px;color:var(--dim)}
+.media{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.mname{font:500 13px "JetBrains Mono",ui-monospace,monospace;color:var(--amb)}
+.pace{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pace button{background:var(--bg2);border-color:var(--line);color:var(--ink)}
+.pace button[aria-pressed=true]{border-color:var(--amb);color:var(--amb)}
+.track{height:10px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,var(--bur),var(--amb))}
+#prog,#saveMsg,#codecNote{font:500 13px/1.5 "JetBrains Mono",ui-monospace,monospace;color:var(--dim);margin:0}
+.note{border-left:3px solid var(--amb);padding:4px 0 4px 14px;color:var(--dim);margin:0}
+#fallback video{width:100%;max-width:300px;border-radius:12px;border:1px solid var(--line)}
+.ex{font-size:13px;color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><span class="mark" aria-hidden="true"></span><div><h1>Vídeo del entreno</h1><p>FNF-SEP LAB · del texto de la rutina a un MP4 vertical para redes</p></div></header>
+<main>
+  <div class="stage">
+    <div class="screen"><canvas id="cv" width="720" height="1280" aria-label="Vista previa del vídeo"></canvas></div>
+    <div class="ctrls">
+      <button id="play" class="ghost sm" type="button" aria-pressed="false">Pausa</button>
+      <input id="scrub" type="range" min="0" max="60" step="0.01" value="0" aria-label="Posición del vídeo">
+      <span class="time"><span id="cur">0.0</span> / <span id="tot">0 s</span></span>
+      <button id="restart" class="ghost sm" type="button" aria-label="Volver al inicio">↺</button>
+    </div>
+    <p id="summary"></p>
+  </div>
+  <div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="entreno" aria-selected="true">1 · Entreno</button>
+      <button type="button" role="tab" data-tab="guion" aria-selected="false">2 · Guion</button>
+      <button type="button" role="tab" data-tab="exportar" aria-selected="false">3 · Exportar</button>
+    </div>
+    <section class="pane" id="p-entreno">
+      <h2>Pega la rutina</h2>
+      <p class="lead">Copia el entreno de LAB desde la cabecera hasta el último bloque y pégalo aquí. El generador detecta bloques, formatos (RFT, EMOM, AMRAP, 20/10, escaleras, series), cantidades, cargas, claves y material. También acepta el guion en JSON.</p>
+      <textarea id="src" spellcheck="false" aria-label="Texto del entreno"></textarea>
+      <div class="row"><button id="parse" type="button">Generar guion</button><button id="sample" type="button" class="ghost">Cargar ejemplo 028</button></div>
+      <p class="ex">El ejemplo reconstruye el entreno 028 de LAB a partir de su ficha pública.</p>
+      <p class="msg" id="parseMsg"></p>
+    </section>
+    <section class="pane" id="p-guion" hidden>
+      <h2>Ajusta el guion</h2>
+      <p class="lead">Cada cambio se ve al momento en el monitor. Desmarca lo que no quieras en el vídeo y añade un clip o una foto tuya a los ejercicios que quieras enseñar.</p>
+      <div id="editor" style="display:flex;flex-direction:column;gap:14px"></div>
+    </section>
+    <section class="pane" id="p-exportar" hidden>
+      <h2>Exporta el MP4</h2>
+      <p class="lead">1080 × 1920 a 30 fps, H.264. Se genera en tu dispositivo: no se sube nada a ningún servidor.</p>
+      <div class="fld"><span>Ritmo</span>
+        <div class="pace"><button type="button" data-p="0.8" aria-pressed="false">Ágil</button><button type="button" data-p="1" aria-pressed="true">Normal</button><button type="button" data-p="1.25" aria-pressed="false">Pausado</button></div>
+      </div>
+      <p id="durinfo" class="time"></p>
+      <p id="durwarn" class="msg" hidden>Pasa de 90 s. Para un Reel ágil usa el ritmo «Ágil» o desmarca ejercicios en el guion.</p>
+      <div class="row"><button id="exp" type="button">Generar vídeo</button></div>
+      <div id="progWrap" hidden style="display:flex;flex-direction:column;gap:8px"><div class="track"><div id="bar"></div></div><p id="prog"></p></div>
+      <div id="saveRow" class="row" hidden><button id="save" type="button">Guardar o compartir</button></div>
+      <p id="saveMsg"></p><p id="codecNote"></p>
+      <div id="fallback" hidden><p id="fbmsg" class="msg"></p><video id="fbv" controls playsinline></video></div>
+      <p class="note">El vídeo sale sin música a propósito: añádela en Instagram o TikTok desde su biblioteca para evitar problemas de derechos. En el iPhone, «Guardar» abre la hoja de compartir.</p>
+    </section>
+  </div>
+</main>
+<input id="file" type="file" accept="video/*,image/*" hidden>
+<script>/*MUXER*/</script>
+<script>{
+const SAMPLE = /*SAMPLE*/;
+/*PARSER*/
+/*ENGINE*/
+/*UI*/
+}</script>
+</body>
+</html>

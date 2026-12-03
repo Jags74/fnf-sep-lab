@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+video/activos/rugido.*

@@ -1,0 +1,10 @@
+{
+  "name": "fnf-sep-video-motor",
+  "private": true,
+  "description": "Motor de vídeo FNF-SEP: dependencias para montar el HTML (python3 build.py)",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "@fontsource/oswald": "5.1.0",
+    "mp4-muxer": "5.2.1"
+  }
+}
