@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>render</title>
+<style>/*FONTS*/ body{background:#000;color:#fff;font-family:Oswald}</style></head>
+<body><input id="f" type="file" multiple><p id="st">listo</p>
+<script>/*MUXER*/</script>
+<script>
+const SAMPLE = /*SAMPLE*/;
+/*PARSER*/
+/*ENGINE*/
+const files = {};
+document.getElementById('f').addEventListener('change', async e => {
+  for (const f of e.target.files) {
+    if (/\.(png|jpe?g|webp)$/i.test(f.name)) { const im = new Image(); im.src = URL.createObjectURL(f); await im.decode(); files[f.name] = im; continue; }
+    const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = URL.createObjectURL(f);
+    await new Promise((ok, ko) => { v.onloadeddata = ok; v.onerror = ko; }); files[f.name] = v;
+  }
+  document.getElementById('st').textContent = 'files:' + Object.keys(files).join(',');
+});
+function seekTo(v, t) { return new Promise(ok => { if (Math.abs(v.currentTime - t) < .002) return ok(); const done = () => { clearTimeout(to); v.removeEventListener('seeked', done); ok(); }; const to = setTimeout(done, 1500); v.addEventListener('seeked', done); v.currentTime = t; }); }
+let TL = null, W = null;
+window.setup = async job => {
+  await Promise.all(['700 100px Oswald', '600 100px Oswald', '500 100px Oswald', '500 30px "JetBrains Mono"', '700 30px "JetBrains Mono"'].map(f => document.fonts.load(f)));
+  W = parseWorkout(job.text || SAMPLE);
+  const mk = d => { if (!d) return d; const m = Object.assign({ kind: 'video', el: files[d.file] }, d); if (m.segs) m.segs = m.segs.map(sg => Object.assign({}, sg, { el: files[sg.file || d.file] })); return m; };
+  for (const b of W.blocks) for (const it of b.items) { const k = Object.keys(job.media).find(k => it.name.toLowerCase().startsWith(k.toLowerCase())); if (k) it.media = mk(job.media[k]); }
+  W.introMedia = mk(job.intro); W.outroMedia = mk(job.outro);
+  if (job.keys) W.keys = job.keys;
+  if (job.logo) W.logo = files[job.logo];
+  if (job.introStyle) { W.introStyle = job.introStyle; W.introTitleAt = job.introTitleAt; W.introLabel = job.introLabel; }
+  TL = buildTimeline(W, 1, { reel: !!job.reel, full: !!job.full });
+  if (job.durs) {
+    if (job.durs.length !== TL.scenes.length) throw new Error('durs ' + job.durs.length + ' != scenes ' + TL.scenes.length);
+    let t0 = 0; TL.scenes.forEach((s, i) => { s.dur = job.durs[i]; s.start = t0; t0 += s.dur; }); TL.total = t0;
+    const gs = []; for (const s of TL.scenes) { const g = gs[gs.length - 1]; if (g && g.label === s.group) g.end = s.start + s.dur; else gs.push({ label: s.group, start: s.start, end: s.start + s.dur }); } TL.groups = gs;
+  }
+  return TL.scenes.map(s => [s.kind, +s.start.toFixed(2), +s.dur.toFixed(2), s.kind.startsWith('ex') ? s.data.it.name : s.group]);
+};
+async function frameAt(ctx, t) { const sc = sceneAt(TL, t), m = sceneMedia(sc, TL); if (m) { const a = mediaAt(m, t - sc.start); if (a.el && a.el.tagName === 'VIDEO') await seekTo(a.el, a.tm); } drawFrame(ctx, TL, t); }
+window.still = async t => { const c = document.createElement('canvas'); c.width = VW; c.height = VH; await frameAt(c.getContext('2d'), t); return c.toDataURL('image/jpeg', .85); };
+window.render = async () => {
+  const fps = 30, frames = Math.ceil(TL.total * fps), can = document.createElement('canvas'); can.width = VW; can.height = VH; const ctx = can.getContext('2d', { alpha: false });
+  const muxer = new Mp4Muxer.Muxer({ target: new Mp4Muxer.ArrayBufferTarget(), video: { codec: 'avc', width: VW, height: VH, frameRate: fps }, fastStart: 'in-memory', firstTimestampBehavior: 'offset' });
+  let err = null; const enc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: e => err = e });
+  enc.configure({ codec: 'avc1.640028', width: VW, height: VH, bitrate: 12e6, framerate: fps, avc: { format: 'avc' } });
+  for (let i = 0; i < frames; i++) {
+    await frameAt(ctx, i / fps);
+    const vf = new VideoFrame(can, { timestamp: Math.round(i * 1e6 / fps), duration: Math.round(1e6 / fps) }); enc.encode(vf, { keyFrame: i % 30 === 0 }); vf.close();
+    while (enc.encodeQueueSize > 6) await new Promise(r => setTimeout(r, 4));
+    if (err) throw err;
+  }
+  await enc.flush(); muxer.finalize();
+  const u = new Uint8Array(muxer.target.buffer); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+  return btoa(s);
+};
+</script></body></html>
