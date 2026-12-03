@@ -13,3 +13,8 @@
 4. Rama nueva, commit y propuesta de cambios; integrar solo con permiso de Jorge.
 5. Entregar el mensaje de WhatsApp con el enlace `https://jags74.github.io/fnf-sep-lab/entreno/NNN/`.
 - Las respuestas de atletas están en la hoja privada «FNF-SEP LAB · Respuestas de atletas» (Drive, carpeta FNF-SEP LAB). Leerlas para analizar, nunca copiarlas al repositorio.
+
+## LAB: reel oficial en la ficha
+- El reel (estándar `video/LEEME.md`) no va al repositorio: se sube a Drive, carpeta «FNF-SEP LAB › Reels», compartido como «cualquiera con el enlace · lector» (aprobado por Jorge).
+- El conector de Drive admite archivos de hasta ~7 MB: se sube una versión web a 720×1280, H.264 dos pasadas (~880 kb/s, preset slow) y AAC 96 kb/s, con `+faststart`. El original en alta calidad se entrega a Jorge como archivo para redes.
+- En `data/entrenos.json`, añadir `"reel": "<id del archivo en Drive>"` al entreno y ejecutar `python3 lab/build.py`. Con `reel`, «Ver vídeo del entreno» reproduce el reel de Drive; sin él, el vídeo automático.

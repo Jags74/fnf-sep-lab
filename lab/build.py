@@ -116,6 +116,17 @@ for e in WK:
     loads = ''.join(f'<div class="load"><label for="c{i}">{E(c)}</label><input id="c{i}" type="text" inputmode="decimal" data-label="{E(c)}" placeholder="kg"></div>' for i, c in enumerate(cargas(e)))
     desc = f"{e['resumen']} · {fecha(e['fecha'])} · {dur_corta(e)}"
     wkjson = json.dumps(e, ensure_ascii=False).replace('<', '\\u003c')
+    reel = (e.get('reel') or '').strip()
+    if reel:   # reel oficial alojado en Drive (carpeta FNF-SEP LAB › Reels, compartido con enlace)
+        modal = f'''<div class="vid" id="video" data-reel="{E(reel)}" hidden role="dialog" aria-label="Vídeo del entreno"><button class="btn ghost x" id="vclose" type="button">Cerrar</button>
+  <div class="reel"><iframe id="vframe" title="Reel del entreno {n}" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+  <div class="ctl"><a class="btn" href="https://drive.google.com/uc?export=download&amp;id={E(reel)}" target="_blank" rel="noopener">Descargar MP4</a></div>
+  <p class="st">Reel FNF-SEP · entreno {n}</p></div>'''
+    else:
+        modal = '''<div class="vid" id="video" hidden role="dialog" aria-label="Vídeo del entreno"><button class="btn ghost x" id="vclose" type="button">Cerrar</button>
+  <canvas id="vcv" width="720" height="1280"></canvas>
+  <div class="ctl"><button class="btn ghost" id="vplay" type="button">Pausa</button><input id="vscrub" type="range" min="0" max="60" step="0.01" value="0" aria-label="Posición"><button class="btn" id="vdl" type="button">Descargar MP4</button></div>
+  <p class="st" id="vst"></p></div>'''
     page = head(f'Entreno {n} · {e["titulo"]} · FNF-SEP LAB', desc, url, base) + top(base, True) + f'''
 <main>
 <section class="hero"><div class="wrap">
@@ -157,10 +168,7 @@ for e in WK:
   </form></section>
 </div>
 </main>
-<div class="vid" id="video" hidden role="dialog" aria-label="Vídeo del entreno"><button class="btn ghost x" id="vclose" type="button">Cerrar</button>
-  <canvas id="vcv" width="720" height="1280"></canvas>
-  <div class="ctl"><button class="btn ghost" id="vplay" type="button">Pausa</button><input id="vscrub" type="range" min="0" max="60" step="0.01" value="0" aria-label="Posición"><button class="btn" id="vdl" type="button">Descargar MP4</button></div>
-  <p class="st" id="vst"></p></div>
+{modal}
 <script type="application/json" id="wk">{wkjson}</script>
 {FOOT}<script src="{base}assets/lab.js?v={V}"></script></body></html>'''
     d = R / 'entreno' / n; d.mkdir(parents=True, exist_ok=True); (d / 'index.html').write_text(page, encoding='utf-8')
