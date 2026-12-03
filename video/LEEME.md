@@ -11,15 +11,22 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Color: gradación común a todos los clips (ver build de clips en el chat: eq + huesaturation + colorbalance + curves).
 
 ## Sonido
-- Pista del usuario, cortes en el golpe (tempo detectado ~126 BPM; tramo desde 0:37,84).
+- **Una pista distinta en cada reel**, elegida por Jorge (decisión del 04/12/2026). Lo demás del estándar no cambia.
+- Cortes en el tiempo fuerte de la pista elegida y ~2,8 s por ejercicio:
+  - Pista a ~126 BPM: 6 tiempos por ejercicio y por cabecera de bloque, intro de 12 tiempos con el título en el 6, claves y cierre de 8 (así es el 028).
+  - Pista a ~86 BPM (hip-hop a medio tiempo): 1 compás (4 tiempos) por ejercicio y por cabecera, intro de 2 compases con el título al empezar el segundo (planos de 4-4-3-3-2 corcheas), claves y cierre de 6 tiempos (así es el 029).
+  - Otro tempo: elegir el número de tiempos que deje cada ejercicio cerca de 2,8 s.
+- Tramo: la sección principal de la pista; el Bloque 1 entra con el cambio de sección y la intro va sobre los 2 compases anteriores.
+- Nivel: igualar la energía RMS del tramo a la de la pista del 028 (`mix_pista.py` acepta la ganancia de música) para que tecleado y golpes se oigan igual; ajustar el volumen del máster hasta ~-15,5 LUFS.
+- Reels hechos: 028 · JUMP (126 BPM, desde 0:37,84) · 029 · «El camino de los guerreros» (remix tema de Tyson, 86 BPM, desde 1:05,10).
 - Cambio de bloque: barrido + golpe grave (la música baja 8 dB un instante).
 - Intro: solo golpe al entrar el título. Ejercicios: tecleado suave sincronizado con el texto. Sin «ping».
 - Final: la música frena como una cinta, rugido (archivo «Som da Pantera Negra», tramo 9,45–12,05 s) + logo.
 - Volumen final ~-15,5 LUFS, picos < -0,8 dBFS.
 
 ## Piezas
-- motor/: motor de vídeo (engine.js), lector de entrenos (parser.js), generador web (page.html + ui.js), arnés de render (render.html) y trabajo del 028 (render_job3.py). `python3 build.py` monta el HTML.
-- audio/: mezcla (mix3.py) y efectos sintéticos originales (sfx.py).
+- motor/: motor de vídeo (engine.js), lector de entrenos (parser.js), generador web (page.html + ui.js), arnés de render (render.html) y trabajos del 028 (render_job3.py, 126 BPM) y del 029 (render_job_029.py, 86 BPM). `python3 build.py` monta el HTML.
+- audio/: mezcla del 028 (mix3.py), mezcla con tempo, tramo y ganancia de música configurables (mix_pista.py) y efectos sintéticos originales (sfx.py).
 - activos/: logo. El rugido y la pista musical NO se suben al repositorio (licencia sin confirmar): se guardan aparte y se pasan al montar cada vídeo.
 Licencias: la pista y el rugido son del usuario; comprobar licencia antes de publicar.
 
