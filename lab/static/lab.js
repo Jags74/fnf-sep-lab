@@ -51,8 +51,11 @@
   }
   const vid = $('#video');
   let TL = null, T = 0, playing = true, raf = 0, last = 0, blob = null;
+  const REEL = vid && vid.dataset.reel;
   async function openVideo() {
-    vid.hidden = false; document.body.style.overflow = 'hidden'; $('#vst').textContent = 'Preparando el vídeo…';
+    vid.hidden = false; document.body.style.overflow = 'hidden';
+    if (REEL) { $('#vframe').src = 'https://drive.google.com/file/d/' + encodeURIComponent(REEL) + '/preview'; return; }
+    $('#vst').textContent = 'Preparando el vídeo…';
     try { await loadEngine(); } catch (e) { $('#vst').textContent = e.message; return; }
     if (!TL) TL = buildTimeline(toEngine(WK), .85);
     $('#vscrub').max = TL.total.toFixed(2); $('#vst').textContent = TL.total.toFixed(0) + ' s · generado a partir de la ficha';
@@ -65,14 +68,16 @@
     $('#vscrub').value = T.toFixed(2);
     if (!vid.hidden) raf = requestAnimationFrame(loop);
   }
-  function closeVideo() { vid.hidden = true; document.body.style.overflow = ''; cancelAnimationFrame(raf); }
+  function closeVideo() { vid.hidden = true; document.body.style.overflow = ''; cancelAnimationFrame(raf); if (REEL) $('#vframe').removeAttribute('src'); }
   if (vid) {
     $('#ver-video').addEventListener('click', openVideo);
     $('#vclose').addEventListener('click', closeVideo);
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vid.hidden) closeVideo(); });
-    $('#vplay').addEventListener('click', () => { playing = !playing; $('#vplay').textContent = playing ? 'Pausa' : 'Reproducir'; });
-    $('#vscrub').addEventListener('input', e => { T = +e.target.value; });
-    $('#vdl').addEventListener('click', exportMp4);
+    if (!REEL) {
+      $('#vplay').addEventListener('click', () => { playing = !playing; $('#vplay').textContent = playing ? 'Pausa' : 'Reproducir'; });
+      $('#vscrub').addEventListener('input', e => { T = +e.target.value; });
+      $('#vdl').addEventListener('click', exportMp4);
+    }
   }
   async function exportMp4() {
     const btn = $('#vdl');

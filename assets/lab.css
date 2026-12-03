@@ -70,6 +70,9 @@ details.reg p{margin:0 0 8px;color:#d8d2c6}
 .vid input[type=range]{flex:1;accent-color:var(--amb);height:44px}
 .vid .st{font:500 13px "JetBrains Mono",monospace;color:var(--dim);text-align:center;min-height:1.4em}
 .vid .x{position:absolute;top:12px;right:12px}
+.vid .reel{height:min(76vh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;border-radius:18px;border:1px solid rgba(240,162,59,.35);background:#000;overflow:hidden}
+.vid .reel iframe{width:100%;height:100%;border:0;display:block}
+.vid .ctl .btn{flex:1;text-align:center}
 /* formulario */
 form.f{display:grid;gap:18px;max-width:720px}
 .fld{display:grid;gap:6px}
