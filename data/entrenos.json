@@ -1,0 +1,2038 @@
+{
+ "generado": "2026-12-03T20:06:41+01:00",
+ "entrenos": [
+  {
+   "num": "001",
+   "code": "FNF-SEP-2026-001",
+   "slug": "engine-triple",
+   "titulo": "Engine Triple",
+   "tipo": "Short",
+   "fecha": "2026-08-06",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Integrar tracción, bisagra y locomoción lastrada sobre una base metabólica estable.",
+   "bloques": [
+    {
+     "titulo": "Bloque A",
+     "formato": "6 RFT",
+     "instrucciones": [
+      "250 m en ergómetro.",
+      "10 pull-ups o 5 pull-ups estrictas."
+     ]
+    },
+    {
+     "titulo": "Bloque B",
+     "formato": "6 RFT",
+     "instrucciones": [
+      "250 m en ergómetro.",
+      "5 swings rusos + 5 high pull + 5 swings americanos · 28/16 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque C",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "10 cal Assault Bike.",
+      "15 m walking lunge-thruster · 20/12 kg."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Tres bloques de densidad creciente con predominio técnico y respiración recuperable."
+    ],
+    "Orientación": [
+     "Resistencia híbrida"
+    ],
+    "Patrón dominante": [
+     "Tracción + bisagra"
+    ],
+    "Capacidades": [
+     "Capacidad aeróbica · Tracción · Bisagra · Resistencia local"
+    ],
+    "Claves de ejecución": [
+     "No abras el primer ergómetro por encima del ritmo que puedas repetir seis veces.",
+     "El swing cambia de intención, no de bisagra: protege la línea lumbar en las tres variantes.",
+     "En el último bloque, coordina respiración y paso antes de buscar velocidad."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Reduce el ergómetro a 200 m sin tocar las vueltas.",
+     "Usa una carga de kettlebell que permita las 15 repeticiones encadenadas con hombros organizados.",
+     "Separa la zancada del thruster si la estabilidad cae por debajo de 7/10."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/engine-triple",
+   "version": 2
+  },
+  {
+   "num": "002",
+   "code": "FNF-SEP-2026-002",
+   "slug": "dual-density",
+   "titulo": "Dual Density",
+   "tipo": "Genuino",
+   "fecha": "2026-08-09",
+   "duracion": "Duración abierta",
+   "duracion_min": null,
+   "resumen": "Exponer fuerza pesada y habilidades gimnásticas a fatiga sin convertir la sesión en supervivencia.",
+   "bloques": [
+    {
+     "titulo": "Bloque A",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "Empuje de trineo · 40 m · referencia registrada 40 kg.",
+      "10 deadlift · carga individual.",
+      "10 press banca · carga individual.",
+      "5 burpee pull-ups."
+     ]
+    },
+    {
+     "titulo": "Bloque B",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "50 double unders.",
+      "10 hang power clean · carga individual.",
+      "10 shoulder to overhead · carga individual.",
+      "Suicidios hasta 25 m."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Alta demanda neuromuscular con carrera corta y doble salto como conectores."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia mixta"
+    ],
+    "Patrón dominante": [
+     "Bisagra + potencia"
+    ],
+    "Capacidades": [
+     "Fuerza · Potencia · Gimnásticos · Coordinación"
+    ],
+    "Claves de ejecución": [
+     "Las cargas registradas de un atleta no son una prescripción universal.",
+     "Evita el fallo muscular en banca y STOH; deja margen para proteger el bloque siguiente.",
+     "Si los double unders disparan la fatiga sin aportar coordinación, cambia a single unders con equivalencia temporal."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Carga objetivo: RPE 7-8 con técnica ≥8/10 durante las primeras cuatro vueltas.",
+     "Burpee pull-up escalable a burpee + remo invertido.",
+     "Sustituye 50 DU por 75 SU o 40-50 s de trabajo continuo."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/dual-density",
+   "version": 2
+  },
+  {
+   "num": "003",
+   "code": "FNF-SEP-2026-003",
+   "slug": "ladder-1000-200",
+   "titulo": "Ladder 1000 → 200",
+   "tipo": "Genuino",
+   "fecha": "2026-08-13",
+   "duracion": "75 min",
+   "duracion_min": 75,
+   "resumen": "Sostener volumen híbrido decreciente mientras aumenta la demanda muscular local.",
+   "bloques": [
+    {
+     "titulo": "Escalera",
+     "formato": "3 ciclos",
+     "instrucciones": [
+      "1000 m + 10 swings rusos · 28 kg.",
+      "800 m + 20 jumping jacks.",
+      "600 m + 30 thrusters · 2×16/10 kg.",
+      "400 m + 40 empujes de pectoral.",
+      "200 m + 50 pull-ups."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Distancia descendente y volumen accesorio ascendente, repetidos en tres ciclos."
+    ],
+    "Orientación": [
+     "Resistencia muscular híbrida"
+    ],
+    "Patrón dominante": [
+     "Full body cíclico"
+    ],
+    "Capacidades": [
+     "Resistencia · Bisagra · Empuje · Tracción"
+    ],
+    "Claves de ejecución": [
+     "Divide las dominadas antes del fallo; llegar tarde a la estrategia es llegar tarde a la técnica.",
+     "Mantén un ritmo de ergómetro conversacional en el primer ciclo y progresa después.",
+     "La subida de repeticiones exige bajar el ego antes que el rango de movimiento."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Reduce cada distancia un 20% manteniendo la lógica descendente.",
+     "Cambia pull-ups por remo invertido y conserva el volumen total.",
+     "Fracciona thrusters en series planificadas desde el inicio."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/ladder-1000-200",
+   "version": 2
+  },
+  {
+   "num": "004",
+   "code": "FNF-SEP-2026-004",
+   "slug": "assault-push-pull",
+   "titulo": "Assault · Push · Pull",
+   "tipo": "Short",
+   "fecha": "2026-08-28",
+   "duracion": "Time cap individual",
+   "duracion_min": null,
+   "resumen": "Acumular trabajo de empuje y tirón manteniendo una salida repetible en Assault Bike.",
+   "bloques": [
+    {
+     "titulo": "Entrada",
+     "formato": "Escalera 1000 → 200",
+     "instrucciones": [
+      "Trabajo de ergómetro descendente.",
+      "Superman y elevaciones de piernas entre tramos."
+     ]
+    },
+    {
+     "titulo": "Bloque principal",
+     "formato": "10 RFT",
+     "instrucciones": [
+      "10 cal Assault Bike · RPE 8 · objetivo <20 s.",
+      "10 empujes.",
+      "10 tirones."
+     ]
+    },
+    {
+     "titulo": "Finisher",
+     "formato": "Escalera 1 → 5",
+     "instrucciones": [
+      "5 s isometría de sentadilla + 5 air squats + 5 jumping squats.",
+      "15 m walking lunges tras cada escalón."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Diez exposiciones breves a RPE 8 con fatiga local progresiva de tren superior."
+    ],
+    "Orientación": [
+     "Resistencia muscular local"
+    ],
+    "Patrón dominante": [
+     "Empuje + tracción"
+    ],
+    "Capacidades": [
+     "Potencia cíclica · Empuje · Tracción · Resistencia local"
+    ],
+    "Claves de ejecución": [
+     "El objetivo de <20 s solo vale si la siguiente vuelta sigue siendo reconocible.",
+     "No sacrifiques el recorrido del empuje o del tirón para proteger el marcador.",
+     "El finisher es opcional si la técnica del tren inferior ya está degradada."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Reduce la Assault a 8/6 cal o usa una ventana de 20 s.",
+     "Ajusta las máquinas a 10 repeticiones continuas con dos repeticiones en reserva.",
+     "Elimina el salto y conserva sentadilla + zancada si el impacto no encaja en tu contexto."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/assault-push-pull",
+   "version": 2
+  },
+  {
+   "num": "005",
+   "code": "FNF-SEP-2026-005",
+   "slug": "fuerza-submaxima-31-agosto",
+   "titulo": "Fuerza submáxima",
+   "tipo": "Genuino",
+   "fecha": "2026-08-31",
+   "duracion": "5 RFT · tiempo individual",
+   "duracion_min": null,
+   "resumen": "Sostener cargas submáximas y habilidades gimnásticas bajo fatiga sin perder la calidad del patrón.",
+   "bloques": [
+    {
+     "titulo": "Activación",
+     "formato": "4 RFT",
+     "instrucciones": [
+      "250 m row.",
+      "50 single unders.",
+      "100 m run."
+     ]
+    },
+    {
+     "titulo": "Aproximación técnica",
+     "formato": "Hasta el 70% · 3 reps por escalón",
+     "instrucciones": [
+      "Progresión de deadlift y hang power clean hasta la carga de trabajo.",
+      "Dead hang e isometría de pino: 10 s → 20 s → 30 s → 20 s → 10 s."
+     ]
+    },
+    {
+     "titulo": "Bloque principal",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "5 deadlift · carga submáxima individual.",
+      "5 burpees + bar muscle-up.",
+      "100 m run.",
+      "5 hang power clean · carga submáxima individual.",
+      "5 handstand push-ups.",
+      "250 m row."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Fuerza full body de baja repetición, carrera y remo como conectores, con descansos breves elegidos para proteger la técnica."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia"
+    ],
+    "Patrón dominante": [
+     "Bisagra + tracción gimnástica"
+    ],
+    "Capacidades": [
+     "Fuerza submáxima · Potencia · Gimnásticos · Capacidad aeróbica"
+    ],
+    "Claves de ejecución": [
+     "Reserva margen en las primeras rondas: cinco repeticiones submáximas no deben convertirse en cinco intentos máximos.",
+     "En burpee + BMU, separa ambos gestos si necesitas recuperar la posición escapular antes de tirar.",
+     "Usa carrera y remo para reorganizar la respiración, no para borrar el control ganado con la barra."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Sustituye BMU por burpee + pull-up o por BMU asistido desde cajón.",
+     "Sustituye HSPU por press con mancuernas o utiliza uno o dos AbMat sin perder alineación.",
+     "Reduce carga o rondas si la técnica prevista cae por debajo de 8/10; registra la modificación."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/fuerza-submaxima-31-agosto",
+   "version": 2
+  },
+  {
+   "num": "006",
+   "code": "FNF-SEP-2026-006",
+   "slug": "emom-control-54",
+   "titulo": "EMOM · Control 54",
+   "tipo": "Genuino",
+   "fecha": "2026-09-05",
+   "duracion": "64 min",
+   "duracion_min": 64,
+   "resumen": "Sostener densidad full body sin perder criterio técnico entre estaciones.",
+   "bloques": [
+    {
+     "titulo": "Preparación",
+     "formato": "10 min",
+     "instrucciones": [
+      "Movilidad activa y aproximación específica a los seis puestos."
+     ]
+    },
+    {
+     "titulo": "Bloque principal",
+     "formato": "54 min · 3 vueltas de 18 min · 3 min por puesto",
+     "instrucciones": [
+      "10 desplazamientos con cuerda de combate + 5 ondas verticales antes de cada desplazamiento.",
+      "Empuje de trineo por 5 postes: 1, 2, 3, 4 y 5 burpees al alcanzar cada poste.",
+      "Farmer carry 80 m: 5 flexiones cada 20 m.",
+      "25 saltos de comba + sprint · 4 veces.",
+      "Complex · 2 vueltas: 5 DL + 4 HPC + 3 FSQ + 2 STOH + 1 thruster · 40/25 kg.",
+      "5 pull-ups."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Esfuerzo continuo, transiciones cortas y descansos ganados por ejecución."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia full body"
+    ],
+    "Patrón dominante": [
+     "Locomoción + patrones múltiples"
+    ],
+    "Capacidades": [
+     "Fuerza-resistencia · Locomoción · Grip · Potencia cíclica"
+    ],
+    "Claves de ejecución": [
+     "La primera vuelta debe parecer controlada; la tercera revelará si la dosis estaba bien elegida.",
+     "En el complex, la barra no manda: si la recepción se degrada, baja carga antes de romper el patrón.",
+     "Deja preparado el material para que la transición no se convierta en descanso encubierto."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Reduce metros o repeticiones, pero conserva la ventana de 3 minutos.",
+     "Sustituye pull-ups por remo invertido o asistencia elástica manteniendo control escapular.",
+     "Ajusta el complex a una carga con técnica prevista ≥8/10."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/emom-control-54",
+   "version": 2
+  },
+  {
+   "num": "007",
+   "code": "FNF-SEP-2026-007",
+   "slug": "2026-007",
+   "titulo": "Entrenamiento completo bajo fatiga",
+   "tipo": "Genuino",
+   "fecha": "2026-10-02",
+   "duracion": "90 min · referencia del cartel",
+   "duracion_min": 90,
+   "resumen": "Resistir, producir y mantener la calidad. Tres bloques que combinan trabajo de tren inferior y ergómetros bajo fatiga.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "Tres tramos, en el orden indicado",
+     "instrucciones": [
+      "1 km de remo + 15 high pulls con 28 kg + 5 push-ups + 5 pull-ups.",
+      "1 km de SkiErg + 15 high pulls con 28 kg + 5 push-ups + 5 pull-ups.",
+      "1 milla de Assault Bike + 15 high pulls con 28 kg + 5 push-ups + 5 pull-ups."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Sentadilla, zancadas y remo",
+     "formato": "4 RFT · tiempo individual",
+     "instrucciones": [
+      "20 goblet squats · referencia: 28 kg.",
+      "20 jumping lunges.",
+      "250 m de remo · referencia del cartel: menos de 1 minuto."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · SkiErg y trabajo de piernas",
+     "formato": "4 RFT · tiempo individual",
+     "instrucciones": [
+      "250 m de SkiErg.",
+      "12 extensiones de cuádriceps · referencia: 60 kg.",
+      "12 curls de isquiotibiales tumbado · referencia: 41 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque 3 · Assault Bike, abducción y aducción",
+     "formato": "4 RFT · tiempo individual",
+     "instrucciones": [
+      "10 calorías de Assault Bike.",
+      "10 aperturas de piernas (abducción) · referencia: 50 kg.",
+      "10 cierres de piernas (aducción) · referencia: 50 kg."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Demanda sostenida del tren inferior, trabajo cíclico en remo, SkiErg y Assault Bike, y mantenimiento del control técnico. El calentamiento incorpora tirón y empuje de tren superior."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia y capacidad aeróbica"
+    ],
+    "Patrón dominante": [
+     "Tren inferior + trabajo metabólico"
+    ],
+    "Capacidades": [
+     "Fuerza-resistencia · Capacidad aeróbica · Resistencia del tren inferior · Control técnico"
+    ],
+    "Claves de ejecución": [
+     "Respeta el orden de los ejercicios y registra el tiempo real que hayas empleado.",
+     "Registra tus cargas y cualquier adaptación en la valoración.",
+     "El RPE 7 del cartel no sustituye tu percepción del esfuerzo: indica cómo te ha resultado a ti."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Utiliza las cargas y variantes que acuerdes con tu entrenador; las del cartel son referencias."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-007",
+   "version": 1
+  },
+  {
+   "num": "008",
+   "code": "FNF-SEP-2026-008",
+   "slug": "2026-008",
+   "titulo": "Fuerza y resistencia",
+   "tipo": "Genuino",
+   "fecha": "2026-10-03",
+   "duracion": "75 min · referencia del cartel",
+   "duracion_min": 75,
+   "resumen": "Combinar potencia, gimnásticos y fuerza unilateral con trabajo de empuje, tracción y carrera, manteniendo la técnica bajo fatiga.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "Tres tramos, en el orden indicado",
+     "instrucciones": [
+      "1 km de remo + 20 swings con kettlebell de 28 kg + 20 elevaciones de piernas tumbado.",
+      "1 km de SkiErg + 20 swings con kettlebell de 28 kg + 20 elevaciones de piernas tumbado.",
+      "1 milla de Assault Bike + 20 swings con kettlebell de 28 kg + 20 elevaciones de piernas tumbado."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Potencia, gimnásticos y fuerza unilateral",
+     "formato": "5 RFT · tiempo individual",
+     "instrucciones": [
+      "40 m de trineo corriendo · carga indicada: 20 kg.",
+      "5 burpees con salto a pull-up.",
+      "5 snatches por lado · una mancuerna hexagonal de 25 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Empuje, tracción y carrera",
+     "formato": "4 RFT · tiempo individual",
+     "instrucciones": [
+      "10 empujes sentados de pectoral · 20 kg por lado.",
+      "10 empujes inclinados de pectoral · 20 kg por lado.",
+      "100 m de carrera.",
+      "10 remos sentados · 35 kg por lado.",
+      "10 jalones en polea frontal · referencia: 80% del peso corporal.",
+      "100 m de carrera."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Primer bloque con trineo, burpee con salto a pull-up y snatch unilateral. Segundo bloque con empujes y tracciones intercalados con carrera, transiciones cortas y control de ejecución."
+    ],
+    "Orientación": [
+     "Fuerza, potencia y resistencia"
+    ],
+    "Patrón dominante": [
+     "Full body · empuje, tracción y locomoción"
+    ],
+    "Capacidades": [
+     "Potencia · Fuerza unilateral · Gimnásticos · Resistencia muscular · Capacidad aeróbica"
+    ],
+    "Claves de ejecución": [
+     "Registra tus cargas, el tiempo real y cualquier adaptación o fraccionamiento.",
+     "En el snatch, 5/5 significa cinco repeticiones por cada lado con una sola mancuerna.",
+     "El RPE 7 de la infografía no sustituye tu percepción del esfuerzo: indica cómo te ha resultado a ti."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Utiliza las cargas y variantes que acuerdes con tu entrenador; las de la infografía son referencias."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-008",
+   "version": 1
+  },
+  {
+   "num": "009",
+   "code": "FNF-SEP-2026-009",
+   "slug": "2026-009",
+   "titulo": "Metabolic Density",
+   "tipo": "Short",
+   "fecha": "2026-10-03",
+   "duracion": "50 min · referencia de la sesión",
+   "duracion_min": 50,
+   "resumen": "Sostener una densidad metabólica alta con transiciones casi inmediatas y técnica estable hasta el final.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento · Remo y core",
+     "formato": "Un tramo",
+     "instrucciones": [
+      "1 km de remo.",
+      "25 crunch dobles con extensión completa, sin tocar el suelo."
+     ]
+    },
+    {
+     "titulo": "Calentamiento · SkiErg y core",
+     "formato": "Un tramo",
+     "instrucciones": [
+      "1 km de SkiErg.",
+      "25 crunch dobles."
+     ]
+    },
+    {
+     "titulo": "Calentamiento · Assault Bike y core",
+     "formato": "4 rondas · tiempo de crunch igual al tramo de bici",
+     "instrucciones": [
+      "0,3 millas de Assault Bike.",
+      "Máximos crunch dobles durante un tiempo igual al empleado en completar el tramo anterior de Assault Bike."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · SkiErg y flexiones diamante",
+     "formato": "10 RFT · RPE de referencia 8–9",
+     "instrucciones": [
+      "10 calorías de SkiErg.",
+      "5 flexiones diamante."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Assault Bike y pull-ups estrictos",
+     "formato": "10 RFT · RPE de referencia 8–9",
+     "instrucciones": [
+      "10 calorías de Assault Bike.",
+      "3 pull-ups estrictos."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Calentamiento metabólico y de core, seguido de dos bloques de diez vueltas. Dosis pequeñas de flexiones y dominadas para facilitar la continuidad; RPE de referencia 8–9 en los bloques, preservando el patrón técnico."
+    ],
+    "Orientación": [
+     "Resistencia y densidad metabólica"
+    ],
+    "Patrón dominante": [
+     "Trabajo cíclico + empuje, tracción y core"
+    ],
+    "Capacidades": [
+     "Resistencia metabólica · Producción sostenida · Empuje · Tracción estricta · Control del core"
+    ],
+    "Claves de ejecución": [
+     "Transiciones casi inmediatas: el estímulo busca continuidad y densidad entre estaciones.",
+     "Todas las series deben permanecer técnicamente limpias. Si se pierde el patrón, ajusta el ritmo antes de sacrificar ejecución.",
+     "Busca series unbroken (UBK, sin fraccionar) siempre que puedas mantener la técnica. Las dosis de fuerza son deliberadamente pequeñas.",
+     "RPE de referencia 8–9 en los bloques: exigencia alta sin romper la técnica ni las transiciones. Indica después tu propio esfuerzo percibido.",
+     "El limitante buscado es metabólico, no el fallo de un ejercicio concreto: sostener producción cuando aumenta la demanda respiratoria.",
+     "Ritmo constante desde la primera ronda. Salir demasiado rápido penaliza las últimas vueltas.",
+     "Puedes anotar en comentarios cuántos crunch dobles has completado y cómo has gestionado el ritmo."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta el ritmo si la técnica se degrada. Registra las variantes, ayudas o cambios de dosis acordados con tu entrenador."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-009",
+   "version": 1
+  },
+  {
+   "num": "010",
+   "code": "FNF-SEP-2026-010",
+   "slug": "2026-010",
+   "titulo": "Strength/Gymnastic Transitions",
+   "tipo": "Genuino",
+   "fecha": "2026-10-05",
+   "duracion": "≈70–80 min · referencia de la sesión",
+   "duracion_min": null,
+   "resumen": "Combinar fuerza, gimnásticos y carrera con transiciones cortas, conservando la técnica y ajustando las series cuando aparezca un limitante.",
+   "bloques": [
+    {
+     "titulo": "Preparación · Trabajo cervical",
+     "formato": "Dosis no especificada",
+     "instrucciones": [
+      "Trabajo cervical."
+     ]
+    },
+    {
+     "titulo": "Preparación · Remo y brazos",
+     "formato": "1 km Row + Tabata",
+     "instrucciones": [
+      "1 km de remo.",
+      "Tabata de bíceps y tríceps."
+     ]
+    },
+    {
+     "titulo": "Preparación · Remo y Superman",
+     "formato": "1 km Row + Tabata",
+     "instrucciones": [
+      "1 km de remo.",
+      "Tabata de Superman con goma."
+     ]
+    },
+    {
+     "titulo": "Preparación · Carrera y T2B",
+     "formato": "10 rondas · RPE de carrera 6–7",
+     "instrucciones": [
+      "100 m de carrera · RPE de referencia 6–7.",
+      "10 Toes-to-Bar (T2B)."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Fuerza y Bar Muscle-Up",
+     "formato": "4 RFT · cuatro rondas por tiempo",
+     "instrucciones": [
+      "5 Deadlift (peso muerto) · 100 kg de referencia.",
+      "200 m de carrera.",
+      "5 Bar Muscle-Up (BMU).",
+      "5 Burpee Over The Bar (burpee sobre la barra)."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Fuerza, carrera y empuje",
+     "formato": "4 RFT · cuatro rondas por tiempo",
+     "instrucciones": [
+      "5 Clean & Jerk · 60 kg de referencia.",
+      "200 m de carrera.",
+      "5 pull-ups.",
+      "5 Bench Press (press de banca) · 60 kg de referencia."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Dos bloques de cuatro rondas por tiempo (RFT). El primer bloque combina peso muerto, carrera y tracción gimnástica con Bar Muscle-Up; el segundo alterna Clean & Jerk, carrera, pull-ups y press de banca. La lectura de la sesión distingue el esfuerzo acumulado de la pérdida de técnica."
+    ],
+    "Orientación": [
+     "Fuerza, gimnásticos y carrera"
+    ],
+    "Patrón dominante": [
+     "Full body · bisagra, tracción, empuje y locomoción"
+    ],
+    "Capacidades": [
+     "Fuerza · Coordinación gimnástica · Resistencia · Control del core · Técnica bajo fatiga"
+    ],
+    "Claves de ejecución": [
+     "Mantén transiciones cortas y un ritmo que permita conservar la técnica durante las cuatro rondas.",
+     "UBK significa completar la serie sin fraccionarla. Si necesitas dividirla para mantener la ejecución, registra cómo lo has hecho.",
+     "Fraccionar voluntariamente antes del fallo puede conservar la técnica: anota el ejercicio, la ronda y el reparto de repeticiones.",
+     "Distingue en tus impresiones el esfuerzo general del ejercicio que te ha limitado.",
+     "El volumen principal suma 1.600 m de carrera y 20 repeticiones de cada uno de los seis ejercicios. Con las cargas de referencia, DL, C&J y press de banca suman 4.400 kg de tonelaje externo; se excluye la preparación.",
+     "No se ha indicado un RPE global objetivo. Registra tu propio esfuerzo percibido al terminar."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta cargas y variantes gimnásticas con el entrenador según tu nivel. Registra las adaptaciones y el fraccionamiento que hayas utilizado."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-010",
+   "version": 2
+  },
+  {
+   "num": "011",
+   "code": "FNF-SEP-2026-011",
+   "slug": "2026-011",
+   "titulo": "Unilateral Power Density",
+   "tipo": "Genuino",
+   "fecha": "2026-10-07",
+   "duracion": "60 min · referencia de la sesión",
+   "duracion_min": 60,
+   "resumen": "Sostener continuidad y transiciones cortas en trabajo con kettlebell, carrera y remo, conservando recepción, rack y control overhead bajo fatiga.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "Preparación escapular y overhead",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "Movilidad de hombro con goma fina.",
+      "Tabata alternando HS Hold (sostén en posición de pino) y Dead Hang (suspensión de la barra)."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Remo, swings y carrera",
+     "formato": "5 RFT · cinco rondas por tiempo",
+     "instrucciones": [
+      "10 calorías de remo.",
+      "10 Russian Swing.",
+      "100 m de carrera.",
+      "10 American Swing."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Complex unilateral y carrera",
+     "formato": "5 RFT · mismo trabajo con ambos brazos",
+     "instrucciones": [
+      "Kettlebell: 24 kg de referencia. Completa el siguiente complex con un brazo.",
+      "5 Hang Power Clean.",
+      "4 Clean & Jerk.",
+      "3 Squat Clean.",
+      "2 Thrusters.",
+      "1 Front Squat.",
+      "100 m de carrera · RPE de referencia 7.",
+      "Repite el complex completo con el otro brazo y después otros 100 m de carrera."
+     ]
+    },
+    {
+     "titulo": "Finisher · Pull-ups",
+     "formato": "50 Pull-Ups For Time",
+     "instrucciones": [
+      "Completa 50 pull-ups por tiempo."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Primer bloque de cinco rondas de remo, swings y carrera. Segundo bloque de cinco rondas con un complex unilateral de 15 repeticiones por brazo, seguido de 100 m de carrera después de cada complex. Finisher de 50 pull-ups por tiempo."
+    ],
+    "Orientación": [
+     "Potencia unilateral y densidad metabólica"
+    ],
+    "Patrón dominante": [
+     "Full body · bisagra, recepción, sentadilla, empuje overhead y tracción"
+    ],
+    "Capacidades": [
+     "Potencia unilateral · Resistencia metabólica · Control overhead · Agarre · Tracción · Control del core"
+    ],
+    "Claves de ejecución": [
+     "Mantén continuidad sin acelerar a costa del patrón. Las transiciones deben ser cortas y bajo control.",
+     "Mantén la kettlebell estable y una trayectoria limpia durante todas las fases del complex.",
+     "Prioriza la recepción, el control del rack y la posición overhead.",
+     "Carrera del bloque 2 a RPE de referencia 7: regula el ritmo para conservar la ejecución del siguiente complex.",
+     "Si aparece degradación técnica, reduce el ritmo antes de llegar al fallo. Divide las series si lo necesitas para conservar el patrón.",
+     "UBK significa completar el complex sin fraccionar. Todos salieron UBK en el registro de referencia; indica cómo han salido los tuyos.",
+     "Puedes anotar el tiempo del finisher, el fraccionamiento y cualquier limitante en tus impresiones. El tiempo de sesión del formulario corresponde al entrenamiento completo.",
+     "Volumen principal: 300 repeticiones directas (100 swings + 150 del complex + 50 pull-ups) y 50 calorías de remo. La lectura de carrera tras cada brazo suma 1.500 m entre ambos bloques. El tonelaje conocido de 3.600 kg incluye solo el complex a 24 kg; falta la carga de los swings."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Acuerda con tu entrenador las cargas y las variantes de pino, suspensión, swings y pull-ups que permitan conservar los patrones. Registra las adaptaciones utilizadas."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-011",
+   "version": 1
+  },
+  {
+   "num": "012",
+   "code": "FNF-SEP-2026-012",
+   "slug": "2026-012",
+   "titulo": "Barbell Complex · Strength Under Fatigue",
+   "tipo": "Genuino",
+   "fecha": "2026-10-14",
+   "duracion": "≈70 min · referencia de la sesión",
+   "duracion_min": null,
+   "resumen": "Acumular trabajo de comba y carrera o remo, sostener la técnica del complex con barra y gestionar el esfuerzo en el bloque final de fuerza y gimnásticos.",
+   "bloques": [
+    {
+     "titulo": "Preparación · Cervical y hombro",
+     "formato": "Movilidad",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "Movilidad de hombro con goma fina."
+     ]
+    },
+    {
+     "titulo": "Preparación · Comba, carrera, core y barra",
+     "formato": "3 RFT · tres rondas por tiempo",
+     "instrucciones": [
+      "50 Single Unders (SU, saltos simples de comba).",
+      "100 m de carrera.",
+      "10 Knees-to-Chest desde rack.",
+      "5 Thrusters con barra."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Comba, locomoción y complex",
+     "formato": "3 RFT · tres rondas por tiempo",
+     "instrucciones": [
+      "50 Double Unders (DU) o 100 Single Unders (SU).",
+      "300 m de carrera o 500 m de remo.",
+      "Complex con barra · cargas de referencia: 40 / 25 kg.",
+      "10 STOH (Shoulder-to-Overhead, de hombros a posición overhead).",
+      "8 Hang Power Clean.",
+      "6 Front Squat.",
+      "4 Clean & Jerk.",
+      "2 Squat Clean."
+     ]
+    },
+    {
+     "titulo": "Entre bloques · Aproximaciones específicas",
+     "formato": "Preparación para B2",
+     "instrucciones": [
+      "Aproximaciones al Deadlift.",
+      "Aproximaciones al Bench Press."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Fuerza y gimnásticos",
+     "formato": "3 RFT · tres rondas por tiempo",
+     "instrucciones": [
+      "100 m de carrera o 10 calorías de remo.",
+      "10 Deadlift (peso muerto) · 110 kg de referencia.",
+      "10 Bench Press (press de banca) · 65 kg de referencia.",
+      "100 m de carrera o 10 calorías de remo.",
+      "10 Pull-Ups.",
+      "10 Diamond Push-Ups (flexiones diamante)."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Preparación de tres rondas, seguida de dos bloques de tres rondas por tiempo (RFT). El B1 construye fatiga con comba, carrera o remo y un complex de 30 repeticiones. Entre bloques se realizan aproximaciones específicas al peso muerto y press de banca. El B2 alterna locomoción, fuerza y gimnásticos para observar cómo cambia la estrategia cuando aparece un limitante."
+    ],
+    "Orientación": [
+     "Fuerza bajo fatiga y continuidad técnica"
+    ],
+    "Patrón dominante": [
+     "Full body · empuje, tracción, bisagra, sentadilla y locomoción"
+    ],
+    "Capacidades": [
+     "Fuerza · Resistencia muscular · Coordinación con barra · Control del rack y overhead · Control del core · Gestión del esfuerzo"
+    ],
+    "Claves de ejecución": [
+     "Conserva el orden del complex y la calidad de recepción, rack y posición overhead.",
+     "UBK significa sin fraccionar: los tres complex del B1 salieron UBK en la ejecución de referencia. Anota cómo han salido los tuyos.",
+     "Mantén continuidad y transiciones cortas, ajustando el ritmo cuando aumente el esfuerzo.",
+     "La carrera se realizó a RPE 8 en el registro de referencia. El RPE global se describió como alto, sin una cifra concreta: registra tu propio esfuerzo.",
+     "Fracciona antes de sacrificar el patrón si lo necesitas. Indica ejercicio, ronda y reparto de repeticiones.",
+     "En la ejecución de referencia, el limitante apareció en el empuje del B2, especialmente Bench Press y Diamond Push-Ups en R3. Registra tu propio limitante.",
+     "Puedes añadir tiempos por ronda, cambios de ritmo y las alternativas utilizadas (DU/SU y carrera/remo) en tus impresiones.",
+     "Si haces toda la locomoción mediante carrera, el total es 1.800 m incluyendo la preparación. Si usas remo, registra cada modalidad por separado; las calorías de remo no equivalen al gasto energético total."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta con tu entrenador la carga del complex y los movimientos de fuerza, la variante de comba y los gimnásticos según tu nivel. Conserva la intención de trabajo y registra las adaptaciones."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-012",
+   "version": 2
+  },
+  {
+   "num": "013",
+   "code": "FNF-SEP-2026-013",
+   "slug": "2026-013",
+   "titulo": "Fuerza + Gimnástico + Densidad",
+   "tipo": "Genuino",
+   "fecha": "2026-10-20",
+   "duracion": "60 min · referencia de la sesión",
+   "duracion_min": 60,
+   "resumen": "Acumular trabajo útil, sostener la intensidad y observar la técnica al combinar fuerza, gimnásticos y carrera con una dinámica continua.",
+   "bloques": [
+    {
+     "titulo": "Preparación · Cervical y hombro",
+     "formato": "Movilidad",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "Movilidad de hombro."
+     ]
+    },
+    {
+     "titulo": "Preparación · Core",
+     "formato": "Escalera 25–20–15–10",
+     "instrucciones": [
+      "Oblicuos rodilla-codo.",
+      "Double Crunch.",
+      "Oblicuos en plancha lateral.",
+      "Plancha con piernas extendidas.",
+      "Hollow.",
+      "Al terminar: 20 segundos de Hollow Rock."
+     ]
+    },
+    {
+     "titulo": "Preparación · Carrera y fuerza unilateral",
+     "formato": "Progresión 3/3 → 4/4 → 5/5",
+     "instrucciones": [
+      "50 m de carrera.",
+      "5 Push-Ups.",
+      "50 m de carrera.",
+      "Clean & Jerk: 3/3, después 4/4 y finalmente 5/5.",
+      "50 m de carrera.",
+      "5 Push-Ups.",
+      "50 m de carrera.",
+      "Snatch: 3/3, después 4/4 y finalmente 5/5."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Gimnásticos y densidad",
+     "formato": "5 RFT · cinco rondas por tiempo",
+     "instrucciones": [
+      "5 Pull-Ups.",
+      "5 Burpees + salto a Pull-Up.",
+      "5 Diamond Push-Ups.",
+      "Después de cada ronda, elige UNA opción: 50 Single Unders, O 100 m de carrera, O 10 calorías de remo."
+     ]
+    },
+    {
+     "titulo": "Entre bloques · Aproximaciones de fuerza",
+     "formato": "≈8 min",
+     "instrucciones": [
+      "Preparación específica y aproximaciones al Deadlift.",
+      "Preparación específica y aproximaciones al Bench Press."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Fuerza y densidad",
+     "formato": "5 RFT · cinco rondas por tiempo",
+     "instrucciones": [
+      "5 Deadlift · 120 kg de referencia.",
+      "5 Burpees Over the Bar.",
+      "5 Bench Press · 70 kg de referencia.",
+      "Después de cada ronda, elige UNA opción: 50 Single Unders, O 100 m de carrera, O 10 calorías de remo."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Preparación cervical, de hombro y core, seguida de una progresión unilateral con carrera. Dos bloques de cinco rondas por tiempo (RFT): primero gimnásticos y después fuerza con barra. Después de cada ronda se elige una sola opción metabólica: 50 Single Unders, 100 m de carrera o 10 calorías de remo. Aproximadamente ocho minutos de aproximaciones a DL y Bench Press entre bloques."
+    ],
+    "Orientación": [
+     "Fuerza, gimnásticos y densidad"
+    ],
+    "Patrón dominante": [
+     "Full body · empuje, tracción, bisagra, core y locomoción"
+    ],
+    "Capacidades": [
+     "Fuerza · Resistencia muscular · Gimnásticos · Coordinación unilateral · Control del core · Gestión del esfuerzo"
+    ],
+    "Claves de ejecución": [
+     "Mantén la dinámica continua y una intensidad que permita conservar el patrón técnico.",
+     "Los tramos de 100 m de carrera tienen RPE de referencia 6. El RPE medio 7 corresponde a la ejecución aportada; registra tu propio esfuerzo global.",
+     "UBK significa completar las series sin fraccionarlas. El registro aportado describe todos los ejercicios y repeticiones UBK.",
+     "Observa dónde cambia tu respuesta con la fatiga. Anota el ejercicio, la ronda y cómo has gestionado el esfuerzo.",
+     "En la ejecución de referencia, el punto crítico fue el Bench Press desde la primera ronda, con mejor gestión en las dos últimas.",
+     "Indica en tus impresiones qué opción elegiste tras cada ronda (50 SU, 100 m de carrera o 10 cal de remo), así como las adaptaciones y cualquier fraccionamiento.",
+     "La duración de 60 min y las 560 kcal pertenecen al registro aportado: no se asignan como resultados de otros atletas."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Acuerda con tu entrenador las cargas, las variantes gimnásticas y las opciones de locomoción que permitan conservar el trabajo previsto y la técnica. Registra las adaptaciones realizadas."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-013",
+   "version": 2
+  },
+  {
+   "num": "014",
+   "code": "FNF-SEP-2026-014",
+   "slug": "2026-014",
+   "titulo": "Gimnásticos · Farmer Carry · Autorregulación",
+   "tipo": "Genuino",
+   "fecha": "2026-10-21",
+   "duracion": "60 min · sesión realizada",
+   "duracion_min": 60,
+   "resumen": "Sostener un ritmo continuo y el control técnico combinando gimnásticos, STOH, farmer carry y carrera. Sesión realizada: preparación, bloque 1 y aproximaciones. El bloque 2 se omitió por decisión del entrenador ante la fatiga acumulada del grupo.",
+   "bloques": [
+    {
+     "titulo": "Preparación · Cervical y core",
+     "formato": "Realizado",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "25/25 abdominales oblicuos.",
+      "20 Double Crunch.",
+      "15/15 Flutter Kicks.",
+      "10 Double Crunch con extensión de piernas."
+     ]
+    },
+    {
+     "titulo": "Calentamiento por parejas",
+     "formato": "4 RFT por parejas",
+     "instrucciones": [
+      "Atleta A: 250 m de remo en menos de 1 minuto.",
+      "Atleta B: 50 Single Unders + 15 segundos de movilidad con goma + 15 segundos de Dead Hang en rack."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Gimnásticos, carry y carrera",
+     "formato": "5 RFT · REALIZADO",
+     "instrucciones": [
+      "5 Chest-to-Bar (C2B) + 5 flexiones · ambas series UBK.",
+      "5 Toes-to-Bar (T2B) + 5/5 Shoulder-to-Overhead (STOH) · ambas series UBK. Carga de STOH: 25/17,5 kg.",
+      "100 m Farmer Carry · dos cargas de 32 kg o dos de 24 kg.",
+      "300 m de carrera."
+     ]
+    },
+    {
+     "titulo": "Aproximaciones de fuerza",
+     "formato": "Realizadas · preparación específica",
+     "instrucciones": [
+      "Deadlift (DL): aproximación a 90 kg.",
+      "Back Squat: aproximación a 70 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · PREVISTO, NO REALIZADO",
+     "formato": "5 RFT previstos · bloque omitido",
+     "instrucciones": [
+      "5 Back Squat.",
+      "5 Deadlift.",
+      "5 Burpees Over the Bar.",
+      "100 m de carrera O 10 calorías de remo: una de las dos opciones."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Preparación cervical y de core, seguida de cuatro rondas por parejas y cinco rondas de gimnásticos, trabajo unilateral, transporte de cargas y carrera. Se realizaron aproximaciones a peso muerto y sentadilla. El segundo bloque previsto se canceló al valorar el cansancio acumulado de los últimos días."
+    ],
+    "Orientación": [
+     "Gimnásticos, transporte de cargas y gestión de la fatiga"
+    ],
+    "Patrón dominante": [
+     "Full body · tracción, empuje, core y locomoción"
+    ],
+    "Capacidades": [
+     "Gimnásticos · Resistencia muscular · Control motor · Agarre · Transporte de cargas · Gestión del esfuerzo"
+    ],
+    "Claves de ejecución": [
+     "Mantén un ritmo constante y transiciones compatibles con una ejecución controlada.",
+     "Conserva las parejas C2B + flexiones y T2B + STOH, con las series UBK indicadas; adapta con el entrenador si necesitas fraccionar.",
+     "Indica si el farmer carry te obligó a parar, soltar las cargas o reducir el ritmo, y cómo afectó a la carrera posterior.",
+     "Valora el trabajo que realmente hiciste. Puedes anotar «B2 omitido por decisión del entrenador» y cualquier otra adaptación.",
+     "Los 60 min y las 665 kcal son datos del registro de Jorge. Cada atleta registra sus propias sensaciones; no se ha aportado un RPE global numérico para esta sesión."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta con el entrenador las variantes gimnásticas, las cargas y la distancia del carry para conservar el control técnico. Registra las modificaciones.",
+     "La decisión de omitir el bloque 2 forma parte del registro de esta sesión; no es trabajo pendiente que deba recuperarse al terminar."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-014",
+   "version": 1
+  },
+  {
+   "num": "015",
+   "code": "FNF-SEP-2026-015",
+   "slug": "2026-015",
+   "titulo": "Squat · Sled Run · Walking Lunges",
+   "tipo": "Genuino",
+   "fecha": "2026-10-22",
+   "duracion": "70 min · registro de la sesión",
+   "duracion_min": 70,
+   "resumen": "Combinar sentadillas y zancadas con carrera resistida, manteniendo transiciones cortas y gestionando la elevada demanda tras cada tramo de trineo.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento genérico y cíclico",
+     "formato": "Preparación",
+     "instrucciones": [
+      "Calentamiento genérico.",
+      "1 km Row.",
+      "1 km SkiErg.",
+      "1 milla Assault Bike."
+     ]
+    },
+    {
+     "titulo": "Aproximaciones · Back Squat y Goblet Squat",
+     "formato": "Preparación específica",
+     "instrucciones": [
+      "Back Squat · referencia aportada: 60/40 kg.",
+      "Goblet Squat · referencia aportada: 30/20 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque único · Sentadilla, trineo y zancadas",
+     "formato": "5 RFT · cinco rondas por tiempo",
+     "instrucciones": [
+      "10 Back Squat.",
+      "40 m de carrera con trineo · RPE 9.",
+      "10 Goblet Squat.",
+      "40 m de carrera con trineo · RPE 9.",
+      "15 m Walking Lunges · 2×15 kg o 2×10 kg."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Calentamiento genérico y cíclico, aproximaciones a Back Squat y Goblet Squat, y un único bloque de cinco rondas por tiempo. Dos tramos de 40 m con trineo a RPE 9 por ronda. Las pausas entre rondas fueron mínimas, destinadas a hidratar."
+    ],
+    "Orientación": [
+     "Sentadilla, locomoción resistida y resistencia muscular"
+    ],
+    "Patrón dominante": [
+     "Dominante de rodilla · sentadilla, carrera con trineo y zancadas"
+    ],
+    "Capacidades": [
+     "Resistencia muscular de piernas · Locomoción resistida · Demanda metabólica · Control de la carga · Gestión del esfuerzo"
+    ],
+    "Claves de ejecución": [
+     "Gestiona especialmente la transición del trineo a las sentadillas o zancadas: fue el estímulo descrito como más demandante.",
+     "Los tramos de trineo se indican a RPE 9; el RPE global 8 corresponde al registro aportado. Cada atleta debe valorar su esfuerzo real.",
+     "Mantén transiciones cortas compatibles con el control de los ejercicios y aprovecha la pausa entre rondas para hidratar.",
+     "Anota dónde necesitaste parar, cómo cambió el ritmo y si adaptaste carga, distancia o variante.",
+     "Los 70 min y las 610 kcal son datos del registro de referencia; no se asignan automáticamente a los demás atletas."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Acuerda con el entrenador las cargas y el ritmo que permitan conservar el control técnico. Registra cualquier modificación de distancia, carga o variante."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-015",
+   "version": 1
+  },
+  {
+   "num": "016",
+   "code": "FNF-SEP-2026-016",
+   "slug": "2026-016",
+   "titulo": "Equipos de 3 · Cuatro Bloques EMOM",
+   "tipo": "Genuino",
+   "fecha": "2026-10-25",
+   "duracion": "60 min de reloj principal · preparación aparte",
+   "duracion_min": 60,
+   "resumen": "Organiza tu equipo de tres para el domingo 25 de octubre. Dos atletas trabajan simultáneamente y uno recupera, rotando cada minuto. Cuatro bloques de 12 minutos, cada uno seguido de 300 m de carrera para todos dentro de una ventana de tres minutos.",
+   "bloques": [
+    {
+     "titulo": "Antes del reloj · Calentamiento y aproximaciones",
+     "formato": "Preparación propuesta · ≈12–15 min",
+     "instrucciones": [
+      "Carrera suave y movilidad de tobillo, cadera, hombro y muñeca.",
+      "Dos vueltas tranquilas: 5 sentadillas, 5 bisagras de cadera, 4 zancadas atrás por lado, 4 flexiones y 10 segundos de suspensión.",
+      "Aproximaciones progresivas con pocas repeticiones a Thruster, Devil Press, Clean & Jerk y Deadlift.",
+      "Preparad las cargas y los puestos antes de iniciar el reloj principal."
+     ]
+    },
+    {
+     "titulo": "Cómo rotamos · Dos trabajan y uno recupera",
+     "formato": "Cambio cada minuto",
+     "instrucciones": [
+      "Minuto 1: atleta 1 en A, atleta 2 en B y atleta 3 recuperando.",
+      "Minuto 2: atleta 3 en A, atleta 1 en B y atleta 2 recuperando.",
+      "Minuto 3: atleta 2 en A, atleta 3 en B y atleta 1 recuperando.",
+      "Repetid este ciclo cuatro veces hasta completar los 12 minutos de cada bloque.",
+      "Cada atleta completa cuatro exposiciones a A y cuatro a B. Al terminar cada bloque corren los tres."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Goblet Squat y burpees",
+     "formato": "00:00–12:00 EMOM + 12:00–15:00 carrera",
+     "instrucciones": [
+      "A · 1 minuto: 15 Goblet Squat con una kettlebell de 32/24 kg.",
+      "B · 1 minuto: 15 burpees.",
+      "Al terminar los 12 minutos: 300 m de carrera para TODOS, dentro de la ventana de 3 minutos."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Jumping Lunges y burpee–pull-up",
+     "formato": "15:00–27:00 EMOM + 27:00–30:00 carrera",
+     "instrucciones": [
+      "A · 1 minuto: 30 Jumping Lunges totales · 15 por pierna.",
+      "B · 1 minuto: 10 combinaciones de un burpee + una Pull-Up.",
+      "Al terminar los 12 minutos: 300 m de carrera para TODOS, dentro de la ventana de 3 minutos."
+     ]
+    },
+    {
+     "titulo": "Bloque 3 · Thrusters y Devil Press unilateral",
+     "formato": "30:00–42:00 EMOM + 42:00–45:00 carrera",
+     "instrucciones": [
+      "A · 1 minuto: 15 Thrusters con DOS mancuernas de 15 kg o DOS de 10 kg · peso de cada mancuerna.",
+      "B · 1 minuto: 12 Devil Press alternos con UNA mancuerna de 25/17 kg · 12 totales, 6 por brazo.",
+      "Al terminar los 12 minutos: 300 m de carrera para TODOS, dentro de la ventana de 3 minutos."
+     ]
+    },
+    {
+     "titulo": "Bloque 4 · Clean & Jerk y burpee–deadlift",
+     "formato": "45:00–57:00 EMOM + 57:00–60:00 carrera",
+     "instrucciones": [
+      "A · 1 minuto: 10/10 Clean & Jerk con UNA mancuerna de 25/17 kg · 20 repeticiones totales, 10 por brazo.",
+      "B · 1 minuto: 12 combinaciones de un burpee + un Deadlift con DOS kettlebells de 32 kg o DOS de 24 kg · peso de cada kettlebell.",
+      "Al terminar los 12 minutos: 300 m de carrera para TODOS, también después de este cuarto bloque, dentro de la ventana final de 3 minutos."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Sesión planificada con reloj continuo de 60 minutos: 4 × (12’ EMOM + 3’ carrera). Cada atleta repite cuatro veces la secuencia A → B → recuperación en cada bloque: cuatro exposiciones a cada ejercicio, ocho ventanas de trabajo de un minuto y cuatro de recuperación. La dosis de cada ejercicio se completa dentro de su minuto. Las cargas y repeticiones son referencias que el entrenador adapta por nivel."
+    ],
+    "Orientación": [
+     "Resistencia muscular y demanda metabólica en equipo"
+    ],
+    "Patrón dominante": [
+     "Full body · pierna, empuje, tracción, bisagra y control del core"
+    ],
+    "Capacidades": [
+     "Resistencia muscular · Demanda metabólica · Control técnico · Coordinación unilateral · Gestión del esfuerzo · Cooperación"
+    ],
+    "Claves de ejecución": [
+     "Formad equipos de tres y acordad el puesto inicial de cada atleta antes de empezar.",
+     "Dos atletas trabajan a la vez y uno recupera. Cambiad de puesto al inicio de cada minuto.",
+     "Todos los atletas realizan las cuatro carreras, incluida la última: 300 m dentro de cada ventana de 3 minutos.",
+     "Las repeticiones indicadas son referencias avanzadas; el entrenador adapta cargas y dosis a cada atleta para completar el trabajo con control y margen para rotar.",
+     "Comprobad especialmente el tiempo de Devil Press, Clean & Jerk y burpee–deadlift con las cargas previstas antes de iniciar el reloj.",
+     "Si una dosis invade repetidamente el siguiente minuto o se pierde el patrón técnico, ajustadla con el entrenador.",
+     "Después de entrenar, cada atleta guarda su valoración individual e indica sus cargas, adaptaciones y el ejercicio o bloque que más le haya condicionado."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Asignar antes de empezar las cargas y dosis individuales. Mantener la rotación y registrar las adaptaciones realizadas.",
+     "Opciones propuestas para acordar con el entrenador: 10–12 Thrusters, 6–8 Devil Press totales, 6/6–8/8 Clean & Jerk y 8–10 combinaciones burpee–deadlift.",
+     "Acordar con el entrenador variantes de dominada y zancada si son necesarias, y comprobar que el recorrido de carrera permite regresar al puesto dentro de la ventana de tres minutos."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-016",
+   "version": 1
+  },
+  {
+   "num": "017",
+   "code": "FNF-SEP-2026-017",
+   "slug": "2026-017",
+   "titulo": "Row Ladder · Hang Power Clean · Continuidad",
+   "tipo": "Genuino",
+   "fecha": "2026-10-26",
+   "duracion": "≈70 min · registro de la sesión",
+   "duracion_min": 70,
+   "resumen": "Sostener la cadencia del entrenamiento ajustando el ritmo para completar las series de Hang Power Clean y flexiones diamante UBK, con transiciones prácticamente inmediatas y pausas mínimas.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento · Cervical, movilidad y abdominales",
+     "formato": "Preparación",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "Movilidad con goma fina para hombros y brazos.",
+      "300 abdominales exigentes y variados en total, a elección del atleta, distribuidos en 12 tandas de 25."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Row + escalera de chin-ups",
+     "formato": "10 rondas · escalera 1 → 10",
+     "instrucciones": [
+      "10 calorías de remo en CADA ronda · RPE de referencia 8–9.",
+      "Dominadas supinas (Chin-Ups): 1 en la ronda 1, 2 en la ronda 2, 3 en la ronda 3… hasta 10 en la ronda 10.",
+      "Orden de cada ronda: primero las 10 calorías de remo y después las dominadas de esa ronda."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Hang Power Clean, carrera y diamantes",
+     "formato": "10 rondas",
+     "instrucciones": [
+      "10 Hang Power Clean · barra de referencia RX: 60/35 kg · serie UBK.",
+      "50 m de carrera · RPE de referencia 6–7.",
+      "10 flexiones diamante · serie UBK.",
+      "50 m de carrera · RPE de referencia 6–7.",
+      "Repite la secuencia hasta completar las diez rondas."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Preparación cervical, movilidad de tren superior con goma fina y 300 abdominales exigentes a elección del atleta, en tandas de 25. Bloque 1 de diez rondas con 10 calorías de remo constantes y escalera de dominadas supinas de una a diez repeticiones. Bloque 2 de diez rondas con Hang Power Clean, dos tramos de 50 m de carrera y flexiones diamante. La ejecución de referencia prioriza un ritmo constante para sostener las series sin fraccionar."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia y continuidad bajo fatiga"
+    ],
+    "Patrón dominante": [
+     "Full body · tracción, bisagra, extensión de piernas, empuje y core"
+    ],
+    "Capacidades": [
+     "Resistencia muscular · Tracción vertical · Producción con barra · Demanda metabólica · Control del core · Gestión del ritmo"
+    ],
+    "Claves de ejecución": [
+     "Mantén un ritmo que puedas repetir en las diez rondas, con margen para sostener la ejecución de las series.",
+     "La referencia UBK corresponde al Hang Power Clean y a las flexiones diamante. Registra cualquier fraccionamiento o ajuste que hayas necesitado.",
+     "En el remo, prioriza una palada controlada y consistente. La consigna de producción no obliga a alcanzar una caloría en cada palada.",
+     "RPE de referencia: 8–9 en remo y 6–7 en carrera. El RPE global 7 corresponde al registro de Jorge; cada atleta valora el suyo.",
+     "Anota qué estación te condicionó más, si cambió la cadencia entre rondas y cómo gestionaste las pausas.",
+     "Los ≈70 min y ≈700 kcal pertenecen al registro de referencia y no se asignan a otros atletas."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta con el entrenador la carga del clean y las variantes de dominada o flexión que te permitan mantener el control técnico. Registra tu dosis y las adaptaciones.",
+     "Si la ejecución se deteriora, introduce la pausa o el fraccionamiento necesarios y revisa la carga con el entrenador; la referencia UBK debe acompañar una ejecución controlada."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-017",
+   "version": 2
+  },
+  {
+   "num": "018",
+   "code": "FNF-SEP-2026-018",
+   "slug": "2026-018",
+   "titulo": "Escaleras de Ergómetro · Tren Superior",
+   "tipo": "Genuino",
+   "fecha": "2026-10-27",
+   "duracion": "60 min · registro de la sesión",
+   "duracion_min": 60,
+   "resumen": "Enlazar trabajo de ergómetro con series de tren superior a ritmo continuo. Ajustar las cargas para que las últimas repeticiones resulten exigentes manteniendo el control de la ejecución.",
+   "bloques": [
+    {
+     "titulo": "Bloque 1 · Row + bíceps y tríceps",
+     "formato": "Escalera 1.000 → 200 m · cinco tramos",
+     "instrucciones": [
+      "1.000 m Row + 10 Curl de Bíceps en polea + 10 Extensiones de Tríceps en polea.",
+      "800 m Row + 10 Curl de Bíceps + 10 Extensiones de Tríceps.",
+      "600 m Row + 10 Curl de Bíceps + 10 Extensiones de Tríceps.",
+      "400 m Row + 10 Curl de Bíceps + 10 Extensiones de Tríceps.",
+      "200 m Row + 10 Curl de Bíceps + 10 Extensiones de Tríceps."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · SkiErg + remo sentado",
+     "formato": "Escalera 1.000 → 200 m · cinco tramos",
+     "instrucciones": [
+      "1.000 m SkiErg + 15 repeticiones de Remo Sentado.",
+      "800 m SkiErg + 15 repeticiones de Remo Sentado.",
+      "600 m SkiErg + 15 repeticiones de Remo Sentado.",
+      "400 m SkiErg + 15 repeticiones de Remo Sentado.",
+      "200 m SkiErg + 15 repeticiones de Remo Sentado."
+     ]
+    },
+    {
+     "titulo": "Bloque 3 · Assault Bike + pectoral sentado",
+     "formato": "10 rondas",
+     "instrucciones": [
+      "10 calorías de Assault Bike.",
+      "10 repeticiones de Empuje de Pectoral Sentado.",
+      "Repetir la pareja hasta completar las diez rondas."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Dos escaleras descendentes de 1.000–800–600–400–200 m: la primera en remo, intercalando curl de bíceps y extensión de tríceps en polea; la segunda en SkiErg, intercalando remo sentado. Cierre de diez rondas de 10 calorías de Assault Bike y 10 empujes de pectoral sentado. Si la bici está ocupada, se permiten 10 calorías de otro ergómetro. Los tres bloques se realizan seguidos, con pausas para hidratar."
+    ],
+    "Orientación": [
+     "Trabajo cíclico y fuerza-resistencia del tren superior"
+    ],
+    "Patrón dominante": [
+     "Tracción y empuje del tren superior · brazos y ergómetros"
+    ],
+    "Capacidades": [
+     "Resistencia muscular · Trabajo cíclico · Tracción horizontal · Empuje horizontal · Trabajo de brazos · Gestión del ritmo"
+    ],
+    "Claves de ejecución": [
+     "Enlaza los tres bloques al ritmo que permita sostener las series y controlar la ejecución. El registro de referencia describe todas las series UBK.",
+     "UBK significa completar la serie sin fraccionarla. Anota cualquier pausa, fraccionamiento o cambio de carga que hayas necesitado.",
+     "En bíceps, tríceps y pectoral, las dos últimas repeticiones deben resultar exigentes; en remo sentado, las tres últimas. Esa indicación no exige llegar al fallo.",
+     "Las pausas reportadas fueron únicamente para hidratar. Cada atleta puede necesitar ajustes diferentes y debe registrarlos.",
+     "Si utilizas otro ergómetro en el bloque final, indica cuál y en qué rondas. Se mantiene la dosis prescrita de 10 calorías por ronda.",
+     "Los 60 min y las 733 kcal pertenecen al registro de Jorge. No se ha aportado un RPE global para la sesión; cada atleta registra su propio esfuerzo."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Acuerda con el entrenador las cargas que hagan exigente el final de la serie sin perder el control del movimiento. Las cargas seleccionadas pueden variar entre máquinas y atletas.",
+     "Registra cambios de carga, repeticiones, fraccionamientos o ergómetro para conservar el detalle de lo que realmente hiciste."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-018",
+   "version": 1
+  },
+  {
+   "num": "019",
+   "code": "FNF-SEP-2026-019",
+   "slug": "2026-019",
+   "titulo": "Fuerza · Carrera · Búlgaras",
+   "tipo": "Genuino",
+   "fecha": "2026-10-28",
+   "duracion": "50 min Jorge · ≈60 min el grupo",
+   "duracion_min": 50,
+   "resumen": "Enlazar series de fuerza con tramos de carrera, sosteniendo un ritmo constante y transiciones prácticamente inmediatas. La ejecución de referencia utiliza cargas descritas como medias-altas y carrera a RPE 6.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento · Cervical, hombro y trabajo cíclico",
+     "formato": "Preparación",
+     "instrucciones": [
+      "Trabajo cervical.",
+      "Movilidad articular de hombro.",
+      "1.000 m Row.",
+      "Después, 10 rondas: 50 m de carrera +10 Air Squat."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 operativo · T2B y balanceos rusos",
+     "formato": "10 RFT · diez rondas por tiempo",
+     "instrucciones": [
+      "5 Toes-to-Bar (T2B).",
+      "5 balanceos rusos · 32 kg de referencia."
+     ]
+    },
+    {
+     "titulo": "Entre bloques · Aproximaciones de fuerza",
+     "formato": "Preparación específica",
+     "instrucciones": [
+      "Aproximaciones al Deadlift para preparar la carga de trabajo de 140 kg.",
+      "Aproximaciones al Back Squat para preparar la carga de trabajo de 80 kg."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Fuerza intercalada con carrera",
+     "formato": "5 RFT · cinco rondas por tiempo",
+     "instrucciones": [
+      "5 Back Squat · 80 kg de referencia.",
+      "50 m de carrera · RPE 6 de referencia.",
+      "5 Deadlift · 140 kg de referencia.",
+      "50 m de carrera · RPE 6 de referencia.",
+      "5/5 sentadillas búlgaras · dos cargas de 16 kg cada una (32 kg en total).",
+      "50 m de carrera · RPE 6 de referencia."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Calentamiento cervical y de hombro, 1 km de remo y diez rondas de 50 m de carrera +10 Air Squat. Bloque operativo de diez rondas de Toes-to-Bar y balanceos rusos; aproximaciones al peso muerto y Back Squat; y cinco rondas de Back Squat, Deadlift y búlgaras, con 50 m de carrera entre ejercicios. La carrera se utilizó como recuperación activa entre las series según el registro aportado."
+    ],
+    "Orientación": [
+     "Fuerza bajo fatiga y continuidad con carrera"
+    ],
+    "Patrón dominante": [
+     "Full body · core, bisagra, sentadilla y trabajo unilateral"
+    ],
+    "Capacidades": [
+     "Fuerza · Trabajo unilateral · Control del core · Bisagra de cadera · Locomoción · Gestión del ritmo"
+    ],
+    "Claves de ejecución": [
+     "Mantén un ritmo que permita enlazar las series de fuerza con la carrera conservando el control de los movimientos.",
+     "La carrera del bloque 2 tiene RPE de referencia 6 y se utilizó como recuperación activa según el registro aportado.",
+     "Prepara el material y los recorridos para que las transiciones sean fluidas y sin esperas innecesarias.",
+     "Las cargas de Jorge son referencias de su ejecución; acuerda con el entrenador las que correspondan a tu nivel.",
+     "Indica en las impresiones cualquier pausa, fraccionamiento, ajuste de carga o ejercicio que te haya condicionado el ritmo.",
+     "Duración registrada: 50 min Jorge y alrededor de 60 min el resto del grupo. Las ≈610 kcal corresponden al registro aportado, no al resultado automático de otros atletas."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta con el entrenador las cargas y las variantes de T2B o búlgaras necesarias para conservar el control y la intención de la sesión.",
+     "Registra lo realizado si cambias distancias, cargas, repeticiones o variantes. Las repeticiones de aproximación se contabilizan aparte cuando se conozcan."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-019",
+   "version": 1
+  },
+  {
+   "num": "020",
+   "code": "FNF-SEP-2026-020",
+   "slug": "2026-020",
+   "titulo": "Complex de kettlebell · Peso muerto · Escalera gimnástica",
+   "tipo": "Genuino",
+   "fecha": "2026-11-09",
+   "duracion": "75 min · referencia de Jorge",
+   "duracion_min": 75,
+   "resumen": "Sostener la técnica y la continuidad durante ocho rondas, alternando un complex unilateral con otro a dos manos y aumentando las repeticiones de dominadas y flexiones.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "3 RFT",
+     "instrucciones": [
+      "250 m Row o 300 m de carrera.",
+      "10/10 rotaciones con kettlebell de 12 kg."
+     ]
+    },
+    {
+     "titulo": "Aproximaciones",
+     "formato": "Preparación específica",
+     "instrucciones": [
+      "Aproximaciones a 100 kg de peso muerto.",
+      "Aproximaciones progresivas al complex unilateral hasta una kettlebell de 24 kg, con 100 m de carrera por aproximación."
+     ]
+    },
+    {
+     "titulo": "Bloque 2 · Ocho rondas",
+     "formato": "8 RFT",
+     "instrucciones": [
+      "50 saltos simples de comba (SU).",
+      "Rondas impares · Complex 1 con kettlebell de 24 kg: 5 squat cleans + 5 thrusters + 5 clusters. Un brazo por ronda: R1 derecha, R3 izquierda, R5 derecha, R7 izquierda.",
+      "Rondas pares · Complex 2 con una kettlebell de 24 kg sostenida con ambas manos: 5 high pulls + 5 balanceos rusos + 5 balanceos americanos.",
+      "100 m de carrera a RPE 7 o 10 cal Row.",
+      "10 Deadlifts a 100 kg + 2 burpees sobre la barra (OTB).",
+      "Dominadas y flexiones: 5 de cada en R1. Suma 1 repetición de cada ejercicio por ronda hasta llegar a 12 de cada en R8."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Trabajo mixto con kettlebell, peso muerto, comba y carrera o remo. La demanda gimnástica aumenta de 5 a 12 repeticiones por ejercicio mientras las cargas de referencia se mantienen."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia full body bajo fatiga"
+    ],
+    "Patrón dominante": [
+     "Bisagra de cadera, empuje sobre la cabeza y escalera gimnástica"
+    ],
+    "Capacidades": [
+     "Fuerza-resistencia · Control unilateral · Bisagra de cadera · Tirón vertical · Empuje · Gestión del ritmo"
+    ],
+    "Claves de ejecución": [
+     "Distribuye el esfuerzo para que la escalera de dominadas y flexiones no comprometa la calidad de los complexes.",
+     "Controla la carrera a un esfuerzo de referencia de 7/10. Indica si utilizaste remo o alternaste las dos modalidades.",
+     "Deja montado el material para facilitar las transiciones. Si cae la técnica, haz una pausa breve o fracciona la serie."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Ajusta las cargas de kettlebell y peso muerto al nivel del atleta; las cargas indicadas corresponden a la ejecución de Jorge.",
+     "Si adaptas la escalera o cambias un movimiento, anota la dosis realizada en impresiones."
+    ]
+   },
+   "registro": [],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-020",
+   "version": 1
+  },
+  {
+   "num": "021",
+   "code": "FNF-SEP-2026-021",
+   "slug": "2026-021",
+   "titulo": "Hang Power Clean · Banca · Shoulder-to-Overhead",
+   "tipo": "Genuino",
+   "fecha": "2026-11-11",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Fuerza-resistencia: sostener el ritmo y la técnica en dos bloques de cinco rondas, alternando carrera o remo con fuerza y dominadas.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "1.000 m de remo o 1.000 m de carrera a trote suave.",
+      "50 abdominales libres para movilizar cadera y trabajar oblicuos.",
+      "Aproximaciones al hang power clean (60 kg) y al press de banca (65 kg)."
+     ]
+    },
+    {
+     "titulo": "Bloque 1",
+     "formato": "5 rondas",
+     "instrucciones": [
+      "300 m de carrera a RPE 7 o 250 m de remo.",
+      "10 hang power cleans · 60 kg de referencia.",
+      "10 press de banca · 65 kg de referencia."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "5 rondas",
+     "instrucciones": [
+      "300 m de carrera a RPE 7 o 250 m de remo.",
+      "10 shoulder-to-overhead (STOH) · 50 kg de referencia.",
+      "10 dominadas."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min · 776 kcal estimadas · RPE global 8. Ritmo constante; carrera a RPE 7 en ambos bloques. Cleans y todo el bloque 2 sin partir. En banca costó acabar la tercera y la cuarta; quinta serie completada en 7 + 3. Cargas constantes en las cinco rondas de cada bloque.",
+      "200 repeticiones en los dos bloques, más 50 abdominales. Volumen nominal de barra: 8.750 kg, sin contar aproximaciones.",
+      "Valoración provisional: demandante, con la banca como principal limitante. Si recuperas bien, repite las cargas y anota en qué ronda empieza a caer la velocidad en banca."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Registra tus cargas, la opción de carrera o remo, el esfuerzo y la primera ronda en la que te costó mantener el ritmo o completar la serie."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-021",
+   "version": 1
+  },
+  {
+   "num": "022",
+   "code": "FNF-SEP-2026-022",
+   "slug": "2026-022",
+   "titulo": "Empuje de trineo · Sprints · Chin-ups",
+   "tipo": "Genuino",
+   "fecha": "2026-11-12",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Fuerza-resistencia: mantener el ritmo y la calidad de las repeticiones al enlazar empujes de trineo, carrera, fuerza y dominadas supinas.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "3 km de carrera a RPE 5, con respiración mayormente nasal."
+     ]
+    },
+    {
+     "titulo": "Bloque único",
+     "formato": "5 rondas",
+     "instrucciones": [
+      "1. Empuja el trineo en cuatro tramos consecutivos de 10 m. Se queda donde lo dejas y tú vuelves siempre a la línea de salida.",
+      "Empuje 0→10 m. Corre 10 m hasta la salida y 10 m de vuelta al trineo.",
+      "Empuje 10→20 m. Corre 20 m hasta la salida y 20 m de vuelta al trineo.",
+      "Empuje 20→30 m. Corre 30 m hasta la salida y 30 m de vuelta al trineo.",
+      "Empuje 30→40 m. Sprint de 40 m a RPE 8 hasta la salida. Desde ahí, pasa directamente al press.",
+      "Las idas y vueltas previas al sprint final son a RPE 7 de referencia. Cada ronda suma 40 m de empuje y 160 m de carrera en esta estación.",
+      "2. 15 press inclinado de pectoral · 20 kg por lado de referencia.",
+      "3. 5/5 clean & jerk · 30 kg de referencia. Elige una carga exigente que puedas mover con control.",
+      "4. 15 chin-ups (dominadas supinas).",
+      "5. 2 × 50 m de sprint a RPE 8, aparte del sprint de 40 m del trineo."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min · 683 kcal estimadas · RPE global 7/10. Valoración de los compis: 8/10. El límite estuvo en los chin-ups: 10 + 5 en la segunda ronda y 5 + 5 + 5 estrictas de la tercera a la quinta. El resto de las series salieron sin partir. Sesión exigente, con transiciones que requirieron concentración.",
+      "Totales: 200 m de empuje, 1.300 m de carrera en el bloque (800 m en la estación del trineo y 500 m de sprints de 50 m) y 200 repeticiones (75 press, 50 clean & jerk y 75 chin-ups). Con el calentamiento: 4.300 m de carrera. Carga de trineo no informada.",
+      "Si la repites, cronometra la estación de chin-ups y anota cómo repartiste las series. Registra también la carga del trineo."
+     ]
+    }
+   ],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-022",
+   "version": 1
+  },
+  {
+   "num": "023",
+   "code": "FNF-SEP-2026-023",
+   "slug": "2026-023",
+   "titulo": "Complex unilateral ascendente · Carrera · Escalera",
+   "tipo": "Genuino",
+   "fecha": "2026-11-16",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Fuerza-resistencia unilateral: subir la carga por ronda manteniendo el complex sin partir y la carrera a ritmo controlado.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Cuello y movilidad con goma fina.",
+      "Tabata alternando sentadilla isométrica y plancha dinámica.",
+      "3 rondas: 100 m de carrera + 20 s de dead hang + 10 s de handstand hold (HS hold).",
+      "1 ronda de aproximación y entrada en calor antes del bloque principal."
+     ]
+    },
+    {
+     "titulo": "Bloque único",
+     "formato": "4 RFT",
+     "instrucciones": [
+      "En cada ronda, completa el complex de un brazo sin partir, corre 100 m a RPE 6 y repite el complex y la carrera con el otro brazo. Son cuatro complexes por lado.",
+      "Por brazo, con una mancuerna hexagonal: 5 snatches → 4 front squats → 3 clean & jerks → 2 squat cleans → 1 devil press.",
+      "Cargas de referencia por ronda (R1 → R4): chicas 7,5 → 10 → 12,5 → 15 kg; chicos 17,5 → 20 → 22,5 → 25 kg. Subir solo si se conserva el control en los cinco movimientos."
+     ]
+    },
+    {
+     "titulo": "Finisher",
+     "formato": "Escalera 1 a 10",
+     "instrucciones": [
+      "1 dominada + 1 flexión, 2 + 2 y así hasta 10 + 10. Total: 55 dominadas y 55 flexiones."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "16/11/2026 · 60 min · 510 kcal estimadas. Series sin partir y carga ascendente por ronda. Carrera del bloque a RPE 6; RPE global no informado.",
+      "Volumen: 120 repeticiones de complex + 110 del finisher. Carrera: 800 m en el bloque y 300 m en la preparación, sin contar una posible distancia de aproximación no especificada.",
+      "Valoración provisional: fuerza-resistencia unilateral con carga ascendente. En una repetición, mantener RPE 6 si se quiere priorizar la técnica del complex. El RPE 8–9 en los 100 m es una variante más exigente, no el ritmo realizado. Si se prueba, mantener las cargas y comparar la calidad del siguiente complex.",
+      "En impresiones, anota cómo salió la última ronda y si hubo que partir alguna serie."
+     ]
+    }
+   ],
+   "impresiones": [],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-023",
+   "version": 1
+  },
+  {
+   "num": "024",
+   "code": "FNF-SEP-2026-024",
+   "slug": "2026-024",
+   "titulo": "Kettlebell complex · Continuidad · Finisher en equipo",
+   "tipo": "Genuino",
+   "fecha": "2026-11-18",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Resistencia muscular y continuidad: balanceos y thrusters con una kettlebell, carrera o remo y burpee con salto a Pull-Up. Finisher por turnos de 5 cal Row mientras los compañeros mantienen sentadilla isométrica. RPE propuesto 8; registro de Jorge: RPE global 7.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "4 RFT",
+     "instrucciones": [
+      "Trabajo de cuello.",
+      "Movilidad articular de hombro con goma fina.",
+      "100 m Run · RPE 6.",
+      "15 m paso del oso.",
+      "100 m Run · RPE 6.",
+      "15 m Burpees Broad Jump.",
+      "Totales: 800 m de carrera, 60 m de paso del oso y 60 m de Burpees Broad Jump."
+     ]
+    },
+    {
+     "titulo": "Bloque principal",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "10 balanceos rusos · kettlebell 24 kg.",
+      "5 thrusters con el brazo derecho + 5 con el izquierdo · UNA kettlebell de 24 kg. Cinco repeticiones por brazo, no dos kettlebells.",
+      "100 m Run O 10 calorías Row: escoger una de las dos opciones en esta estación.",
+      "5 burpees con salto a Pull-Up.",
+      "100 m Run O 10 calorías Row: escoger una de las dos opciones en esta estación.",
+      "Jorge enlazó los balanceos y los thrusters sin cortar la serie, como complex UBK.",
+      "Intención: ritmo sostenible, transiciones organizadas y calidad de movimiento. La exigencia depende de la carga elegida y del ritmo del tramo cíclico; referencia propuesta RPE 8."
+     ]
+    },
+    {
+     "titulo": "Finisher",
+     "formato": "Rotación de remo e isometría",
+     "instrucciones": [
+      "Un atleta realiza 5 calorías de remo a máxima intensidad.",
+      "El resto mantiene una isometría de sentadilla mientras espera su turno.",
+      "Al terminar las 5 calorías, cambia el remero; quien sale vuelve a la isometría y entra el siguiente compañero.",
+      "Repetir la rotación hasta que TODOS hayan pasado TRES veces por el remo.",
+      "Trabajo continuo, sin pausas programadas entre turnos. La intención es mantener la isometría durante la espera; cada turno de remo la interrumpe para ese atleta.",
+      "Dosis de remo: 15 calorías por atleta. La duración de la isometría depende del número de participantes y del tiempo de los turnos; no se han aportado esos tiempos ni el tamaño del grupo.",
+      "Registrar cualquier interrupción o adaptación. Si no se puede conservar la posición, ajustar la isometría antes de sostenerla con compensaciones."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 minutos.",
+      "Gasto energético registrado: 523 kcal, estimación individual.",
+      "RPE global realizado: 7/10.",
+      "Carga de referencia: una kettlebell de 24 kg.",
+      "Balanceos rusos y thrusters realizados consecutivamente UBK, como complex. No se ha indicado que todo el resto de la sesión fuera UBK.",
+      "La propuesta del bloque principal es RPE 8, ajustando carga y ritmo de carrera o remo al atleta. Es una intención de ejecución, distinta del RPE global 7 registrado. El RPE real por estación no se ha comunicado."
+     ]
+    },
+    {
+     "titulo": "Volumen principal y cargas",
+     "texto": [
+      "50 balanceos rusos.",
+      "50 thrusters: 25 por brazo.",
+      "25 combinaciones de burpee con salto a Pull-Up.",
+      "10 tramos cíclicos: equivalen a 1.000 m si todos se hacen corriendo, o 100 calorías si todos se hacen en remo. Si se mezclan, registrar el reparto; el realizado no se ha comunicado.",
+      "Carga externa nominal de los ejercicios con kettlebell a 24 kg: 2.400 kg (1.200 kg en balanceos y 1.200 kg en thrusters). No incluye calentamiento ni aproximaciones.",
+      "Las calorías del ergómetro se registran por separado del gasto energético individual de 523 kcal."
+     ]
+    },
+    {
+     "titulo": "Lectura FNF-SEP",
+     "texto": [
+      "Sesión de resistencia muscular y densidad con bisagra de cadera, sentadilla, empuje overhead, tirón y locomoción. El complex UBK aporta una referencia de continuidad con 24 kg. El finisher añade esfuerzo intenso de remo y trabajo isométrico de piernas; la espera puede convertirse en el limitante según el tamaño y ritmo del grupo.",
+      "Valoración inmediata: productiva, provisional. Para cerrar la valoración falta conocer la recuperación a 24 horas. No se han comunicado datos de dolor, sueño o incidencias técnicas del conjunto del grupo.",
+      "Para otra exposición, modificar una sola variable y comparar respuesta; no subir carga y ritmo simultáneamente."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Indica tus cargas reales, RPE, sensaciones, dónde apareció la mayor dificultad y si necesitaste cortar el complex o la isometría. Añade el reparto carrera/remo y el número de participantes del finisher si lo recuerdas. Valora tu propia respuesta, usando el registro de Jorge solo como referencia.",
+    "La fatiga no es el límite. Es la variable."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-024",
+   "version": 1
+  },
+  {
+   "num": "025",
+   "code": "FNF-SEP-2026-025",
+   "slug": "2026-025",
+   "titulo": "Peso muerto · Gimnásticos 4–3–2",
+   "tipo": "Genuino",
+   "fecha": "2026-11-23",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Mantener cinco pesos muertos por ronda y reducir el número de vueltas a medida que sube la dificultad gimnástica: dominadas, chest-to-bar y bar muscle-ups.",
+   "bloques": [
+    {
+     "titulo": "Preparación",
+     "formato": "20 min aprox.",
+     "instrucciones": [
+      "Trabajo de cuello y movilidad de hombro con goma.",
+      "Tabata de dead hang y pino isométrico.",
+      "Una vuelta al campo (85 × 50 m). En cada esquina: 10 sentadillas y unos 15 m de zancadas caminando, todo con peso corporal. Total: 40 sentadillas y unos 60 m de zancadas.",
+      "Aproximaciones al peso muerto y práctica de bar muscle-up."
+     ]
+    },
+    {
+     "titulo": "Bloque 1",
+     "formato": "4 rondas",
+     "instrucciones": [
+      "5 pesos muertos.",
+      "10 flexiones diamante.",
+      "10 dominadas.",
+      "100 m de carrera o 10 cal de remo."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "3 rondas",
+     "instrucciones": [
+      "5 pesos muertos.",
+      "7 press de banca.",
+      "7 chest-to-bar.",
+      "100 m de carrera o 10 cal de remo."
+     ]
+    },
+    {
+     "titulo": "Bloque 3",
+     "formato": "2 rondas",
+     "instrucciones": [
+      "5 pesos muertos.",
+      "5 flexiones en anillas (en suspensión).",
+      "5 bar muscle-ups.",
+      "100 m de carrera o 10 cal de remo."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Cargas utilizadas",
+     "texto": [
+      "Peso muerto: chicos 70 kg; chicas 45–55 kg.",
+      "Press de banca: chicos 50 kg; chicas 35 kg.",
+      "Volumen por atleta: 45 pesos muertos, 21 press de banca y 10 bar muscle-ups."
+     ]
+    },
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min totales; 40 min en los tres bloques. Gasto energético estimado: ~670 kcal. RPE global: 7/10.",
+      "Material preparado antes de empezar para evitar pausas de montaje. Las series salieron seguidas salvo los bar muscle-ups, que necesitaron pausas para volver a coger impulso.",
+      "Valoración provisional: sesión productiva, pendiente de la recuperación al día siguiente."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Anota tus cargas reales, tu RPE, si elegiste carrera o remo y cómo salieron tus muscle-ups. Si tuviste que parar, indica cuántas repeticiones enlazaste antes de la primera pausa."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-025",
+   "version": 1
+  },
+  {
+   "num": "026",
+   "code": "FNF-SEP-2026-026",
+   "slug": "2026-026",
+   "titulo": "Escaleras de carrera y SkiErg · Kettlebell y gimnástico",
+   "tipo": "Genuino",
+   "fecha": "2026-11-27",
+   "duracion": "70 min",
+   "duracion_min": 70,
+   "resumen": "Sostener el esfuerzo cíclico y el control técnico con series de repeticiones fijas mientras se acortan los tramos de carrera y SkiErg.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Trabajo de cuello y movilidad articular con goma fina."
+     ]
+    },
+    {
+     "titulo": "Bloque 1",
+     "formato": "Carrera + kettlebell",
+     "instrucciones": [
+      "Cinco tramos: 1.000, 800, 600, 400 y 200 m de carrera a RPE 8.",
+      "Tras cada tramo: 10 balanceos rusos con kettlebell de 28 kg y 10 snatches por brazo con kettlebell de 24 kg.",
+      "Total: 3.000 m de carrera, 50 balanceos y 100 snatches (50 por brazo)."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "SkiErg + gimnástico",
+     "instrucciones": [
+      "A continuación: 1.000, 800, 600, 400 y 200 m de SkiErg a RPE 8. Alternar tirones a dos manos y a una mano en segmentos de 200 m dentro de cada tramo.",
+      "Tras completar cada tramo de la escalera: 10 toes-to-bar y 10 cruzamientos escapulares con 20 kg.",
+      "Total: 3.000 m de SkiErg, 50 toes-to-bar y 50 cruzamientos escapulares."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "70 min, 724 kcal estimadas y RPE global 8/10. Todas las series UBK, transiciones muy cortas y sin cuellos de botella. En los últimos 400 y 200 m del segundo bloque se mantuvo el control en el SkiErg a una mano y en los toes-to-bar.",
+      "Valoración provisional: sesión productiva y exigente; pendiente de comprobar la recuperación al día siguiente."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Anota las cargas que usaste, tu RPE y si mantuviste la técnica y las series seguidas hasta el final. Si registraste el ritmo del SkiErg, puedes añadir el parcial por 500 m de los dos últimos tramos."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-026",
+   "version": 1
+  },
+  {
+   "num": "027",
+   "code": "FNF-SEP-2026-027",
+   "slug": "2026-027",
+   "titulo": "500 m · Tábatas, isometrías y escaleras",
+   "tipo": "Genuino",
+   "fecha": "2026-11-26",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Combinar tramos de 500 m a RPE 8 con trabajo de resistencia muscular y observar en qué estación cuesta mantener las repeticiones o la isometría.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Trabajo de cuello, movilidad articular de hombro y 1.000 m en un ergómetro a elección."
+     ]
+    },
+    {
+     "titulo": "Bloque principal",
+     "formato": "",
+     "instrucciones": [
+      "Intercalar las estaciones, en el orden indicado, con tramos de 500 m a RPE 8, alternando remo, SkiErg y carrera.",
+      "1. Sentadilla isométrica contra la pared: 20 s de isometría + 10 s de máximas zancadas con salto. Referencia de Jorge: 7 zancadas por intervalo de 10 s.",
+      "2. Empuje pectoral sentado, 35 kg: 20 s de repeticiones + 10 s con los brazos extendidos. Media: 7 repeticiones.",
+      "3. Extensión de cuádriceps, 40 kg: 20 s de repeticiones + 10 s en extensión de pierna. Media: 6 repeticiones.",
+      "4. Jalón frontal en polea, 50 kg: 20 s de repeticiones + 10 s de descanso pasivo. Media: 10 repeticiones.",
+      "5. Hip thrust, 60 kg: 20 s de repeticiones + 10 s de isometría arriba. Media: 6 repeticiones.",
+      "6. Curl de bíceps martillo, 16 kg: escalera descendente de 10 a 1, alternando brazos. Escalera completa, con las repeticiones y series UBK.",
+      "7. Extensión de tríceps, 30 kg: escalera descendente de 10 a 1, con 3 s de isometría a 90° entre series.",
+      "8. Curl femoral, 26 kg: 20 s de repeticiones + 10 s de isometría a 90°. Media: 8 repeticiones."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "26 de noviembre de 2026. 60 min totales y 559 kcal estimadas. RPE 8 en los tramos de 500 m; RPE global no registrado.",
+      "Pauta completada en sentadilla isométrica con zancadas, extensión de cuádriceps, jalón frontal y escalera de curl martillo. En el resto hubo ajustes: en las estaciones por tiempo la pauta se rompió hacia la sexta ronda, y en la escalera de tríceps tampoco se mantuvo la pauta completa. No se anotó si cedieron primero las repeticiones o el sostén.",
+      "Valoración provisional: sesión demandante. Los 10 s de descanso pasivo del jalón y los 10 s de sostén o trabajo activo de otras estaciones son exigencias distintas."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Indica qué cargas usaste y en qué estación y ronda tuviste que ajustar. Si paraste, cuenta si recortaste repeticiones, tiempo de isometría o ambas cosas."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-027",
+   "version": 1
+  },
+  {
+   "num": "028",
+   "code": "FNF-SEP-2026-028",
+   "slug": "2026-028",
+   "titulo": "Empuje de trineo · Snatch · Farmer carry",
+   "tipo": "Genuino",
+   "fecha": "2026-11-28",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Elevar la temperatura y preparar el tren superior. Sostener las series y las transiciones cortas tras el empuje de trineo, con una parada técnica de 3 s en las elevaciones de talones.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Trabajo de cuello y movilidad articular de hombro con goma fina."
+     ]
+    },
+    {
+     "titulo": "Bloque operativo",
+     "formato": "5 RFT",
+     "instrucciones": [
+      "10 cal de SkiErg.",
+      "15 curls de bíceps en polea, 28 kg.",
+      "15 extensiones de tríceps en polea, 28 kg.",
+      "Objetivo: elevar la temperatura y preparar el tren superior. Todas las series de repeticiones salieron UBK. Total: 50 cal de SkiErg, 75 curls y 75 extensiones de tríceps."
+     ]
+    },
+    {
+     "titulo": "Bloque 1",
+     "formato": "3 RFT",
+     "instrucciones": [
+      "80 m de empuje de trineo corriendo con 40 kg.",
+      "15 empujes de pectoral sentado, 15 kg por lado.",
+      "10 snatches por brazo con una sola mancuerna hexagonal de 25 kg.",
+      "Total: 240 m de trineo, 45 empujes de pectoral y 60 snatches (30 por brazo)."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "3 RFT",
+     "instrucciones": [
+      "100 m de farmer carry con 2 × 20 kg.",
+      "10 remos sentados, 30 kg por lado.",
+      "10 elevaciones de talones en máquina de pie, 20 kg, con parada técnica de 3 s abajo en cada repetición.",
+      "10 curls de bíceps femoral tumbado por pierna. Carga no indicada.",
+      "Total: 300 m de farmer carry, 30 remos, 30 elevaciones de talones y 60 curls femorales (30 por pierna)."
+     ]
+    }
+   ],
+   "claves": {},
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min totales, 460 kcal estimadas y RPE global 7/10. El empuje de trineo fue la estación de mayor esfuerzo y la que más elevó las pulsaciones. Se completaron los tres tramos. El resto de las series salió UBK, con transiciones cortas y sin pausas añadidas. Se mantuvo la parada técnica de los gemelos.",
+      "Valoración provisional: sesión productiva, pendiente de la recuperación."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Anota las cargas que usaste, tu esfuerzo global y qué estación te exigió más. Si cronometraste el trineo, apunta tus tiempos de los 80 m. Cuenta cómo salieron el empuje de pectoral y los snatches después de cada tramo."
+   ],
+   "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-028",
+   "version": 1
+  }
+ ]
+}
