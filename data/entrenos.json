@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T20:06:41+01:00",
+ "generado": "2026-12-03T22:25:00+01:00",
  "entrenos": [
   {
    "num": "001",
@@ -2032,6 +2032,93 @@
     "Anota las cargas que usaste, tu esfuerzo global y qué estación te exigió más. Si cronometraste el trineo, apunta tus tiempos de los 80 m. Cuenta cómo salieron el empuje de pectoral y los snatches después de cada tramo."
    ],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-028",
+   "version": 1
+  },
+  {
+   "num": "029",
+   "code": "FNF-SEP-2026-029",
+   "slug": "2026-029",
+   "titulo": "Continuidad UBK · Goblet ascendente · Escaleras de brazo",
+   "tipo": "Genuino",
+   "fecha": "2026-12-03",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Trabajo continuo sin pausas: ergómetros a RPE 6 como conectores, volumen ascendente de goblet y flexiones diamante, bloque de tirón con dominadas estrictas y finisher de brazo y hombro en escaleras 10 → 1, con técnica excelente de principio a fin.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Trabajo de cuello y movilidad articular de hombro con goma fina."
+     ]
+    },
+    {
+     "titulo": "Bloque 1",
+     "formato": "10 RFT",
+     "instrucciones": [
+      "10 cal de remo · RPE 6.",
+      "Goblet squat con kettlebell, 28 kg: 5 repeticiones en la ronda 1 y una más en cada ronda; 14 en la ronda 10.",
+      "Flexiones diamante: 5 repeticiones en la ronda 1 y una más en cada ronda; 14 en la ronda 10."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "10 RFT",
+     "instrucciones": [
+      "10 cal de SkiErg · RPE 6.",
+      "10 high pulls con kettlebell, 28 kg.",
+      "5 dominadas estrictas."
+     ]
+    },
+    {
+     "titulo": "Finisher",
+     "formato": "Escaleras 10 → 1",
+     "instrucciones": [
+      "Curl martillo, 14 kg: escalera descendente de 10 a 1 por brazo, alternando, UBK; 55 repeticiones por brazo. El único descanso es lo que tarda el otro brazo.",
+      "Tríceps francés de pie en polea, 25 kg: escalera descendente de 10 a 1 con 5 s de descanso entre escalones.",
+      "Elevaciones laterales con mancuernas, 2 × 3 kg: escalera descendente de 10 a 1. Al terminar cada escalón, 3 s de isometría arriba con los brazos en cruz."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Continuidad bajo fatiga: no parar en toda la sesión y sostener técnica y ritmo excelentes de la primera a la última repetición."
+    ],
+    "Orientación": [
+     "Resistencia híbrida"
+    ],
+    "Patrón dominante": [
+     "Sentadilla + empuje · Tracción vertical"
+    ],
+    "Capacidades": [
+     "Capacidad aeróbica · Resistencia local · Tracción estricta · Brazo y hombro"
+    ],
+    "Claves de ejecución": [
+     "Los ergómetros son conectores a RPE 6: si llegas jadeando al goblet o al high pull, has ido demasiado rápido.",
+     "Rondas 9 y 10 del bloque 1 (13 y 14 repeticiones): manda la técnica. Pecho alto en el goblet y codos pegados en la diamante.",
+     "High pull con la cadera como motor y codos por encima de la muñeca; si lo conviertes en un remo de brazos, llegarás vacío a las dominadas.",
+     "Laterales: la isometría de 3 s va al final de cada escalón, con los brazos en cruz y sin subir los hombros hacia las orejas."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Kettlebell de referencia 28/16 kg: elige la que te permita cada ronda UBK con técnica limpia.",
+     "Si las dominadas estrictas no salen limpias, mantén 5 por ronda con jalón al pecho, anillas o goma.",
+     "Si la técnica baja de 7/10, congela la progresión del bloque 1 en la última ronda limpia y completa las 10 rondas."
+    ]
+   },
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min totales, 677 kcal estimadas y RPE global 8/10. Todas las rondas y bloques UBK, sin descanso. Ergómetros a RPE 6: el reto era no parar y mantener técnica y ritmo excelentes.",
+      "Cargas: kettlebell de 28 kg, gimnásticos estrictos, curl martillo 14 kg, tríceps francés en polea 25 kg y elevaciones laterales 2 × 3 kg.",
+      "Volumen total: 200 cal de ergómetro (100 de remo y 100 de SkiErg), 95 goblets, 95 flexiones diamante, 100 high pulls y 50 dominadas estrictas. Finisher: 55 curls martillo por brazo, 55 tríceps franceses y 55 elevaciones laterales con 10 isometrías de 3 s. Con la kettlebell se movieron 5.460 kg."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Anota la kettlebell que usaste, si mantuviste el UBK en los dos bloques y en qué ronda empezó a costar la técnica. Indica si hiciste las dominadas estrictas o adaptadas y qué escalera del finisher te exigió más."
+   ],
+   "url_antigua": "",
    "version": 1
   }
  ]
