@@ -3,7 +3,7 @@ Uso: python3 lab/build.py   (desde la raíz del repositorio)"""
 import html, json, pathlib, re, shutil, datetime
 R = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((R / 'data/entrenos.json').read_text(encoding='utf-8'))
-import sys; sys.path.insert(0, str(R / 'lab')); import validate  # noqa: E402
+import sys; sys.dont_write_bytecode = True; sys.path.insert(0, str(R / 'lab')); import validate  # noqa: E402
 AVISOS = validate.avisos(DATA['entrenos'])
 CFG = json.loads((R / 'lab/config.json').read_text(encoding='utf-8'))
 SITE = CFG['site_url'].rstrip('/') + '/'
