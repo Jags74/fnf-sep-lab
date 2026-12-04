@@ -1694,7 +1694,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Sostener cargas constantes de clean, banca y STOH durante cinco rondas, con carrera o remo a RPE 7 como conector."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia"
+    ],
+    "Patrón dominante": [
+     "Triple extensión + empuje horizontal y vertical · Tracción vertical"
+    ],
+    "Capacidades": [
+     "Fuerza-resistencia · Potencia · Tracción · Capacidad aeróbica"
+    ],
+    "Claves de ejecución": [
+     "Carrera a RPE 7: si llegas a la barra sin aire, frena el tramo, no la serie.",
+     "En la banca, decide antes de empezar cómo partir la serie (por ejemplo, 7 + 3) en vez de fallar la última.",
+     "STOH con el tronco firme: si arqueas la espalda para terminar, la carga sobra."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Cargas de referencia 60, 65 y 50 kg: elige las que te permitan repetir las cinco rondas sin bajar el peso.",
+     "Dominadas: jalón al pecho, anillas o goma, manteniendo 10 por ronda.",
+     "Si la técnica baja de 7/10, reduce la carga o parte la serie, pero completa las rondas."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
@@ -1746,7 +1769,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Enlazar empujes de trineo y carrera con fuerza de tren superior, manteniendo la calidad de los chin-ups bajo fatiga."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia · Potencia"
+    ],
+    "Patrón dominante": [
+     "Empuje de piernas + empuje de pecho · Tracción vertical supina"
+    ],
+    "Capacidades": [
+     "Potencia · Velocidad · Fuerza-resistencia · Tracción"
+    ],
+    "Claves de ejecución": [
+     "Idas y vueltas a RPE 7: solo el sprint de 40 m y los 2 × 50 m van a RPE 8.",
+     "Clean & jerk con una carga exigente pero controlada: si el jerk sale con prisas, baja la carga.",
+     "Parte los chin-ups en bloques desde la primera ronda (5 + 5 + 5) en lugar de esperar al fallo."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Chin-ups: jalón al pecho con agarre supino, anillas o goma, manteniendo 15 por ronda.",
+     "Si el hombro molesta, cambia a jalón con agarre neutro y díselo al entrenador.",
+     "Si el cardio te limita, conserva un solo esfuerzo a RPE 8: el sprint de 40 m o los 2 × 50 m."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
@@ -1799,7 +1845,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Subir la carga en cada ronda sin partir el complex, con la carrera a RPE 6 como recuperación activa entre lados."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia unilateral"
+    ],
+    "Patrón dominante": [
+     "Triple extensión + sentadilla + empuje vertical a un brazo · Tracción y empuje en el finisher"
+    ],
+    "Capacidades": [
+     "Coordinación · Fuerza-resistencia · Estabilidad del tronco · Capacidad aeróbica"
+    ],
+    "Claves de ejecución": [
+     "Sube la carga solo si los cinco movimientos de la ronda anterior salieron limpios.",
+     "Tronco firme y sin rotar: el brazo libre equilibra, no ayuda a mover la carga.",
+     "Los 100 m a RPE 6 son la pausa activa entre lados, no un sprint."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Si dudas, repite la carga de la ronda anterior en lugar de subirla.",
+     "Finisher: dominadas con jalón, anillas o goma, y flexiones con las manos elevadas, manteniendo la escalera de 1 a 10.",
+     "Si la técnica baja de 7/10, congela la carga en la última ronda limpia."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
@@ -1866,7 +1935,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Enlazar balanceos y thrusters a un brazo con carrera o remo y burpee a pull-up, a un ritmo sostenible y sin pausas."
+    ],
+    "Orientación": [
+     "Resistencia muscular · Densidad"
+    ],
+    "Patrón dominante": [
+     "Bisagra de cadera + sentadilla con empuje vertical · Tracción"
+    ],
+    "Capacidades": [
+     "Resistencia muscular · Capacidad aeróbica · Estabilidad unilateral · Isometría"
+    ],
+    "Claves de ejecución": [
+     "Balanceos y thrusters como complex UBK solo si la carga lo permite; si no, sepáralos.",
+     "Thruster a un brazo sin inclinar el tronco hacia el lado libre: si te inclinas, baja la carga.",
+     "Finisher: sostén la isometría sin compensar; si pierdes la posición, sube un poco y mantén."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Kettlebell de referencia 24/16 kg.",
+     "Burpee a pull-up: salto a anillas bajas o burpee seguido de un jalón.",
+     "Carrera o remo: elige la opción que te deje mantener el ritmo y anota cuál usaste."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
@@ -1958,7 +2050,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Mantener cinco pesos muertos de calidad por ronda mientras sube la dificultad gimnástica y bajan las rondas."
+    ],
+    "Orientación": [
+     "Fuerza · Gimnásticos"
+    ],
+    "Patrón dominante": [
+     "Bisagra de cadera · Tracción vertical · Empuje horizontal"
+    ],
+    "Capacidades": [
+     "Fuerza · Habilidad gimnástica · Capacidad aeróbica"
+    ],
+    "Claves de ejecución": [
+     "El mismo peso muerto en todas las rondas: espalda neutra y barra pegada al cuerpo.",
+     "Elige la versión gimnástica que puedas hacer bien, no la que toca en el bloque.",
+     "Bar muscle-ups: recolócate antes de cada intento en lugar de encadenar balanceos sin control."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Cargas de referencia: peso muerto 70 kg chicos y 45–55 kg chicas; banca 50 y 35 kg.",
+     "Dominadas y chest-to-bar: jalón, anillas o goma; bar muscle-up: transición en anillas bajas o remo con barra.",
+     "Flexiones en anillas: con las anillas más altas o en el suelo."
+    ]
+   },
    "registro": [
     {
      "titulo": "Cargas utilizadas",
@@ -2020,7 +2135,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Sostener el esfuerzo cíclico a RPE 8 mientras se acortan los tramos, con series fijas de kettlebell y gimnástico entre medias."
+    ],
+    "Orientación": [
+     "Resistencia aeróbica · Resistencia muscular"
+    ],
+    "Patrón dominante": [
+     "Carrera y SkiErg · Bisagra de cadera · Tracción con control del tronco"
+    ],
+    "Capacidades": [
+     "Capacidad aeróbica · Resistencia muscular · Agarre · Control del tronco"
+    ],
+    "Claves de ejecución": [
+     "RPE 8 también en los 1.000 m: si empiezas por encima, los 400 y 200 m finales serán de supervivencia.",
+     "Snatch con kettlebell: recepción suave arriba, sin golpear el antebrazo.",
+     "SkiErg a una mano con el tronco estable; cambia de brazo cada 200 m."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Kettlebells de 28 y 24 kg de referencia: elige las que te permitan hacer las series sin partir.",
+     "Toes-to-bar: rodillas al codo o elevaciones de rodillas colgado.",
+     "Si el tiempo o el nivel no dan para 3.000 m por bloque, empieza la escalera en 800 m."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
@@ -2070,12 +2208,35 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Combinar tramos de 500 m a RPE 8 con resistencia muscular por tiempo y detectar qué estación rompe antes la pauta."
+    ],
+    "Orientación": [
+     "Resistencia muscular"
+    ],
+    "Patrón dominante": [
+     "Ergómetros y carrera · Pierna, empuje y tracción en máquina"
+    ],
+    "Capacidades": [
+     "Resistencia muscular · Capacidad aeróbica · Isometría"
+    ],
+    "Claves de ejecución": [
+     "Los 500 m a RPE 8 constante, con el mismo esfuerzo en remo, SkiErg y carrera.",
+     "Las isometrías se sostienen sin compensar: si pierdes la posición, la carga sobra.",
+     "Anota en qué estación y en qué ronda se rompe la pauta: es el dato que busca la sesión."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Cargas de referencia de la ficha: elige las que te permitan cumplir los 20 s con técnica.",
+     "Si un ergómetro está ocupado, usa otro y mantén los 500 m.",
+     "En las escaleras de curl y tríceps, si la pauta se rompe, termina con descansos cortos en lugar de bajar la calidad."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
      "texto": [
-      "26 de noviembre de 2026. 60 min totales y 559 kcal estimadas. RPE 8 en los tramos de 500 m; RPE global no registrado.",
+      "27 de noviembre de 2026. 60 min totales y 559 kcal estimadas. RPE 8 en los tramos de 500 m; RPE global no registrado.",
       "Pauta completada en sentadilla isométrica con zancadas, extensión de cuádriceps, jalón frontal y escalera de curl martillo. En el resto hubo ajustes: en las estaciones por tiempo la pauta se rompió hacia la sexta ronda, y en la escalera de tríceps tampoco se mantuvo la pauta completa. No se anotó si cedieron primero las repeticiones o el sostén.",
       "Valoración provisional: sesión demandante. Los 10 s de descanso pasivo del jalón y los 10 s de sostén o trabajo activo de otras estaciones son exigencias distintas."
      ]
@@ -2137,7 +2298,30 @@
      ]
     }
    ],
-   "claves": {},
+   "claves": {
+    "Estímulo buscado": [
+     "Sostener las series y las transiciones cortas tras el empuje de trineo, con una parada técnica de 3 s en las elevaciones de talones."
+    ],
+    "Orientación": [
+     "Fuerza-resistencia"
+    ],
+    "Patrón dominante": [
+     "Empuje de piernas · Triple extensión a un brazo · Transporte de carga y tracción horizontal"
+    ],
+    "Capacidades": [
+     "Fuerza-resistencia · Potencia · Agarre · Control técnico bajo fatiga"
+    ],
+    "Claves de ejecución": [
+     "Series sostenidas y transiciones cortas tras el trineo: recupera la respiración antes de la primera repetición, no a mitad de serie.",
+     "Snatch a una mano: tirón desde la cadera y recepción estable arriba.",
+     "Parada de 3 s abajo en cada elevación de talones: si no puedes pararla, la carga sobra."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "Trineo de 40 kg y mancuerna de 25 kg de referencia: ajústalos para completar los tres tramos sin partir series.",
+     "Farmer carry de 2 × 20 kg: si el agarre cede, haz dos tramos de 50 m.",
+     "Si la técnica baja de 7/10, ajusta carga, volumen o variante."
+    ]
+   },
    "registro": [
     {
      "titulo": "Registro de referencia",
