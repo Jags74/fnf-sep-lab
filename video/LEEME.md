@@ -11,14 +11,14 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Color: gradación común a todos los clips (ver build de clips en el chat: eq + huesaturation + colorbalance + curves).
 
 ## Sonido
-- **Una pista distinta en cada reel**, elegida por Jorge (decisión del 04/12/2026). Lo demás del estándar no cambia.
-- Cortes en el tiempo fuerte de la pista elegida y ~2,8 s por ejercicio:
+- **Pista fija: «El camino de los guerreros» (remix del tema de Tyson, 2Pac)**, elegida por Jorge el 04/12/2026, hasta que él elija otra. 86 BPM, tramo desde 1:05,10, ganancia de música -9,2 dB y máster +7,0 dB (-15,4 LUFS). El archivo no va al repositorio: pedírselo a Jorge si no está en la sesión.
+- Cortes en el tiempo fuerte de la pista y ~2,8 s por ejercicio:
   - Pista a ~126 BPM: 6 tiempos por ejercicio y por cabecera de bloque, intro de 12 tiempos con el título en el 6, claves y cierre de 8 (así es el 028).
   - Pista a ~86 BPM (hip-hop a medio tiempo): 1 compás (4 tiempos) por ejercicio y por cabecera, intro de 2 compases con el título al empezar el segundo (planos de 4-4-3-3-2 corcheas), claves y cierre de 6 tiempos (así es el 029).
   - Otro tempo: elegir el número de tiempos que deje cada ejercicio cerca de 2,8 s.
-- Tramo: la sección principal de la pista; el Bloque 1 entra con el cambio de sección y la intro va sobre los 2 compases anteriores.
+- Si Jorge cambia de pista: elegir la sección principal, hacer que el Bloque 1 entre con el cambio de sección y poner la intro sobre los 2 compases anteriores.
 - Nivel: igualar la energía RMS del tramo a la de la pista del 028 (`mix_pista.py` acepta la ganancia de música) para que tecleado y golpes se oigan igual; ajustar el volumen del máster hasta ~-15,5 LUFS.
-- Reels hechos: 028 · JUMP (126 BPM, desde 0:37,84) · 029 · «El camino de los guerreros» (remix tema de Tyson, 86 BPM, desde 1:05,10).
+- Reels hechos: 028 · JUMP (126 BPM, desde 0:37,84; pista anterior) · 029 · pista fija.
 - Cambio de bloque: barrido + golpe grave (la música baja 8 dB un instante).
 - Intro: solo golpe al entrar el título. Ejercicios: tecleado suave sincronizado con el texto. Sin «ping».
 - Final: la música frena como una cinta, rugido (archivo «Som da Pantera Negra», tramo 9,45–12,05 s) + logo.
