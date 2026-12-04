@@ -73,7 +73,7 @@
    "titulo": "Dual Density",
    "tipo": "Genuino",
    "fecha": "2026-08-09",
-   "duracion": "Duración abierta",
+   "duracion": "Abierta",
    "duracion_min": null,
    "resumen": "Exponer fuerza pesada y habilidades gimnásticas a fatiga sin convertir la sesión en supervivencia.",
    "bloques": [
@@ -122,7 +122,14 @@
      "Sustituye 50 DU por 75 SU o 40-50 s de trabajo continuo."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración abierta."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/dual-density",
    "version": 2
@@ -186,7 +193,7 @@
    "titulo": "Assault · Push · Pull",
    "tipo": "Short",
    "fecha": "2026-08-28",
-   "duracion": "Time cap individual",
+   "duracion": "Tiempo individual",
    "duracion_min": null,
    "resumen": "Acumular trabajo de empuje y tirón manteniendo una salida repetible en Assault Bike.",
    "bloques": [
@@ -240,7 +247,14 @@
      "Elimina el salto y conserva sentadilla + zancada si el impacto no encaja en tu contexto."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: time cap individual."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/assault-push-pull",
    "version": 2
@@ -252,7 +266,7 @@
    "titulo": "Fuerza submáxima",
    "tipo": "Genuino",
    "fecha": "2026-08-31",
-   "duracion": "5 RFT · tiempo individual",
+   "duracion": "Tiempo individual",
    "duracion_min": null,
    "resumen": "Sostener cargas submáximas y habilidades gimnásticas bajo fatiga sin perder la calidad del patrón.",
    "bloques": [
@@ -310,7 +324,14 @@
      "Reduce carga o rondas si la técnica prevista cae por debajo de 8/10; registra la modificación."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 5 RFT con tiempo individual."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/fuerza-submaxima-31-agosto",
    "version": 2
@@ -382,7 +403,7 @@
    "titulo": "Entrenamiento completo bajo fatiga",
    "tipo": "Genuino",
    "fecha": "2026-10-02",
-   "duracion": "90 min · referencia del cartel",
+   "duracion": "90 min",
    "duracion_min": 90,
    "resumen": "Resistir, producir y mantener la calidad. Tres bloques que combinan trabajo de tren inferior y ergómetros bajo fatiga.",
    "bloques": [
@@ -445,7 +466,14 @@
      "Utiliza las cargas y variantes que acuerdes con tu entrenador; las del cartel son referencias."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 90 min (referencia del cartel)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-007",
    "version": 1
@@ -457,7 +485,7 @@
    "titulo": "Fuerza y resistencia",
    "tipo": "Genuino",
    "fecha": "2026-10-03",
-   "duracion": "75 min · referencia del cartel",
+   "duracion": "75 min",
    "duracion_min": 75,
    "resumen": "Combinar potencia, gimnásticos y fuerza unilateral con trabajo de empuje, tracción y carrera, manteniendo la técnica bajo fatiga.",
    "bloques": [
@@ -514,7 +542,14 @@
      "Utiliza las cargas y variantes que acuerdes con tu entrenador; las de la infografía son referencias."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 75 min (referencia del cartel)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-008",
    "version": 1
@@ -526,7 +561,7 @@
    "titulo": "Metabolic Density",
    "tipo": "Short",
    "fecha": "2026-10-03",
-   "duracion": "50 min · referencia de la sesión",
+   "duracion": "50 min",
    "duracion_min": 50,
    "resumen": "Sostener una densidad metabólica alta con transiciones casi inmediatas y técnica estable hasta el final.",
    "bloques": [
@@ -597,7 +632,14 @@
      "Ajusta el ritmo si la técnica se degrada. Registra las variantes, ayudas o cambios de dosis acordados con tu entrenador."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 50 min (referencia de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-009",
    "version": 1
@@ -609,7 +651,7 @@
    "titulo": "Strength/Gymnastic Transitions",
    "tipo": "Genuino",
    "fecha": "2026-10-05",
-   "duracion": "≈70–80 min · referencia de la sesión",
+   "duracion": "≈70–80 min",
    "duracion_min": null,
    "resumen": "Combinar fuerza, gimnásticos y carrera con transiciones cortas, conservando la técnica y ajustando las series cuando aparezca un limitante.",
    "bloques": [
@@ -690,7 +732,14 @@
      "Ajusta cargas y variantes gimnásticas con el entrenador según tu nivel. Registra las adaptaciones y el fraccionamiento que hayas utilizado."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: ≈70–80 min (referencia de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-010",
    "version": 2
@@ -702,7 +751,7 @@
    "titulo": "Unilateral Power Density",
    "tipo": "Genuino",
    "fecha": "2026-10-07",
-   "duracion": "60 min · referencia de la sesión",
+   "duracion": "60 min",
    "duracion_min": 60,
    "resumen": "Sostener continuidad y transiciones cortas en trabajo con kettlebell, carrera y remo, conservando recepción, rack y control overhead bajo fatiga.",
    "bloques": [
@@ -774,7 +823,14 @@
      "Acuerda con tu entrenador las cargas y las variantes de pino, suspensión, swings y pull-ups que permitan conservar los patrones. Registra las adaptaciones utilizadas."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 min (referencia de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-011",
    "version": 1
@@ -786,7 +842,7 @@
    "titulo": "Barbell Complex · Strength Under Fatigue",
    "tipo": "Genuino",
    "fecha": "2026-10-14",
-   "duracion": "≈70 min · referencia de la sesión",
+   "duracion": "≈70 min",
    "duracion_min": null,
    "resumen": "Acumular trabajo de comba y carrera o remo, sostener la técnica del complex con barra y gestionar el esfuerzo en el bloque final de fuerza y gimnásticos.",
    "bloques": [
@@ -870,7 +926,14 @@
      "Ajusta con tu entrenador la carga del complex y los movimientos de fuerza, la variante de comba y los gimnásticos según tu nivel. Conserva la intención de trabajo y registra las adaptaciones."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: ≈70 min (referencia de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-012",
    "version": 2
@@ -882,7 +945,7 @@
    "titulo": "Fuerza + Gimnástico + Densidad",
    "tipo": "Genuino",
    "fecha": "2026-10-20",
-   "duracion": "60 min · referencia de la sesión",
+   "duracion": "60 min",
    "duracion_min": 60,
    "resumen": "Acumular trabajo útil, sostener la intensidad y observar la técnica al combinar fuerza, gimnásticos y carrera con una dinámica continua.",
    "bloques": [
@@ -975,7 +1038,14 @@
      "Acuerda con tu entrenador las cargas, las variantes gimnásticas y las opciones de locomoción que permitan conservar el trabajo previsto y la técnica. Registra las adaptaciones realizadas."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 min (referencia de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-013",
    "version": 2
@@ -987,7 +1057,7 @@
    "titulo": "Gimnásticos · Farmer Carry · Autorregulación",
    "tipo": "Genuino",
    "fecha": "2026-10-21",
-   "duracion": "60 min · sesión realizada",
+   "duracion": "60 min",
    "duracion_min": 60,
    "resumen": "Sostener un ritmo continuo y el control técnico combinando gimnásticos, STOH, farmer carry y carrera. Sesión realizada: preparación, bloque 1 y aproximaciones. El bloque 2 se omitió por decisión del entrenador ante la fatiga acumulada del grupo.",
    "bloques": [
@@ -1064,7 +1134,14 @@
      "La decisión de omitir el bloque 2 forma parte del registro de esta sesión; no es trabajo pendiente que deba recuperarse al terminar."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 min (sesión realizada)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-014",
    "version": 1
@@ -1076,7 +1153,7 @@
    "titulo": "Squat · Sled Run · Walking Lunges",
    "tipo": "Genuino",
    "fecha": "2026-10-22",
-   "duracion": "70 min · registro de la sesión",
+   "duracion": "70 min",
    "duracion_min": 70,
    "resumen": "Combinar sentadillas y zancadas con carrera resistida, manteniendo transiciones cortas y gestionando la elevada demanda tras cada tramo de trineo.",
    "bloques": [
@@ -1134,7 +1211,14 @@
      "Acuerda con el entrenador las cargas y el ritmo que permitan conservar el control técnico. Registra cualquier modificación de distancia, carga o variante."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 70 min (registro de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-015",
    "version": 1
@@ -1146,7 +1230,7 @@
    "titulo": "Equipos de 3 · Cuatro Bloques EMOM",
    "tipo": "Genuino",
    "fecha": "2026-10-25",
-   "duracion": "60 min de reloj principal · preparación aparte",
+   "duracion": "60 min",
    "duracion_min": 60,
    "resumen": "Organiza tu equipo de tres para el domingo 25 de octubre. Dos atletas trabajan simultáneamente y uno recupera, rotando cada minuto. Cuatro bloques de 12 minutos, cada uno seguido de 300 m de carrera para todos dentro de una ventana de tres minutos.",
    "bloques": [
@@ -1236,7 +1320,14 @@
      "Acordar con el entrenador variantes de dominada y zancada si son necesarias, y comprobar que el recorrido de carrera permite regresar al puesto dentro de la ventana de tres minutos."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 min de reloj principal; la preparación va aparte."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-016",
    "version": 1
@@ -1248,7 +1339,7 @@
    "titulo": "Row Ladder · Hang Power Clean · Continuidad",
    "tipo": "Genuino",
    "fecha": "2026-10-26",
-   "duracion": "≈70 min · registro de la sesión",
+   "duracion": "≈70 min",
    "duracion_min": 70,
    "resumen": "Sostener la cadencia del entrenamiento ajustando el ritmo para completar las series de Hang Power Clean y flexiones diamante UBK, con transiciones prácticamente inmediatas y pausas mínimas.",
    "bloques": [
@@ -1308,7 +1399,14 @@
      "Si la ejecución se deteriora, introduce la pausa o el fraccionamiento necesarios y revisa la carga con el entrenador; la referencia UBK debe acompañar una ejecución controlada."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: ≈70 min (registro de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-017",
    "version": 2
@@ -1320,7 +1418,7 @@
    "titulo": "Escaleras de Ergómetro · Tren Superior",
    "tipo": "Genuino",
    "fecha": "2026-10-27",
-   "duracion": "60 min · registro de la sesión",
+   "duracion": "60 min",
    "duracion_min": 60,
    "resumen": "Enlazar trabajo de ergómetro con series de tren superior a ritmo continuo. Ajustar las cargas para que las últimas repeticiones resulten exigentes manteniendo el control de la ejecución.",
    "bloques": [
@@ -1382,7 +1480,14 @@
      "Registra cambios de carga, repeticiones, fraccionamientos o ergómetro para conservar el detalle de lo que realmente hiciste."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 60 min (registro de la sesión)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-018",
    "version": 1
@@ -1394,7 +1499,7 @@
    "titulo": "Fuerza · Carrera · Búlgaras",
    "tipo": "Genuino",
    "fecha": "2026-10-28",
-   "duracion": "50 min Jorge · ≈60 min el grupo",
+   "duracion": "50 min",
    "duracion_min": 50,
    "resumen": "Enlazar series de fuerza con tramos de carrera, sosteniendo un ritmo constante y transiciones prácticamente inmediatas. La ejecución de referencia utiliza cargas descritas como medias-altas y carrera a RPE 6.",
    "bloques": [
@@ -1463,7 +1568,14 @@
      "Registra lo realizado si cambias distancias, cargas, repeticiones o variantes. Las repeticiones de aproximación se contabilizan aparte cuando se conozcan."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 50 min Jorge y ≈60 min el grupo."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-019",
    "version": 1
@@ -1475,7 +1587,7 @@
    "titulo": "Complex de kettlebell · Peso muerto · Escalera gimnástica",
    "tipo": "Genuino",
    "fecha": "2026-11-09",
-   "duracion": "75 min · referencia de Jorge",
+   "duracion": "75 min",
    "duracion_min": 75,
    "resumen": "Sostener la técnica y la continuidad durante ocho rondas, alternando un complex unilateral con otro a dos manos y aumentando las repeticiones de dominadas y flexiones.",
    "bloques": [
@@ -1531,7 +1643,14 @@
      "Si adaptas la escalera o cambias un movimiento, anota la dosis realizada en impresiones."
     ]
    },
-   "registro": [],
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "Duración: 75 min (referencia de Jorge)."
+     ]
+    }
+   ],
    "impresiones": [],
    "url_antigua": "https://fnf-sep-lab.fnfsep.chatgpt.site/rutina/2026-020",
    "version": 1

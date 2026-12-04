@@ -38,7 +38,7 @@ def avisos(entrenos):
         if prev and f and prev[1] and f < prev[1]:
             a(f'fecha anterior a la del {prev[0]}')
         prev = (n, f)
-        if not re.match(r'^≈?\d+(–\d+)? min$', e.get('duracion', '')):
+        if not re.match(r'^(≈?\d+(–\d+)? min|Abierta|Tiempo individual)$', e.get('duracion', '')):
             a(f'duración con formato libre: «{e.get("duracion")}»')
         c = e.get('claves') or {}
         if not c:
