@@ -6,3 +6,5 @@ dist/
 *.wav
 *.m4a
 video/activos/rugido.*
+__pycache__/
+*.pyc

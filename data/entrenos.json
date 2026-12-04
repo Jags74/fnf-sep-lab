@@ -4,7 +4,7 @@
   {
    "num": "001",
    "code": "FNF-SEP-2026-001",
-   "slug": "engine-triple",
+   "slug": "2026-001",
    "titulo": "Engine Triple",
    "tipo": "Short",
    "fecha": "2026-08-06",
@@ -69,7 +69,7 @@
   {
    "num": "002",
    "code": "FNF-SEP-2026-002",
-   "slug": "dual-density",
+   "slug": "2026-002",
    "titulo": "Dual Density",
    "tipo": "Genuino",
    "fecha": "2026-08-09",
@@ -130,7 +130,7 @@
   {
    "num": "003",
    "code": "FNF-SEP-2026-003",
-   "slug": "ladder-1000-200",
+   "slug": "2026-003",
    "titulo": "Ladder 1000 → 200",
    "tipo": "Genuino",
    "fecha": "2026-08-13",
@@ -182,7 +182,7 @@
   {
    "num": "004",
    "code": "FNF-SEP-2026-004",
-   "slug": "assault-push-pull",
+   "slug": "2026-004",
    "titulo": "Assault · Push · Pull",
    "tipo": "Short",
    "fecha": "2026-08-28",
@@ -248,7 +248,7 @@
   {
    "num": "005",
    "code": "FNF-SEP-2026-005",
-   "slug": "fuerza-submaxima-31-agosto",
+   "slug": "2026-005",
    "titulo": "Fuerza submáxima",
    "tipo": "Genuino",
    "fecha": "2026-08-31",
@@ -318,7 +318,7 @@
   {
    "num": "006",
    "code": "FNF-SEP-2026-006",
-   "slug": "emom-control-54",
+   "slug": "2026-006",
    "titulo": "EMOM · Control 54",
    "tipo": "Genuino",
    "fecha": "2026-09-05",

@@ -38,11 +38,12 @@
       .then(() => Promise.all(['700 100px Oswald', '600 100px Oswald', '500 100px Oswald', '500 30px "JetBrains Mono"', '700 30px "JetBrains Mono"'].map(f => document.fonts.load(f).catch(() => null))));
     return engineReady;
   }
+  const NO_EJ = /^(total|objetivo|nota|notas|resultado|registro|cargas? de referencia|carga no indicada)\b/i;   // notas de la ficha que no son ejercicios
   function toEngine(wk) {
     const durTxt = (wk.duracion.match(/\d+\s*min/) || [])[0] || (wk.duracion_min ? wk.duracion_min + ' min' : '');
     const [y, m, d] = wk.fecha.split('-');
     const blocks = wk.bloques.map(b => {
-      const items = b.instrucciones.map(l => parseItem(l)).filter(it => it.name || it.qty).slice(0, 6);
+      const items = b.instrucciones.filter(l => !NO_EJ.test(l.trim())).map(l => parseItem(l)).filter(it => it.name || it.qty).slice(0, 6);
       const fmt = parseFmt(b.formato) || parseFmt(b.titulo);
       return { name: b.titulo, fmtText: fmt ? fmt.label : (b.formato || ''), fmt, note: '', on: true, items };
     }).filter(b => b.items.length);
@@ -136,12 +137,16 @@
     if (!CFG.endpoint) return show('El formulario nuevo aún no está conectado a la hoja de respuestas. Mientras tanto, deja tu valoración en el LAB anterior (enlace al final de la página). Tus datos no se han enviado.');
     const btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
     try {
-      const r = await fetch(CFG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
-      const j = await r.json().catch(() => ({ ok: r.ok }));
-      if (!j.ok) throw new Error(j.error || 'respuesta no válida');
+      const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 20000);
+      let r;
+      try { r = await fetch(CFG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctl.signal }); }
+      catch (e) { throw new Error(e.name === 'AbortError' ? 'el servidor no responde' : 'sin conexión'); }
+      finally { clearTimeout(timer); }
+      const j = await r.json().catch(() => null);           // sin JSON = no guardado (p. ej. página de acceso de Google)
+      if (!j || j.ok !== true) { const x = new Error((j && j.error) || 'respuesta no válida del servidor'); x.srv = !!(j && j.error); throw x; }
       form.reset(); nameIn.value = data.atleta; form.elements.nivel.value = data.nivel;
       show('¡Guardado! Gracias, ' + data.atleta.split(' ')[0] + '. Tu valoración ya está en manos del entrenador.', true);
-    } catch (err) { show('No se ha podido enviar (' + (err.message || err) + '). Comprueba la conexión y vuelve a intentarlo.'); }
+    } catch (err) { show(err.srv ? err.message : 'No se ha podido enviar (' + (err.message || err) + '). Comprueba la conexión y vuelve a intentarlo.'); }
     btn.disabled = false; btn.textContent = 'Enviar mi valoración';
   });
 })();
