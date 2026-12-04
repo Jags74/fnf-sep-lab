@@ -59,9 +59,7 @@ def avisos(entrenos):
             ejer = [x for x in ins if not NO_EJ.match(x.strip())]
             if len(ejer) > 6:
                 a(f'bloque «{b.get("titulo")}» con {len(ejer)} líneas: el vídeo automático solo muestra 6')
-        umbrales = set(re.findall(r'(?:técnica|calidad)[^"]{0,80}?(\d+)\s*/\s*10', json.dumps(e, ensure_ascii=False)))
-        if umbrales and umbrales != {'7'}:
-            a(f'umbral de técnica {"/".join(sorted(umbrales))}/10, distinto del 7/10 de los últimos entrenos (decidir con Jorge)')
+        # Umbral de técnica: cada entreno conserva el suyo (decisión de Jorge, 04/12/2026).
         if e.get('reel') and not re.fullmatch(r'[\w-]{20,}', e['reel']):
             a('id de reel con formato raro')
     return out
