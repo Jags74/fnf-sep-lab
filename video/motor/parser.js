@@ -112,7 +112,7 @@ function parseItem(raw) {
   if (protocol) {
     // el protocolo va como clave; el nombre es lo de antes de los dos puntos
     s = colon[1].replace(/(?:(\d+)\s*[x×]\s*)?(\d+(?:[.,]\d+)?(?:\/\d+)?)\s*(kg|lb)\b/i, ' ').replace(/@?\s*\d{2,3}\s*%/, ' ');
-    const pr = protocol.replace(/\(([^)]*)\)/g, '').replace(/(?:(\d+)\s*[x×]\s*)?(\d+(?:[.,]\d+)?)\s*(kg|lb)\b/i, '').replace(/\s+/g, ' ').trim().replace(/^[·,;\-–]\s*/, '');
+    const pr = protocol.replace(/\(([^)]*)\)/g, '').replace(/(?:(\d+)\s*[x×]\s*)?(\d+(?:[.,]\d+)?)\s*(kg|lb)\b/i, '').replace(/\s+/g, ' ').replace(/\s+([.,;:])/g, '$1').trim().replace(/^[·,;\-–]\s*/, '').replace(/[.,;:]+$/, '');
     if (pr) cues.unshift(pr);
     if (!it.qty) { const q = protocol.match(/^(\d+(?:[.,]\d+)?)\s*(cal|km|m|s|seg|min)\b/i); if (q && !/\+/.test(protocol)) { it.qty = q[1]; it.unit = UNITS[q[2].toLowerCase()] ?? ''; } }
   }

@@ -9,9 +9,10 @@
 ## LAB: cómo publicar un entreno nuevo
 1. Valorar la rutina con Jorge (coherencia con FNF-SEP) y esperar su visto bueno explícito.
 2. Añadir el entreno a `data/entrenos.json` con el mismo esquema (num, code FNF-SEP-AAAA-NNN, slug, titulo, tipo, fecha ISO, duracion, resumen, bloques[{titulo, formato, instrucciones[]}], claves{}, registro[], impresiones[]).
-3. `python3 lab/build.py` y revisar la ficha en local.
+3. `python3 lab/build.py` (ejecuta también `lab/validate.py`) y revisar la ficha en local. Los avisos de validación del entreno nuevo se resuelven con Jorge antes de integrar.
 4. Rama nueva, commit y propuesta de cambios; integrar solo con permiso de Jorge.
 5. Entregar el mensaje de WhatsApp con el enlace `https://jags74.github.io/fnf-sep-lab/entreno/NNN/`.
+- Datos de atletas en publicaciones: solo agregados y solo de quienes marcaron el segundo consentimiento («acepta_investigacion» = Sí).
 - Las respuestas de atletas están en la hoja privada «FNF-SEP LAB · Respuestas de atletas» (Drive, carpeta FNF-SEP LAB). Leerlas para analizar, nunca copiarlas al repositorio.
 
 ## LAB: reel oficial en la ficha

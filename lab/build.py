@@ -3,6 +3,8 @@ Uso: python3 lab/build.py   (desde la raíz del repositorio)"""
 import html, json, pathlib, re, shutil, datetime
 R = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((R / 'data/entrenos.json').read_text(encoding='utf-8'))
+import sys; sys.path.insert(0, str(R / 'lab')); import validate  # noqa: E402
+AVISOS = validate.avisos(DATA['entrenos'])
 CFG = json.loads((R / 'lab/config.json').read_text(encoding='utf-8'))
 SITE = CFG['site_url'].rstrip('/') + '/'
 V = datetime.datetime.now().strftime('%Y%m%d%H%M')
@@ -111,7 +113,7 @@ for e in WK:
 <ol>{''.join(f'<li>{E(l)}</li>' for l in b['instrucciones'])}</ol></article>''' for b in e['bloques'])
     order = ['Estímulo buscado', 'Orientación', 'Patrón dominante', 'Capacidades', 'Claves de ejecución', 'Ajustes que conservan el estímulo']
     keys = ''.join(f'<div class="key"><h3>{E(k)}</h3>' + (f'<p>{E(e["claves"][k][0])}</p>' if len(e['claves'][k]) == 1 else '<ul>' + ''.join(f'<li>{E(x)}</li>' for x in e['claves'][k]) + '</ul>') + '</div>' for k in order if k in e['claves'])
-    reg = ''.join(f'<h3>{E(r["titulo"])}</h3>' + ''.join(f'<p>{E(p)}</p>' for p in r['texto']) for r in e['registro'])
+    reg = ''.join(('' if r["titulo"].strip().lower() == 'registro de referencia' else f'<h3>{E(r["titulo"])}</h3>') + ''.join(f'<p>{E(p)}</p>' for p in r['texto']) for r in e['registro'])
     prompt = ' '.join(e['impresiones']) or 'Cuenta qué cargas usaste, dónde te costó más y si tuviste que adaptar algo.'
     loads = ''.join(f'<div class="load"><label for="c{i}">{E(c)}</label><input id="c{i}" type="text" inputmode="decimal" data-label="{E(c)}" placeholder="kg"></div>' for i, c in enumerate(cargas(e)))
     desc = f"{e['resumen']} · {fecha(e['fecha'])} · {dur_corta(e)}"
@@ -159,8 +161,9 @@ for e in WK:
       <div class="grid4"><label class="fld"><span>Minutos</span><input name="duracion_min" type="number" inputmode="numeric" min="0" max="300"></label><label class="fld"><span>Rondas</span><input name="rondas" type="number" inputmode="numeric" min="0" max="200"></label><label class="fld"><span>kcal</span><input name="kcal" type="number" inputmode="numeric" min="0" max="3000"></label><label class="fld"><span>Metros</span><input name="metros" type="number" inputmode="numeric" min="0" max="50000"></label></div></details>
     <label class="fld"><span>Adaptaciones o cambios que hiciste</span><textarea name="variaciones" maxlength="1500"></textarea></label>
     <label class="fld"><span>Tus impresiones</span><textarea name="comentario" maxlength="3000"></textarea></label>
-    <label class="consent"><input type="checkbox" name="acepta_servicio"><span>Acepto que FNF-SEP (Jorge Antonio García Sánchez) guarde esta valoración para el seguimiento de mi entrenamiento. *</span></label>
-    <label class="consent"><input type="checkbox" name="acepta_investigacion"><span>Acepto que se use de forma anónima para mejorar el método FNF-SEP.</span></label>
+    <label class="consent"><input type="checkbox" name="acepta_servicio"><span>Acepto que FNF-SEP (Jorge Antonio García Sánchez) guarde esta valoración en una hoja privada para el seguimiento de mi entrenamiento. *</span></label>
+    <label class="consent"><input type="checkbox" name="acepta_investigacion"><span>Acepto que se use sin mi nombre para analizar y mejorar el método FNF-SEP, también en publicaciones con datos agregados.</span></label>
+    <p class="lead" style="font-size:13px">Solo el entrenador ve tus respuestas. Para consultarlas, corregirlas o borrarlas, pídeselo directamente. Este dispositivo recuerda tu nombre y nivel para la próxima vez. No hace falta que incluyas datos médicos.</p>
     <div class="hp" aria-hidden="true"><label>Web <input name="web" type="text" tabindex="-1" autocomplete="off"></label></div>
     <div class="row"><button class="btn" type="submit">Enviar mi valoración</button></div>
     <p class="msg" id="fmsg" hidden role="status"></p>
@@ -173,3 +176,4 @@ for e in WK:
 {FOOT}<script src="{base}assets/lab.js?v={V}"></script></body></html>'''
     d = R / 'entreno' / n; d.mkdir(parents=True, exist_ok=True); (d / 'index.html').write_text(page, encoding='utf-8')
 print('portada + %d fichas · v%s · formulario %s' % (len(WK), V, 'CONECTADO' if CFG.get('endpoint') else 'pendiente'))
+print('validación: %d avisos (detalle: python3 lab/validate.py)' % len(AVISOS))
