@@ -19,14 +19,14 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Ejercicio repetido en varios bloques (como el peso muerto del 025): en `media` se le da una lista de tramos y cada aparición usa el siguiente. Un ejercicio sin clip no tiene escena propia en el reel: solo aparece en la lista de su bloque.
 - Si Jorge cambia de pista: elegir la sección principal, hacer que el Bloque 1 entre con el cambio de sección y poner la intro sobre los 2 compases anteriores.
 - Nivel: igualar la energía RMS del tramo a la de la pista del 028 (`mix_pista.py` acepta la ganancia de música) para que tecleado y golpes se oigan igual; ajustar el volumen del máster hasta ~-15,5 LUFS.
-- Reels hechos: 025, 026, 028 y 029 con la pista fija. El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
+- Reels hechos: 008 (sin calentamiento, por decisión de Jorge), 025, 026, 028 y 029 con la pista fija. El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
 - Cambio de bloque: barrido + golpe grave (la música baja 8 dB un instante).
 - Intro: solo golpe al entrar el título. Ejercicios: tecleado suave sincronizado con el texto. Sin «ping».
 - Final: la música frena como una cinta, rugido (archivo «Som da Pantera Negra», tramo 9,45–12,05 s) + logo.
 - Volumen final ~-15,5 LUFS, picos < -0,8 dBFS.
 
 ## Piezas
-- motor/: motor de vídeo (engine.js), lector de entrenos (parser.js), generador web (page.html + ui.js), arnés de render (render.html) y trabajos del 028 (render_job3.py a 126 BPM y render_job_028_86.py con la pista fija) del 029 (render_job_029.py, 86 BPM) del 026 (render_job_026.py + entreno_026.txt, 86 BPM) y del 025 (render_job_025.py + entreno_025.txt, 86 BPM). `python3 build.py` monta el HTML.
+- motor/: motor de vídeo (engine.js), lector de entrenos (parser.js), generador web (page.html + ui.js), arnés de render (render.html) y trabajos del 028 (render_job3.py a 126 BPM y render_job_028_86.py con la pista fija) del 029 (render_job_029.py, 86 BPM) del 026 (render_job_026.py + entreno_026.txt, 86 BPM) del 025 (render_job_025.py + entreno_025.txt, 86 BPM) y del 008 (render_job_008.py + entreno_008.txt, 86 BPM). `python3 build.py` monta el HTML.
 - audio/: mezcla del 028 (mix3.py), mezcla con tempo, tramo y ganancia de música configurables (mix_pista.py) y efectos sintéticos originales (sfx.py).
 - activos/: logo. El rugido y la pista musical NO se suben al repositorio (licencia sin confirmar): se guardan aparte y se pasan al montar cada vídeo.
 Licencias: la pista y el rugido son del usuario; comprobar licencia antes de publicar.

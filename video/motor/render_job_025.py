@@ -1,4 +1,5 @@
-import asyncio, base64, json, sys, os
+import asyncio, base64, json, sys, os, pathlib
+# Reel del 025 (pista fija a 86 BPM). Rutas de clips y salidas: las de la sesión original; ajustarlas.
 from playwright.async_api import async_playwright
 H = 0.34873; Q = 2*H; P = Q; B6 = 4*Q  # pistas a 86 BPM: ejercicio = 1 compás
 D = '/home/claude/c25/tc/'
