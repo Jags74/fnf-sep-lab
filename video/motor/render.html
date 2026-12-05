@@ -22,7 +22,8 @@ window.setup = async job => {
   await Promise.all(['700 100px Oswald', '600 100px Oswald', '500 100px Oswald', '500 30px "JetBrains Mono"', '700 30px "JetBrains Mono"'].map(f => document.fonts.load(f)));
   W = parseWorkout(job.text || SAMPLE);
   const mk = d => { if (!d) return d; const m = Object.assign({ kind: 'video', el: files[d.file] }, d); if (m.segs) m.segs = m.segs.map(sg => Object.assign({}, sg, { el: files[sg.file || d.file] })); return m; };
-  for (const b of W.blocks) for (const it of b.items) { const k = Object.keys(job.media).find(k => it.name.toLowerCase().startsWith(k.toLowerCase())); if (k) it.media = mk(job.media[k]); }
+  const usos = {};   // un ejercicio repetido en varios bloques puede llevar una lista de tramos: uno por aparición
+  for (const b of W.blocks) for (const it of b.items) { const k = Object.keys(job.media).find(k => it.name.toLowerCase().startsWith(k.toLowerCase())); if (k) { const v = job.media[k], i = usos[k] = (usos[k] ?? -1) + 1; it.media = mk(Array.isArray(v) ? v[Math.min(i, v.length - 1)] : v); } }
   W.introMedia = mk(job.intro); W.outroMedia = mk(job.outro);
   if (job.keys) W.keys = job.keys;
   if (job.logo) W.logo = files[job.logo];
