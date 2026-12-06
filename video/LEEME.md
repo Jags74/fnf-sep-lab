@@ -19,7 +19,7 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Ejercicio repetido en varios bloques (como el peso muerto del 025): en `media` se le da una lista de tramos y cada aparición usa el siguiente. Un ejercicio sin clip no tiene escena propia en el reel: solo aparece en la lista de su bloque.
 - Si Jorge cambia de pista: elegir la sección principal, hacer que el Bloque 1 entre con el cambio de sección y poner la intro sobre los 2 compases anteriores.
 - Nivel: igualar la energía RMS del tramo a la de la pista del 028 (`mix_pista.py` acepta la ganancia de música) para que tecleado y golpes se oigan igual; ajustar el volumen del máster hasta ~-15,5 LUFS.
-- Reels hechos: 008 (sin calentamiento, por decisión de Jorge), 024, 025, 026, 027 (estaciones en dos bloques), 028 y 029 con la pista fija. El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
+- Reels hechos: 008 (sin calentamiento, por decisión de Jorge), 024, 025, 026, 027 (estaciones en dos bloques), 028, 029 y 022 con la pista fija (el 022 reutiliza clips del 008, 025 y 027). El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
 - Cambio de bloque: barrido + golpe grave (la música baja 8 dB un instante).
 - Intro: solo golpe al entrar el título. Ejercicios: tecleado suave sincronizado con el texto. Sin «ping».
 - Final: la música frena como una cinta, rugido (archivo «Som da Pantera Negra», tramo 9,45–12,05 s) + logo.
