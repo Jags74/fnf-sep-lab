@@ -159,11 +159,11 @@ for e in WK:
     <label class="fld"><span>Otras cargas</span><input name="otras_cargas" type="text" placeholder="Ejercicio y carga, separados por punto y coma"></label>
     <details><summary class="fld" style="cursor:pointer;min-height:44px;display:flex;align-items:center"><span>Datos de tu reloj (opcional)</span></summary>
       <div class="grid4"><label class="fld"><span>Minutos</span><input name="duracion_min" type="number" inputmode="numeric" min="0" max="300"></label><label class="fld"><span>Rondas</span><input name="rondas" type="number" inputmode="numeric" min="0" max="200"></label><label class="fld"><span>kcal</span><input name="kcal" type="number" inputmode="numeric" min="0" max="3000"></label><label class="fld"><span>Metros</span><input name="metros" type="number" inputmode="numeric" min="0" max="50000"></label></div></details>
-    <label class="fld"><span>Adaptaciones o cambios que hiciste</span><textarea name="variaciones" maxlength="1500"></textarea></label>
-    <label class="fld"><span>Tus impresiones</span><textarea name="comentario" maxlength="3000"></textarea></label>
+    <label class="fld"><span>Adaptaciones o cambios que hiciste</span><textarea name="variaciones" maxlength="1500" placeholder="Qué ejercicio cambiaste y por cuál"></textarea></label>
+    <label class="fld"><span>Tus impresiones</span><textarea name="comentario" maxlength="3000" placeholder="Qué te costó, qué te gustó, qué cambiarías. Sin datos de salud ni lesiones."></textarea></label>
     <label class="consent"><input type="checkbox" name="acepta_servicio"><span>Acepto que FNF-SEP (Jorge Antonio García Sánchez) guarde esta valoración en una hoja privada para el seguimiento de mi entrenamiento. *</span></label>
     <label class="consent"><input type="checkbox" name="acepta_investigacion"><span>Acepto que se use sin mi nombre para analizar y mejorar el método FNF-SEP, también en publicaciones con datos agregados.</span></label>
-    <p class="lead" style="font-size:13px">Solo el entrenador ve tus respuestas. Para consultarlas, corregirlas o borrarlas, pídeselo directamente. Este dispositivo recuerda tu nombre y nivel para la próxima vez. No hace falta que incluyas datos médicos.</p>
+    <p class="lead" style="font-size:13px">Solo el entrenador ve tus respuestas. Para consultarlas, corregirlas o borrarlas, pídeselo directamente. Este dispositivo recuerda tu nombre y nivel para la próxima vez. No escribas aquí datos de salud, dolores ni lesiones: si algo te molesta, coméntalo con el entrenador en persona.</p>
     <div class="hp" aria-hidden="true"><label>Web <input name="web" type="text" tabindex="-1" autocomplete="off"></label></div>
     <div class="row"><button class="btn" type="submit">Enviar mi valoración</button></div>
     <p class="msg" id="fmsg" hidden role="status"></p>
