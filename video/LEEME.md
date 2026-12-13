@@ -19,14 +19,15 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Ejercicio repetido en varios bloques (como el peso muerto del 025): en `media` se le da una lista de tramos y cada aparición usa el siguiente. Un ejercicio sin clip no tiene escena propia en el reel: solo aparece en la lista de su bloque.
 - Si Jorge cambia de pista: elegir la sección principal, hacer que el Bloque 1 entre con el cambio de sección y poner la intro sobre los 2 compases anteriores.
 - Nivel: igualar la energía RMS del tramo a la de la pista del 028 (`mix_pista.py` acepta la ganancia de música) para que tecleado y golpes se oigan igual; ajustar el volumen del máster hasta ~-15,5 LUFS.
-- Reels hechos: 012 (primeros planos, sin calentamiento; clean & jerk y squat clean sin toma real, solo en la lista), 008 (sin calentamiento, por decisión de Jorge), 024, 025, 026, 027 (estaciones en dos bloques), 028, 029 y 022 con la pista fija (el 022 reutiliza clips del 008, 025 y 027). El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
+- Reels hechos: 012 (primeros planos, dos atletas: Jorge y su compañero; sin calentamiento; clean & jerk y squat clean sin toma real, solo en la lista), 008 (sin calentamiento, por decisión de Jorge), 024, 025, 026, 027 (estaciones en dos bloques), 028, 029 y 022 con la pista fija (el 022 reutiliza clips del 008, 025 y 027). El 028 se hizo primero con JUMP (126 BPM, desde 0:37,84) y se rehízo el 04/12/2026.
 - Cambio de bloque: barrido + golpe grave (la música baja 8 dB un instante).
 - Intro: solo golpe al entrar el título. Ejercicios: tecleado suave sincronizado con el texto. Sin «ping».
 - Final: la música frena como una cinta, rugido (archivo «Som da Pantera Negra», tramo 9,45–12,05 s) + logo.
 - Volumen final ~-15,5 LUFS, picos < -0,8 dBFS. Si tras el AAC los golpes de cambio de bloque pasan de -0,8 dBFS: alimiter 0,70 (attack 4 ms, release 50 ms) y subir el máster hasta ~-15,5 LUFS (012: +6,8 dB → -15,6 LUFS, pico -1,7 dBFS).
 
 ## Primeros planos (desde el 012, petición de Jorge)
-- Solo planos cerrados del atleta: que no salga nadie detrás ni referencias claras de la instalación (rótulos, logos de la valla, carteles, espejos). Las prendas del atleta no cuentan.
+- Solo planos cerrados del atleta: que no salga nadie detrás ni referencias claras de la instalación (rótulos, logos de la valla, carteles, espejos, las letras «arena» de la terraza inferior y la fachada de colores que se ven desde la pista de carrera). Las prendas del atleta no cuentan.
+- Si Jorge pasa clips de otro atleta, entran en el reel con los mismos criterios: repartir los ejercicios entre los dos con la mejor toma de cada uno, sin preguntar si se incluyen.
 - `motor/encuadre.py` reencuadra cada tramo antes del render: sigue al atleta (modo `track`), recorte fijo (`fixed`) o paneo por fotogramas clave (`keys`), con lanczos + enfoque suave y la gradación común. Salida 1080×796 para la ventana (en el trabajo, `crop` 0,0,1080,796) y 1080×1920 para los planos de la intro.
 - Zoom máximo orientativo ×3: por encima se nota la falta de detalle. Encuadrar la acción en la mitad superior de la ventana: los 300 px de abajo quedan oscurecidos por el degradado.
 - Rótulos de la valla: `logo` + `ref` en `encuadre.py` los borra copiando la valla limpia de un fotograma despejado; la barra y el cuerpo que pasan por delante se respetan. Revisar siempre a tamaño real.
