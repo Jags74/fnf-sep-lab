@@ -57,8 +57,8 @@ def avisos(entrenos):
             if not ins:
                 a(f'bloque «{b.get("titulo")}» sin instrucciones')
             ejer = [x for x in ins if not NO_EJ.match(x.strip())]
-            if len(ejer) > 6:
-                a(f'bloque «{b.get("titulo")}» con {len(ejer)} líneas: el vídeo automático solo muestra 6')
+            if len(ejer) > 8:
+                a(f'bloque «{b.get("titulo")}» con {len(ejer)} líneas: el vídeo automático solo muestra 8')
         # Umbral de técnica: cada entreno conserva el suyo (decisión de Jorge, 04/12/2026).
         if e.get('reel') and not re.fullmatch(r'[\w-]{20,}', e['reel']):
             a('id de reel con formato raro')
