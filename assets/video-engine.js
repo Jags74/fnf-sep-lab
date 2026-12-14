@@ -664,14 +664,15 @@ Object.assign(S, {
       y += s2 * .9;
     }
     y += 56;
-    its.slice(0, 6).forEach((it, i) => {
+    const kz = its.length > 6 ? Math.max(.75, 6 / its.length) : 1;   // más de 6 ejercicios: filas más juntas, sin cortar la lista
+    its.slice(0, 8).forEach((it, i) => {
       const a = A(.55 + i * .12), d = D(.55 + i * .12), q = it.qty ? it.qty + (it.unit ? ' ' + it.unit : '') : '—';
       ctx.fillStyle = C.line; ctx.globalAlpha = a; ctx.fillRect(MX, y, TXW + 60, 2); ctx.globalAlpha = 1;
-      setF(ctx, 700, 44, true); ctx.fillStyle = C.amb; txt(ctx, UP(q), MX, y + 66, a, d);
-      const nr = fitOne(ctx, UP(it.name || it.text), TXW - 150, 54, 32, 500, false); ctx.fillStyle = C.ink; txt(ctx, UP(it.name || it.text), MX + 210, y + 66, a, d);
+      setF(ctx, 700, Math.round(44 * kz), true); ctx.fillStyle = C.amb; txt(ctx, UP(q), MX, y + 66 * kz, a, d);
+      const nr = fitOne(ctx, UP(it.name || it.text), TXW - 150, Math.round(54 * kz), 32, 500, false); ctx.fillStyle = C.ink; txt(ctx, UP(it.name || it.text), MX + 210, y + 66 * kz, a, d);
       const sub = [it.load, it.side, it.cue].filter(Boolean).join(' · ');
-      if (sub) { const ss = fitOne(ctx, sub, TXW - 150, 28, 20, 500, true); ctx.fillStyle = C.dim; txt(ctx, sub, MX + 210, y + 108, a, d); }
-      y += sub ? 136 : 100;
+      if (sub) { const ss = fitOne(ctx, sub, TXW - 150, Math.round(28 * Math.max(kz, .9)), 20, 500, true); ctx.fillStyle = C.dim; txt(ctx, sub, MX + 210, y + 108 * kz, a, d); }
+      y += (sub ? 136 : 100) * kz;
     });
     const k = clamp(t / .5); if (k < 1) { const x = -VW * .6 + k * VW * 2.2; ctx.fillStyle = C.amb; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + 260, 0); ctx.lineTo(x + 60, VH); ctx.lineTo(x - 200, VH); ctx.fill(); ctx.fillStyle = C.bur; ctx.beginPath(); ctx.moveTo(x - 220, 0); ctx.lineTo(x, 0); ctx.lineTo(x - 200, VH); ctx.lineTo(x - 420, VH); ctx.fill(); }
   },
