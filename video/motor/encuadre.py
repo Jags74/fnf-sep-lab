@@ -69,10 +69,10 @@ class Unlogo:
     def __call__(self, im):
         x0, y0, x1, y1 = self.bb
         g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
-        win = g[y0 - 16:y1 + 16, x0 - 16:x1 + 16]
+        win = g[y0 - 36:y1 + 36, x0 - 36:x1 + 36]
         r = cv2.matchTemplate(win, self.tpl, cv2.TM_CCOEFF_NORMED); _, sc, _, loc = cv2.minMaxLoc(r)
         if sc > 0.55:
-            self.last = (loc[0] - 10, loc[1] - 10)
+            self.last = (loc[0] - 30, loc[1] - 30)
         dx, dy = getattr(self, 'last', (0, 0))
         Ms = np.float32([[1, 0, dx], [0, 1, dy]])
         m = cv2.warpAffine(self.m, Ms, (720, 1280))
