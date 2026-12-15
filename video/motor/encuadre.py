@@ -4,7 +4,9 @@ Uso: python3 reframe.py <nombre> <clip> <t0> <t1> <W>x<H> <modo> [params JSON]
 modo 'track': sigue al atleta (caja de persona más grande, suavizada). params: zoom (alto del recorte
   como fracción del alto de la caja), ay (centro vertical como fracción de la caja desde arriba),
   ax (centro horizontal), minh/maxh (límites del alto del recorte en px de origen), sm (suavizado, s),
-  ymin (borde superior mínimo del recorte), ymax (borde inferior máximo).
+  ymin (borde superior mínimo del recorte), ymax (borde inferior máximo), xmin/xmax (bordes izquierdo y
+  derecho permitidos, para dejar fuera a quien esté al lado).
+El origen se escala a 720×1280 antes de recortar: las coordenadas van siempre en ese espacio.
 modo 'fixed': recorte fijo. params: x, y, h (el ancho sale de la proporción de salida).
 modo 'keys': paneo por fotogramas clave. params: keys [[t, cx, cy, alto], ...] (t en s desde el inicio del tramo).
 Comunes: slow (cámara lenta con fotogramas interpolados, p. ej. 0.79), logo [x0, y0, x1, y1] + ref (segundo de un
@@ -19,7 +21,7 @@ SRC = '/home/claude/c12/src/'; OUT = '/home/claude/c12/tc/'; BOX = '/home/claude
 os.makedirs(OUT, exist_ok=True); os.makedirs(BOX, exist_ok=True)
 
 def frames(clip, t0, t1, slow=1.0):
-    vf = 'fps=30' if slow == 1.0 else f'fps=30,minterpolate=fps={30 / slow:.3f}:mi_mode=mci:mc_mode=aobmc:vsbmc=1'
+    vf = 'fps=30,scale=720:1280:flags=lanczos' if slow == 1.0 else f'fps=30,scale=720:1280:flags=lanczos,minterpolate=fps={30 / slow:.3f}:mi_mode=mci:mc_mode=aobmc:vsbmc=1'
     cmd = ['ffmpeg', '-v', 'error', '-ss', f'{t0:.3f}', '-i', SRC + clip + '.mp4', '-t', f'{t1 - t0:.3f}',
            '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-']
     raw = subprocess.run(cmd, capture_output=True).stdout
@@ -113,7 +115,7 @@ def main():
         cy = gaussian_filter1d(B[:, 1] + bh * p.get('ay', 0.5), sm, mode='nearest')
     cw = ch * asp
     cw = np.minimum(cw, 720); ch = cw / asp
-    x0 = np.clip(cx - cw / 2, 0, 720 - cw); y0 = np.clip(cy - ch / 2, p.get('ymin', 0), None)
+    x0 = np.clip(cx - cw / 2, p.get('xmin', 0), p.get('xmax', 720) - cw); y0 = np.clip(cy - ch / 2, p.get('ymin', 0), None)
     y0 = np.minimum(y0, np.minimum(1280, p.get('ymax', 1280)) - ch); y0 = np.maximum(y0, 0)
     UL = Unlogo(clip, p['ref'], p['logo']) if 'logo' in p else None
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-',
