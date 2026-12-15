@@ -3,7 +3,8 @@ import asyncio, base64, json, sys, os, pathlib
 # Montado con clips ya disponibles (remo y chin-ups de sesiones anteriores, clean y diamantes de la sesión del 012),
 # reencuadrados en primer plano con encuadre.py: sin nadie detrás (chin-ups con límite derecho xmax 630), rótulo de la
 # valla borrado en el clean y rótulo MATRIX fuera de cuadro en los diamantes. Los dos tramos de 50 m de carrera van
-# solo en la lista: no hay metraje de carrera nuevo.
+# solo en la lista: no hay metraje de carrera nuevo. Intro alternando atletas y movimientos: remo, diamantes de Jorge,
+# chin-ups, diamantes del compañero (recorte limitado a la izquierda de las letras MATRIX) y chin-ups.
 from playwright.async_api import async_playwright
 H = 0.34873; Q = 2*H; P = Q; B6 = 4*Q  # pistas a 86 BPM: ejercicio = 1 compás
 D = '/home/claude/c12/tc/'; J = '/home/claude/c12/job/'
@@ -17,13 +18,13 @@ JOB = {'reel': True, 'logo': 'symbol.png', 'text': (pathlib.Path(__file__).paren
   'media': {
     'Remo': M('x17_remo'), 'Chin-ups': M('x17_chin'), 'Hang power clean': M('x17_hpc'),
     'Carrera': [None, None], 'Flexiones diamante': M('diamond')},
-  'intro': {'file': 'i17_row.mp4', 'segs': [{'file': 'i17_row.mp4', 'from': 0, 'to': 4*H}, {'file': 'i17_chin.mp4', 'from': 0, 'to': 4*H},
-            {'file': 'i17_dia.mp4', 'from': 0, 'to': 3*H}, {'file': 'i17_thr.mp4', 'from': 0, 'to': 3*H}, {'file': 'i17_chin2.mp4', 'from': 0, 'to': 2*H}]},
+  'intro': {'file': 'i17_row.mp4', 'segs': [{'file': 'i17_row.mp4', 'from': 0, 'to': 4*H}, {'file': 'i17_dia.mp4', 'from': 0, 'to': 4*H},
+            {'file': 'i17_chin.mp4', 'from': 0, 'to': 3*H}, {'file': 'i17_dia_p.mp4', 'from': 0, 'to': 3*H}, {'file': 'i17_chin2.mp4', 'from': 0, 'to': 2*H}]},
   'introStyle': 'montage', 'introTitleAt': 4*Q, 'introLabel': 'ENTRENO',
   'outro': M('x17_outro', 0, 4.16)}
 BEATS = [8, 4, 4,4, 6, 4,4, 6,6]
 JOB['durs'] = [round(x*Q,4) for x in BEATS] + [3.6]
-CLIPS = ['x17_remo','x17_chin','x17_hpc','diamond','x17_outro','i17_row','i17_chin','i17_dia','i17_thr','i17_chin2']
+CLIPS = ['x17_remo','x17_chin','x17_hpc','diamond','x17_outro','i17_row','i17_chin','i17_dia','i17_dia_p','i17_chin2']
 FILES = [D+f+'.mp4' for f in CLIPS] + ['/home/claude/logo_in/symbol.png']
 async def main(mode, out):
     JOB['full'] = False
