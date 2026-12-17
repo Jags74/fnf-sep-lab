@@ -26,6 +26,7 @@ Formato aprobado con el entreno 028 (archivo final: FNF-SEP-028-v4.mp4).
 - Volumen final ~-15,5 LUFS, picos < -0,8 dBFS. Si tras el AAC los golpes de cambio de bloque pasan de -0,8 dBFS: alimiter 0,70 (attack 4 ms, release 50 ms) y subir el máster hasta ~-15,5 LUFS (012: +6,8 dB → -15,6 LUFS, pico -1,7 dBFS).
 
 ## Primeros planos (desde el 012, petición de Jorge)
+- Solo tomas reales de sesiones de verdad (decisión de Jorge, 17/12/2026). Nunca clips generados con IA en los reels del LAB, aunque falte un movimiento: ese ejercicio va solo en la lista hasta que haya toma real. Para detectarlos, buscar en el archivo la credencial C2PA (`strings clip.mp4 | grep -i trainedAlgorithmicMedia`).
 - Solo planos cerrados del atleta: que no salga nadie detrás ni referencias claras de la instalación (rótulos, logos de la valla, carteles, espejos, las letras «arena» de la terraza inferior, las letras «MATRIX» de la valla de la zona exterior y la fachada de colores que se ven desde la pista de carrera). Las prendas del atleta no cuentan.
 - Si Jorge pasa clips de otro atleta, entran en el reel con los mismos criterios: repartir los ejercicios entre los dos con la mejor toma de cada uno, sin preguntar si se incluyen.
 - `motor/encuadre.py` reencuadra cada tramo antes del render: sigue al atleta (modo `track`), recorte fijo (`fixed`) o paneo por fotogramas clave (`keys`), con lanczos + enfoque suave y la gradación común. Salida 1080×796 para la ventana (en el trabajo, `crop` 0,0,1080,796) y 1080×1920 para los planos de la intro.
