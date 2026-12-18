@@ -439,7 +439,8 @@ Object.assign(S, {
     if (b.fmtText) {
       const s2 = fitOne(ctx, UP(b.fmtText), 600, 104, 60, 700, false); ctx.fillStyle = C.amb; txt(ctx, UP(b.fmtText), MX, y + s2 * .62, A(.4), D(.4));
       const fw = ctx.measureText(UP(b.fmtText)).width, n = Math.min(blockRounds(b), 10);
-      for (let i = 0; i < n; i++) { const k = ap(t, .55 + i * .08, .25), cx2 = MX + fw + 54 + i * 58, cy2 = y + s2 * .62 - s2 * .32; ctx.globalAlpha = ex; ctx.beginPath(); ctx.arc(cx2, cy2, 20, 0, Math.PI * 2); ctx.lineWidth = 3; ctx.strokeStyle = k > .5 ? C.amb : 'rgba(243,237,226,.25)'; ctx.stroke(); ctx.beginPath(); ctx.arc(cx2, cy2, 20 * k, 0, Math.PI * 2); ctx.fillStyle = C.amb; ctx.fill(); ctx.globalAlpha = 1; }
+      const sp = n > 1 ? Math.min(58, (VW - MX - fw - 54 - 22) / (n - 1)) : 58, rr = Math.min(20, sp * .4); // que los puntos no se salgan con 10 rondas
+      for (let i = 0; i < n; i++) { const k = ap(t, .55 + i * .08, .25), cx2 = MX + fw + 54 + i * sp, cy2 = y + s2 * .62 - s2 * .32; ctx.globalAlpha = ex; ctx.beginPath(); ctx.arc(cx2, cy2, rr, 0, Math.PI * 2); ctx.lineWidth = 3; ctx.strokeStyle = k > .5 ? C.amb : 'rgba(243,237,226,.25)'; ctx.stroke(); ctx.beginPath(); ctx.arc(cx2, cy2, rr * k, 0, Math.PI * 2); ctx.fillStyle = C.amb; ctx.fill(); ctx.globalAlpha = 1; }
       y += s2 * .9;
     }
     y += 56;
