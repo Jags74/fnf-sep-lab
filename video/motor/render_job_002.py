@@ -3,7 +3,8 @@ import asyncio, base64, json, sys, os, pathlib
 # Montado con clips ya disponibles, reencuadrados en primer plano con encuadre.py y sin nadie detrás: trineo (límites
 # xmin/xmax por gente al fondo), peso muerto y double unders de Jorge (xmin 150 por una persona sentada a la izquierda),
 # press de banca del compañero y STOH de Jorge con las letras MATRIX de la valla borradas (logo + ref).
-# Sin toma: burpee pull-ups, hang power clean (el clip disponible ya va en tres reels) y suicidios: solo en la lista.
+# Completado el 18/12/2026 con tomas reales nuevas: burpee pull-ups de Jorge (73060), hang power clean de Jorge con la
+# valla de fondo (83157) y suicidios de otro atleta (74393, xmax 585 para dejar fuera las letras MATRIX de la valla).
 from playwright.async_api import async_playwright
 H = 0.34873; Q = 2*H; P = Q; B6 = 4*Q  # pistas a 86 BPM: ejercicio = 1 compás
 D = '/home/claude/c12/tc/'; J = '/home/claude/c12/job/'
@@ -15,15 +16,15 @@ def M(file, a=0.0, b=None, rate=None):
     return {'file': file+'.mp4', 'crop': WIN, 'segs': [seg]}
 JOB = {'reel': True, 'logo': 'symbol.png', 'text': (pathlib.Path(__file__).parent / 'entreno_002.txt').read_text(),
   'media': {
-    'Empuje de trineo': M('x02_trineo'), 'Peso muerto': M('x02_dl'), 'Press de banca': M('x02_bench'), 'Burpee pull-ups': None,
-    'Double unders': M('x02_du'), 'Hang power clean': None, 'Shoulder-to-overhead': M('x02_stoh'), 'Suicidios': None},
+    'Empuje de trineo': M('x02_trineo'), 'Peso muerto': M('x02_dl'), 'Press de banca': M('x02_bench'), 'Burpee pull-ups': M('x02_bpu'),
+    'Double unders': M('x02_du'), 'Hang power clean': M('x02_hpc'), 'Shoulder-to-overhead': M('x02_stoh'), 'Suicidios': M('x02_suic')},
   'intro': {'file': 'i02_trineo.mp4', 'segs': [{'file': 'i02_trineo.mp4', 'from': 0, 'to': 4*H}, {'file': 'i02_bench.mp4', 'from': 0, 'to': 4*H},
             {'file': 'i02_dl.mp4', 'from': 0, 'to': 3*H}, {'file': 'i02_du.mp4', 'from': 0, 'to': 3*H}, {'file': 'i02_stoh.mp4', 'from': 0, 'to': 2*H}]},
   'introStyle': 'montage', 'introTitleAt': 4*Q, 'introLabel': 'ENTRENO',
   'outro': M('x02_outro', 0, 4.16)}
-BEATS = [8, 6, 4,4,4, 6, 4,4, 6,6]
+BEATS = [8, 6, 4,4,4,4, 6, 4,4,4,4, 6,6]
 JOB['durs'] = [round(x*Q,4) for x in BEATS] + [3.6]
-CLIPS = ['x02_trineo','x02_dl','x02_bench','x02_du','x02_stoh','x02_outro','i02_trineo','i02_bench','i02_dl','i02_du','i02_stoh']
+CLIPS = ['x02_trineo','x02_dl','x02_bench','x02_du','x02_stoh','x02_outro','x02_bpu','x02_hpc','x02_suic','i02_trineo','i02_bench','i02_dl','i02_du','i02_stoh']
 FILES = [D+f+'.mp4' for f in CLIPS] + ['/home/claude/logo_in/symbol.png']
 async def main(mode, out):
     JOB['full'] = False
