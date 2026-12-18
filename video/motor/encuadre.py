@@ -112,7 +112,14 @@ class Fondo:
                 ms = np.stack([cv2.resize(m, (720, 1280)) for m in ms])
             area = [(m[y:y + h, x:x + w] > 0.5).sum() for m in ms]
             if max(area) > 2000:
-                keep = (ms[int(np.argmax(area))] > 0.5).astype(np.uint8) * 255
+                j = int(np.argmax(area))
+                keep = (ms[j] > 0.5).astype(np.uint8) * 255
+                others = [m for i2, m in enumerate(ms) if i2 != j]
+                if others:
+                    o = (np.max(others, axis=0) > 0.4).astype(np.uint8) * 255
+                    self.other = cv2.bitwise_and(cv2.dilate(o, np.ones((9, 9), np.uint8)), cv2.bitwise_not(keep))
+                else:
+                    self.other = None
         if keep is None:
             keep = self.last if self.last is not None else np.full((1280, 720), 255, np.uint8)
         self.last = keep
@@ -124,6 +131,9 @@ class Fondo:
         if self.prev is not None:
             a = np.maximum(a, 0.6 * self.prev)
         self.prev = a
+        if getattr(self, 'other', None) is not None:
+            # las demás personas se desenfocan siempre, aunque toquen al atleta
+            a = a * (1 - cv2.GaussianBlur(self.other, (0, 0), 3).astype(np.float32) / 255)
         small = cv2.resize(im, (180, 320), interpolation=cv2.INTER_AREA)
         bl = cv2.resize(cv2.GaussianBlur(small, (0, 0), self.s), (720, 1280), interpolation=cv2.INTER_LINEAR)
         a3 = a[..., None]
