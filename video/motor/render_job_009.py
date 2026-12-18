@@ -3,7 +3,8 @@ import asyncio, base64, json, sys, os, pathlib
 # Montado con tomas reales ya disponibles, reencuadradas en primer plano con encuadre.py y sin nadie detrás: assault bike
 # de dos atletas (clips 53588 y 53586), flexiones diamante del compañero (recorte limitado a la izquierda de las letras
 # MATRIX) y de Jorge, y pull-ups estrictos de Jorge bajo la carpa (xmin 140 por gente al fondo a la izquierda).
-# Sin toma: SkiErg. Todos los clips de SkiErg son de la sala interior con gente detrás: solo en la lista.
+# SkiErg (18/12/2026, decisión de Jorge): todos los clips de SkiErg son de la sala interior con gente detrás, así que se
+# usa el de Jorge (49653) con el fondo desenfocado (encuadre.py, opción fondo + keep para la columna del SkiErg).
 from playwright.async_api import async_playwright
 H = 0.34873; Q = 2*H; P = Q; B6 = 4*Q  # pistas a 86 BPM: ejercicio = 1 compás
 D = '/home/claude/c12/tc/'; J = '/home/claude/c12/job/'
@@ -15,14 +16,14 @@ def M(file, a=0.0, b=None, rate=None):
     return {'file': file+'.mp4', 'crop': WIN, 'segs': [seg]}
 JOB = {'reel': True, 'logo': 'symbol.png', 'text': (pathlib.Path(__file__).parent / 'entreno_009.txt').read_text(),
   'media': {
-    'SkiErg': None, 'Flexiones diamante': M('x09_dia'), 'Assault Bike': M('x09_bike'), 'Pull-ups estrictos': M('x09_pull')},
+    'SkiErg': M('x09_ski'), 'Flexiones diamante': M('x09_dia'), 'Assault Bike': M('x09_bike'), 'Pull-ups estrictos': M('x09_pull')},
   'intro': {'file': 'i09_bike.mp4', 'segs': [{'file': 'i09_bike.mp4', 'from': 0, 'to': 4*H}, {'file': 'i09_dia.mp4', 'from': 0, 'to': 4*H},
-            {'file': 'i09_pull.mp4', 'from': 0, 'to': 3*H}, {'file': 'i09_diaj.mp4', 'from': 0, 'to': 3*H}, {'file': 'i09_bike2.mp4', 'from': 0, 'to': 2*H}]},
+            {'file': 'i09_pull.mp4', 'from': 0, 'to': 3*H}, {'file': 'i09_ski.mp4', 'from': 0, 'to': 3*H}, {'file': 'i09_bike2.mp4', 'from': 0, 'to': 2*H}]},
   'introStyle': 'montage', 'introTitleAt': 4*Q, 'introLabel': 'ENTRENO',
   'outro': M('x09_outro', 0, 4.16)}
-BEATS = [8, 4, 4, 4, 4,4, 6,6]
+BEATS = [8, 4, 4,4, 4, 4,4, 6,6]
 JOB['durs'] = [round(x*Q,4) for x in BEATS] + [3.6]
-CLIPS = ['x09_dia','x09_bike','x09_pull','x09_outro','i09_bike','i09_dia','i09_pull','i09_diaj','i09_bike2']
+CLIPS = ['x09_dia','x09_bike','x09_pull','x09_outro','i09_bike','i09_dia','i09_pull','i09_ski','i09_bike2','x09_ski']
 FILES = [D+f+'.mp4' for f in CLIPS] + ['/home/claude/logo_in/symbol.png']
 async def main(mode, out):
     JOB['full'] = False
