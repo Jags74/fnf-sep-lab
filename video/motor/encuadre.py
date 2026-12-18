@@ -6,6 +6,8 @@ modo 'track': sigue al atleta (caja de persona más grande, suavizada). params: 
   ax (centro horizontal), minh/maxh (límites del alto del recorte en px de origen), sm (suavizado, s),
   ymin (borde superior mínimo del recorte), ymax (borde inferior máximo), xmin/xmax (bordes izquierdo y
   derecho permitidos, para dejar fuera a quien esté al lado).
+Opcional en cualquier modo: fondo (desenfoque, p. ej. 4.5) y keep [[x0,y0,x1,y1], ...] (zonas que siguen nítidas):
+  segmenta al atleta en cada fotograma (/tmp/yolov8s-seg.pt) y desenfoca todo lo demás.
 El origen se escala a 720×1280 antes de recortar: las coordenadas van siempre en ese espacio.
 modo 'fixed': recorte fijo. params: x, y, h (el ancho sale de la proporción de salida).
 modo 'keys': paneo por fotogramas clave. params: keys [[t, cx, cy, alto], ...] (t en s desde el inicio del tramo).
@@ -94,6 +96,39 @@ class Unlogo:
         a = cv2.GaussianBlur(M.astype(np.float32) / 255, (0, 0), 1.0)[..., None]
         return (im * (1 - a) + clean * a).astype(np.uint8)
 
+class Fondo:
+    """Desenfoca todo menos el atleta (segmentación por fotograma) para que no se reconozca a nadie detrás.
+    sigma: desenfoque a un cuarto de resolución; keep: rectángulos [x0,y0,x1,y1] (espacio 720x1280) que se mantienen nítidos."""
+    def __init__(self, sigma, keep):
+        from ultralytics import YOLO
+        self.m = YOLO('/tmp/yolov8s-seg.pt'); self.s = sigma; self.keep = keep; self.prev = None; self.last = None
+    def __call__(self, im, rect):
+        x, y, w, h = [int(v) for v in rect]
+        r = self.m(im, classes=[0], conf=0.15, verbose=False, retina_masks=True, imgsz=1280)[0]
+        keep = None
+        if r.masks is not None and len(r.masks.data):
+            ms = r.masks.data.cpu().numpy()
+            if ms.shape[1:] != (1280, 720):
+                ms = np.stack([cv2.resize(m, (720, 1280)) for m in ms])
+            area = [(m[y:y + h, x:x + w] > 0.5).sum() for m in ms]
+            if max(area) > 2000:
+                keep = (ms[int(np.argmax(area))] > 0.5).astype(np.uint8) * 255
+        if keep is None:
+            keep = self.last if self.last is not None else np.full((1280, 720), 255, np.uint8)
+        self.last = keep
+        k = keep.copy()
+        for a, b, c, d in self.keep:
+            k[b:d, a:c] = 255
+        k = cv2.dilate(k, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25)))
+        a = cv2.GaussianBlur(k, (0, 0), 7).astype(np.float32) / 255
+        if self.prev is not None:
+            a = np.maximum(a, 0.6 * self.prev)
+        self.prev = a
+        small = cv2.resize(im, (180, 320), interpolation=cv2.INTER_AREA)
+        bl = cv2.resize(cv2.GaussianBlur(small, (0, 0), self.s), (720, 1280), interpolation=cv2.INTER_LINEAR)
+        a3 = a[..., None]
+        return (im * a3 + bl * (1 - a3)).astype(np.uint8)
+
 def main():
     name, clip, t0, t1, size, mode = sys.argv[1:7]
     p = json.loads(sys.argv[7]) if len(sys.argv) > 7 else {}
@@ -118,6 +153,7 @@ def main():
     x0 = np.clip(cx - cw / 2, p.get('xmin', 0), p.get('xmax', 720) - cw); y0 = np.clip(cy - ch / 2, p.get('ymin', 0), None)
     y0 = np.minimum(y0, np.minimum(1280, p.get('ymax', 1280)) - ch); y0 = np.maximum(y0, 0)
     UL = Unlogo(clip, p['ref'], p['logo']) if 'logo' in p else None
+    FD = Fondo(p['fondo'], p.get('keep', [])) if 'fondo' in p else None
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-',
                             '-vf', f'{G},format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-g', '15',
                             OUT + name + '.mp4'], stdin=subprocess.PIPE)
@@ -128,6 +164,8 @@ def main():
             F_i = UL(F[i].copy())
         else:
             F_i = F[i]
+        if FD is not None:
+            F_i = FD(F_i, (x, y, w, h))
         M = np.float32([[W / w, 0, -x * W / w], [0, H / h, -y * H / h]])
         im = cv2.warpAffine(F_i, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)
         bl = cv2.GaussianBlur(im, (0, 0), 1.6)
