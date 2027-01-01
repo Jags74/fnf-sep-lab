@@ -22,7 +22,7 @@ def dur_corta(e):
 # --- recursos comunes ---
 A = R / 'assets'; A.mkdir(exist_ok=True)
 shutil.copy(R / 'lab/static/lab.css', A / 'lab.css'); shutil.copy(R / 'lab/static/lab.js', A / 'lab.js'); shutil.copy(R / 'lab/static/ejercicios.js', A / 'ejercicios.js')
-(A / 'ejercicios.json').write_text(json.dumps(ejercicios.publicas(), ensure_ascii=False), encoding='utf-8')
+(A / 'ejercicios.json').write_text(json.dumps(ejercicios.publicas(DATA['entrenos']), ensure_ascii=False), encoding='utf-8')
 shutil.copy(R / 'video/activos/fnf-sep-logo.png', A / 'logo.png')
 M = R / 'video/motor'
 (A / 'video-engine.js').write_text('/* mp4-muxer 5.2.1 · MIT · (c) Vanilagy */\n' + (M / 'lib/mp4-muxer.min.js').read_text() + '\n' + (M / 'parser.js').read_text() + '\n' + (M / 'engine.js').read_text(), encoding='utf-8')

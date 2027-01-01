@@ -6,7 +6,25 @@ FICHAS = DATOS['ejercicios']
 for _f in FICHAS: _f['_rx'] = re.compile(_f['rx'], re.I)
 E = lambda s: html.escape(str(s or ''), quote=True)
 INTERNOS = ('rx', '_rx', 'solo', 'no')
-publicas = lambda: {'fuente': DATOS['fuente'], 'ejercicios': [{k: v for k, v in f.items() if k not in INTERNOS} for f in FICHAS]}
+
+def aparece(f, e):
+    """Textos del entreno donde sale el ejercicio (los bloques no realizados no cuentan)."""
+    if (f['solo'] and e['num'] not in f['solo']) or e['num'] in f['no']: return []
+    ls = [l.rstrip('.') for b in e['bloques'] if 'NO REALIZADO' not in b['titulo'] for l in b['instrucciones']]
+    return [m.group(0) for l in ls for m in f['_rx'].finditer(l)]
+
+def publicas(entrenos):
+    """Fichas para la web, con la lista de entrenos calculada en cada generación."""
+    out, sin = [], []
+    for f in FICHAS:
+        d = {k: v for k, v in f.items() if k not in INTERNOS}; t = {e['num']: aparece(f, e) for e in entrenos}
+        d['e'] = sorted(n for n, x in t.items() if x); d['sv'] = []
+        if f['id'] == 'dominadas':   # estricta solo si el texto lo dice; el resto queda «sin variante»
+            sin = [n for n in d['e'] if not any('estrict' in x.lower() for x in t[n])]; d['e'] = [n for n in d['e'] if n not in sin]
+        out.append(d)
+    for d in out:
+        if d['id'] in ('dominadas', 'kipping'): d['sv'] = sin
+    return {'fuente': DATOS['fuente'], 'ejercicios': out}
 
 FRASES = re.compile(r"assault bike|farmer carry|goblet squats?|flutter kicks|diamond push-ups(?: \(flexiones diamante\))?|flexiones diamante|burpees? (?:over the bar|sobre la barra|broad jump|pull-ups)|burpees? (?:con|\+) salto a pull-up|curls? (?:de bíceps )?martillo|curls? de bíceps femoral tumbado|curls? de isquiotibiales tumbado|(?:press|empujes) inclinados? de pectoral|jalón frontal en polea|jalones en polea frontal|(?:swings|balanceos) americanos|handstand push-ups|bar muscle-ups?|sentadillas búlgaras|aperturas de piernas \(abducción\)|cierres de piernas \(aducción\)|trabajo (?:cervical|de cuello)|walking lunge-thruster|empuje de trineo(?: corriendo)?|carrera con trineo|trineo corriendo|curls? de bíceps en polea|extensiones de tríceps en polea|tríceps francés de pie en polea|plancha con piernas extendidas|oblicuos rodilla-codo", re.I)
 

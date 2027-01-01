@@ -2441,6 +2441,82 @@
    "url_antigua": "",
    "version": 1,
    "reel": "1KEsGAl5V3ISbtNKne44XCaWyX6FGvoee"
+  },
+  {
+   "num": "031",
+   "code": "FNF-SEP-2026-031",
+   "slug": "2026-031",
+   "titulo": "20 RFT · Carrera + hang power clean · Continuidad UBK",
+   "tipo": "Genuino",
+   "fecha": "2026-12-30",
+   "duracion": "60 min",
+   "duracion_min": 60,
+   "resumen": "Veinte rondas de 100 m de carrera a RPE 7 y un hang power clean pesado. Carga alta, una sola repetición y ninguna pausa: el ritmo de carrera decide cómo llegas a la barra.",
+   "bloques": [
+    {
+     "titulo": "Calentamiento",
+     "formato": "",
+     "instrucciones": [
+      "Movilidad articular de hombro y brazos con goma fina."
+     ]
+    },
+    {
+     "titulo": "Bloque 1 · Aproximación",
+     "formato": "",
+     "instrucciones": [
+      "Hang power clean: series de 5 repeticiones, subiendo 5 kg por serie, hasta 60 kg.",
+      "Hang power clean: 65 kg × 4 · 70 kg × 3 · 75 kg × 2 · 80 kg × 1."
+     ]
+    },
+    {
+     "titulo": "Bloque 2",
+     "formato": "20 RFT",
+     "instrucciones": [
+      "100 m de carrera · RPE 7.",
+      "1 hang power clean, 80 kg."
+     ]
+    }
+   ],
+   "claves": {
+    "Estímulo buscado": [
+     "Repetir un levantamiento pesado y limpio veinte veces, con la respiración alta y sin pausa entre la carrera y la barra."
+    ],
+    "Orientación": [
+     "Resistencia híbrida"
+    ],
+    "Patrón dominante": [
+     "Locomoción + bisagra explosiva"
+    ],
+    "Capacidades": [
+     "Capacidad aeróbica · Potencia · Técnica bajo fatiga"
+    ],
+    "Claves de ejecución": [
+     "Corre a RPE 7: es el ritmo que te deja coger la barra nada más llegar. Si te paras a mirarla, has corrido demasiado.",
+     "UBK en las 20 rondas y transiciones nulas: llegas, te colocas y levantas.",
+     "La cadera mueve la barra y los codos pasan rápido. La repetición 20 tiene que parecerse a la primera."
+    ],
+    "Ajustes que conservan el estímulo": [
+     "80 kg es la carga de esta sesión, no la de todos: elige una que muevas limpia a la primera en las 20 rondas.",
+     "Si quieres subir la barra, mantén la carrera a RPE 7. Si quieres correr a RPE 8-9, no subas la barra.",
+     "Si la técnica baja de 7/10, baja la carga y conserva el ritmo sin pausas."
+    ]
+   },
+   "registro": [
+    {
+     "titulo": "Registro de referencia",
+     "texto": [
+      "60 min totales, 568 kcal y RPE global 7/10. Las 20 rondas UBK y con transiciones nulas.",
+      "Volumen del 20 RFT: 2 km de carrera y 20 hang power cleans a 80 kg, 1.600 kg movidos.",
+      "Lectura de la sesión: con la carrera a RPE 7, los 80 kg se mueven bien y 90 kg quizá también saldrían. Con la carrera a RPE 8-9 habría que pensarse más la barra, y con 90 kg el trabajo no habría sido tan fluido.",
+      "Buenas sensaciones, cero molestias, y ambiente y ritmo apropiados."
+     ]
+    }
+   ],
+   "impresiones": [
+    "Anota la carga de tu barra, el RPE real de la carrera y en qué ronda empezaste a pensarte el levantamiento, si es que llegó. Indica también si la última repetición se pareció a la primera."
+   ],
+   "url_antigua": "",
+   "version": 1
   }
  ]
 }
