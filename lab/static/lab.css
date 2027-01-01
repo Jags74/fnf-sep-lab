@@ -102,3 +102,18 @@ textarea{resize:vertical;min-height:96px}
 footer{padding:36px 0 56px;color:var(--dim);font-size:14px}
 footer b{font-family:"JetBrains Mono",monospace;color:var(--amb);font-weight:500}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* fichas de ejercicios */
+.ej{color:inherit;text-decoration:underline dotted var(--amb) 2px;text-underline-offset:4px;cursor:pointer}
+.ej:hover{color:var(--amb)}
+.ejn{color:var(--dim);font-size:14px;margin:-4px 0 14px}
+.ejh{position:fixed;inset:auto 0 0;width:min(100%,620px);max-width:none;max-height:88dvh;margin:0 auto;padding:18px 16px max(22px,env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;border:1px solid rgba(240,162,59,.45);border-bottom:0;border-radius:20px 20px 0 0;background:var(--bg2);color:var(--ink)}
+.ejh::backdrop{background:rgba(0,0,0,.7)}
+.ejt{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}
+.ejt h2{font-size:26px;line-height:1.1;outline:0}.ejt span{color:var(--dim);font-size:14px}.ejt .btn{flex:none;min-height:44px}
+.ejc{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;align-items:center}
+.ejc svg{width:100%;max-width:300px;height:auto}.ejc dl{margin:0}.ejc dt{color:var(--dim);font-size:14px;margin-top:8px}.ejc dd{margin:0}
+.ejc .p1{color:var(--amb);font-weight:600}.ejc .p2{color:#e27d8d}
+.ejh h3{font-size:18px;color:var(--amb);margin:18px 0 6px}.ejh ul{margin:0;padding-left:19px;display:grid;gap:6px}.ejh li::marker{color:var(--amb)}.ejh p{margin:0}.ejh .msg{margin-bottom:12px}
+.ejs{display:flex;flex-wrap:wrap;gap:8px}.ejs>*{display:inline-flex;align-items:center;min-height:44px;padding:4px 13px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:15px/1.3 system-ui,sans-serif;text-decoration:none;text-align:left}
+.ejs button{border-color:rgba(240,162,59,.5);color:var(--amb);cursor:pointer}
+.ejh .ejf{font-size:13px;color:var(--dim);margin:18px 0 12px}

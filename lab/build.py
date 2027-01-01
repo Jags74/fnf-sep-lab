@@ -3,7 +3,7 @@ Uso: python3 lab/build.py   (desde la raíz del repositorio)"""
 import html, json, pathlib, re, shutil, datetime
 R = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((R / 'data/entrenos.json').read_text(encoding='utf-8'))
-import sys; sys.dont_write_bytecode = True; sys.path.insert(0, str(R / 'lab')); import validate  # noqa: E402
+import sys; sys.dont_write_bytecode = True; sys.path.insert(0, str(R / 'lab')); import validate, ejercicios  # noqa: E402
 AVISOS = validate.avisos(DATA['entrenos'])
 CFG = json.loads((R / 'lab/config.json').read_text(encoding='utf-8'))
 SITE = CFG['site_url'].rstrip('/') + '/'
@@ -21,7 +21,8 @@ def dur_corta(e):
 
 # --- recursos comunes ---
 A = R / 'assets'; A.mkdir(exist_ok=True)
-shutil.copy(R / 'lab/static/lab.css', A / 'lab.css'); shutil.copy(R / 'lab/static/lab.js', A / 'lab.js')
+shutil.copy(R / 'lab/static/lab.css', A / 'lab.css'); shutil.copy(R / 'lab/static/lab.js', A / 'lab.js'); shutil.copy(R / 'lab/static/ejercicios.js', A / 'ejercicios.js')
+(A / 'ejercicios.json').write_text(json.dumps(ejercicios.publicas(DATA['entrenos']), ensure_ascii=False), encoding='utf-8')
 shutil.copy(R / 'video/activos/fnf-sep-logo.png', A / 'logo.png')
 M = R / 'video/motor'
 (A / 'video-engine.js').write_text('/* mp4-muxer 5.2.1 · MIT · (c) Vanilagy */\n' + (M / 'lib/mp4-muxer.min.js').read_text() + '\n' + (M / 'parser.js').read_text() + '\n' + (M / 'engine.js').read_text(), encoding='utf-8')
@@ -107,10 +108,14 @@ def cargas(e):
                     break
     return out
 
+def pasos(n, b):
+    vistos = set()
+    return ''.join(f'<li>{ejercicios.enlaza(n, l, vistos)}</li>' for l in b['instrucciones'])
+
 for e in WK:
     n = e['num']; url = f'{SITE}entreno/{n}/'; base = '../../'
     blocks = ''.join(f'''<article class="block"><header><h3>{E(b['titulo'])}</h3>{f'<span class="f">{E(b["formato"])}</span>' if b['formato'] else ''}</header>
-<ol>{''.join(f'<li>{E(l)}</li>' for l in b['instrucciones'])}</ol></article>''' for b in e['bloques'])
+<ol>{pasos(n, b)}</ol></article>''' for b in e['bloques'])
     order = ['Estímulo buscado', 'Orientación', 'Patrón dominante', 'Capacidades', 'Claves de ejecución', 'Ajustes que conservan el estímulo']
     keys = ''.join(f'<div class="key"><h3>{E(k)}</h3>' + (f'<p>{E(e["claves"][k][0])}</p>' if len(e['claves'][k]) == 1 else '<ul>' + ''.join(f'<li>{E(x)}</li>' for x in e['claves'][k]) + '</ul>') + '</div>' for k in order if k in e['claves'])
     reg = ''.join(('' if r["titulo"].strip().lower() == 'registro de referencia' else f'<h3>{E(r["titulo"])}</h3>') + ''.join(f'<p>{E(p)}</p>' for p in r['texto']) for r in e['registro'])
@@ -140,7 +145,7 @@ for e in WK:
   <div class="row"><button class="btn" id="ver-video" type="button">Ver vídeo del entreno</button><a class="btn ghost" href="#valoracion">Dejar mi valoración</a><button class="btn ghost" id="compartir" type="button">Compartir</button></div>
 </div></section>
 <div class="wrap">
-  <section class="sec"><h2>Estructura</h2><div class="blocks">{blocks}</div></section>
+  <section class="sec"><h2>Estructura</h2><p class="ejn">Toca un ejercicio subrayado para ver su ficha.</p><div class="blocks">{blocks}</div></section>
   {f'<section class="sec"><h2>Claves y adaptaciones</h2><div class="keys">{keys}</div></section>' if keys else ''}
   {f'<section class="sec"><details class="reg"><summary>Registro de referencia</summary>{reg}</details></section>' if reg else ''}
   <section class="sec" id="valoracion"><h2>Tu valoración</h2>
@@ -173,7 +178,7 @@ for e in WK:
 </main>
 {modal}
 <script type="application/json" id="wk">{wkjson}</script>
-{FOOT}<script src="{base}assets/lab.js?v={V}"></script></body></html>'''
+{FOOT}<script src="{base}assets/lab.js?v={V}"></script><script src="{base}assets/ejercicios.js?v={V}"></script></body></html>'''
     d = R / 'entreno' / n; d.mkdir(parents=True, exist_ok=True); (d / 'index.html').write_text(page, encoding='utf-8')
 print('portada + %d fichas · v%s · formulario %s' % (len(WK), V, 'CONECTADO' if CFG.get('endpoint') else 'pendiente'))
 print('validación: %d avisos (detalle: python3 lab/validate.py)' % len(AVISOS))
