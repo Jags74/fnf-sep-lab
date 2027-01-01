@@ -17,3 +17,8 @@ App de entrenamientos del grupo FNF-SEP: cada entreno publicado, su vídeo y el 
 - `generador/` — generador web de vídeo.
 
 Marca, método y contenidos: © Jorge Antonio García Sánchez · FNF-SEP. «La fatiga no se gestiona. Se diseña.»
+
+## Fichas de ejercicios
+- `data/ejercicios.json`: fichas (músculos, claves, error típico, adaptaciones) y la expresión `rx` que reconoce cada ejercicio en las instrucciones.
+- `lab/build.py` enlaza cada ejercicio la primera vez que aparece en un bloque. Si un entreno nuevo trae un movimiento sin ficha, hay que añadirlo a ese archivo.
+- Músculos y material: [MoveKit](https://movekit.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), traducidos y adaptados. Conserva la atribución.
